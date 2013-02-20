@@ -1,7 +1,7 @@
 Welcome to the trophic-graph wiki!
 ==================================
 
-[![Build Status](https://travis-ci.org/jhpoelen/trophic-graph.png?branch=master)](https://travis-ci.org/jhpoelen/trophic-graph)
+[![Build Status](https://travis-ci.org/jhpoelen/eol-globi-data.png?branch=master)](https://travis-ci.org/jhpoelen/eol-globi-data)
 
 This mission of this project is to find efficient ways to normalize and integrate species interaction data to enable researchers and enthusiasts to answer questions like: which species does an Angel Shark ('''Squatina squatina''') eat in the Gulf of Mexico? 
 
