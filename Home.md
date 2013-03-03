@@ -9,7 +9,7 @@ This project contains code to normalize and integrate existing species interacti
 
 `mvn clean install` runs the tests and builds a standalone jar called eol-globi-data-...-all.jar
 
-`java -jar trophic-graph-...-all.jar` imports, normalizes, integrates and exports the biotic interaction datasets. Exported formats of the normalized and integrated datasets include a neo4j graph database, and various flat (e.g. .csv) files.  At time of writing, it takes about 10-20 minutes to complete the import/normalize/export cycle.
+`java -jar trophic-graph-...-all.jar` imports, normalizes, integrates and exports the biotic interaction datasets. Exported formats of the normalized and integrated datasets include a neo4j graph database, and various flat (e.g. .csv) files.  At time of writing, Feb 2013, it takes about 10-20 minutes to complete the import/normalize/export cycle on a run of the mill laptop.
 
 
 
