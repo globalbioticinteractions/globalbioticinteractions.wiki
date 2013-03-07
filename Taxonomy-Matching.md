@@ -1,15 +1,12 @@
 Dealing with a heterogeneous collection of interaction datasets requires flexible taxonomy matching. When importing interaction datasets, eol-globi-importer cleans the taxon names, applies corrections to known mistakes or usage of outdated taxon names.  After this, the cleaned and correct taxon name is matched (strict and fuzzy) against external taxonomies including but not limited to [EOL](http://eol.org/api/docs/search/1.0), [ITIS](http://www.itis.gov/ws_tsnApiDescription.html) and [WoRMS](http://www.marinespecies.org/aphia.php?p=webservice). Finally, an import report is generated along with the normalized and matched. taxon names. 
 
-#Scrubber 
-For examples of whats gets scrubbed to what, please see [normalizer test case](../tree/master/eol-globi-data-tool/src/test/java/org/eol/globi/data/taxon/TaxonNameNormalizerTest.java)
-
-#Corrections
-For a list of most recent corrections applied, see [corrections csv file](../tree/master/eol-globi-data-tool/src/main/resources/org/eol/globi/data/taxon/taxonNameCorrections.csv).
-
-#List of Unmatched (source) Taxa
-For a recent list of taxon names that did not match against any of the external taxonomies, see [unmatched source taxa](https://s3.amazonaws.com/globi/snapshot/target/data/unmatchedSourceTaxa.csv)
-
-#Normalized datasets
-Format of the normalized datasets are currently in development, however, preliminary version of the datasets are available in [neo4j graph db tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-neo4j-graph-db.tar.gz) and [csv tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-csv-all.tar.gz)
+#List of Resources
+ name | description | link
+ --- | --- | ---
+ scrubber | examples to what gets scrubbed to what | [normalizer test case](../tree/master/eol-globi-data-tool/src/test/java/org/eol/globi/data/taxon/TaxonNameNormalizerTest.java) 
+ corrections | list of most recent corrections applied | (../tree/master/eol-globi-data-tool/src/main/resources/org/eol/globi/data/taxon/taxonNameCorrections.csv)
+ unmatched taxa | list of taxon names that did not match against any of the external taxonomies | [unmatched source taxa](https://s3.amazonaws.com/globi/snapshot/target/data/unmatchedSourceTaxa.csv)
+ normalized dataset neo4j | dump of http://neo4j.org with normalized datasets |  [neo4j graph db tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-neo4j-graph-db.tar.gz)
+ normalized datasets csv | dump of various experimental csv format of interaction datasets | [csv datasets tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-csv-all.tar.gz)
 
 [![TaxonomyMatching](http://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgZW9sLWdsb2JpIHRheG9ub215IG1hdGNoaW5nCmltcG9ydGVyLT4AAgg6IHJlYWQgdGF4YSBuYW1lABgLc2NydWJiZXI6IAAFBSByYXcAHQtub3RlIG92ZXIAGAZiZXIKIHJlbW92ZSB3aGl0ZXNwYWNlcywKIHNwLiBzc3AuIHN1ZmZpeGVzIGFuZCBtb3JlIAplbmQgbm90ZQoKAGUILQCBDwxjbGVhbmUAgRMLIACBNwtjb3JyZWN0bwAaDm9uACIHAIEWCgAgCQoAAwhzIG91dGRhdABPDHMsCiB0eXBvcywAgQsMAFwJAIEKDgB1BmVkLABoEwCCWgsAgnoHaWVzOiBzdHJpY3QAgwUGAIESDAAaCgogaW5jbHVkZSBidXQgbm90IGxpbWkAgSAFbzoKIEVPTCwgSVRJUwCCOwVXb1JNUwCCNgoAYAoAgjQNZXh0ZXJuYWxJZCBvciBubzoAhAUFCmFsdCBpZgAGCgCBHBZmdXp6AIQ1BwBIGACDPAVhbHQAhEQVY3JlYXRlIACEbgYgcmVwb3J0AIQsCwCFBAgKABQOADAHcyBhIGxpc3QKIG9mAIM6CGlvbiwAhUYGZXMsIAphAIQ4BQAJCCBmb3IgcmV2aWV3AIROCg&s=modern-blue)](http://www.websequencediagrams.com/?lz=dGl0bGUgZW9sLWdsb2JpIHRheG9ub215IG1hdGNoaW5nCmltcG9ydGVyLT4AAgg6IHJlYWQgdGF4YSBuYW1lABgLc2NydWJiZXI6IAAFBSByYXcAHQtub3RlIG92ZXIAGAZiZXIKIHJlbW92ZSB3aGl0ZXNwYWNlcywKIHNwLiBzc3AuIHN1ZmZpeGVzIGFuZCBtb3JlIAplbmQgbm90ZQoKAGUILQCBDwxjbGVhbmUAgRMLIACBNwtjb3JyZWN0bwAaDm9uACIHAIEWCgAgCQoAAwhzIG91dGRhdABPDHMsCiB0eXBvcywAgQsMAFwJAIEKDgB1BmVkLABoEwCCWgsAgnoHaWVzOiBzdHJpY3QAgwUGAIESDAAaCgogaW5jbHVkZSBidXQgbm90IGxpbWkAgSAFbzoKIEVPTCwgSVRJUwCCOwVXb1JNUwCCNgoAYAoAgjQNZXh0ZXJuYWxJZCBvciBubzoAhAUFCmFsdCBpZgAGCgCBHBZmdXp6AIQ1BwBIGACDPAVhbHQAhEQVY3JlYXRlIACEbgYgcmVwb3J0AIQsCwCFBAgKABQOADAHcyBhIGxpc3QKIG9mAIM6CGlvbiwAhUYGZXMsIAphAIQ4BQAJCCBmb3IgcmV2aWV3AIROCg&s=modern-blue)
