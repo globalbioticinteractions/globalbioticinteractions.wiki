@@ -10,7 +10,7 @@ This project contains code to normalize and integrate existing species interacti
 #Taxonomy Matching
 This tool provide a mechanisms for robust taxonomy matching. Please see [[Taxonomy Matching]] for more information.
 
-#Generate Datasets
+#Generate Normalized Datasets
 `mvn clean install` runs the tests, builds a standalone jar called eol-globi-data-tool-...-all.jar, and normalizes all the datasets and export this to neo4j graph db and an archive of csv exports files.  This might take awhile, depending on your network and computer configuration.  At time of writing, Feb 2013, it takes about 10-20 minutes to complete the import/normalize/export cycle on a run of the mill laptop with a crappy consumer grade network connection.
 
 As part of this maven build, `java -jar eol-globi-data-tool-...-all.jar` is executed in module ```eol-globi-datasets``` imports, normalizes, integrates and exports the biotic interaction datasets. Exported formats of the normalized and integrated datasets include a neo4j graph database, and various flat (e.g. .csv) files.  Also, all artifacts are published to a s3 bucket at https://s3.amazonaws.com/globi . 
