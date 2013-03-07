@@ -15,6 +15,14 @@ This tool provide a mechanisms for robust taxonomy matching. Please see [[Taxono
 
 As part of this maven build, the eol globi data tool is executed in module ```eol-globi-datasets``` and imports, normalizes, integrates and exports the biotic interaction datasets. Exported formats of the normalized and integrated datasets include a neo4j graph database, and various flat (e.g. .csv) files.  Also, all artifacts are published to a s3 bucket at https://s3.amazonaws.com/globi . 
 
+#Normalized Datasets
+ name | description | link
+ --- | --- | ---
+ normalized dataset neo4j | dump of http://neo4j.org with normalized datasets |  [neo4j graph db tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-neo4j-graph-db.tar.gz)
+ normalized datasets csv | dump of various experimental csv format of interaction datasets | [csv datasets tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-csv-all.tar.gz)
+
+
+# Normalization Process
 [![Data Flow](http://www.websequencediagrams.com/cgi-bin/cdraw?lz=Y3JlYXRpbmcgZ2xvYmkgZGF0YXNldHMKCmNtZGxpbmUvY3Jvbi0-Z2l0aHViLmNvbTogY2xvbmUgZW9sLQAvBS1kYXRhACAPbWF2ZW46IG12biBjbGVhbiBkZXBsb3kKABMFABYJcnVuIGFsbCBhdXRvbWF0ZWQgdGVzdHMAFw8AgR0FAGAQLXRvb2wuamFyAEsIczMgUmVwb3NpdG9yeTogdXBsb2FkAIEWD3Rvb2wARxZub3JtYWxpemVkAIF6CCB1c2luZwCCCwUAKwwAURYALRJzIAo&s=modern-blue)](http://www.websequencediagrams.com/?lz=Y3JlYXRpbmcgZ2xvYmkgZGF0YXNldHMKCmNtZGxpbmUvY3Jvbi0-Z2l0aHViLmNvbTogY2xvbmUgZW9sLQAvBS1kYXRhACAPbWF2ZW46IG12biBjbGVhbiBkZXBsb3kKABMFABYJcnVuIGFsbCBhdXRvbWF0ZWQgdGVzdHMAFw8AgR0FAGAQLXRvb2wuamFyAEsIczMgUmVwb3NpdG9yeTogdXBsb2FkAIEWD3Rvb2wARxZub3JtYWxpemVkAIF6CCB1c2luZwCCCwUAKwwAURYALRJzIAo&s=modern-blue)
 
 
