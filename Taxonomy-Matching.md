@@ -1,7 +1,7 @@
 Dealing with a heterogeneous collection of interaction datasets requires flexible taxonomy matching. When importing interaction datasets, eol-globi-importer cleans the taxon names, applies corrections to known mistakes or usage of outdated taxon names.  After this, the cleaned and correct taxon name is matched (strict and fuzzy) against external taxonomies including but not limited to [EOL](http://eol.org/api/docs/search/1.0), [ITIS](http://www.itis.gov/ws_tsnApiDescription.html) and [WoRMS](http://www.marinespecies.org/aphia.php?p=webservice). Finally, an import report is generated along with the normalized and matched. taxon names. 
 
 #Scrubber 
-For examples of whats gets scrubbed to what, please see [normalizer test case](eol-globi-data/src/test/java/org/eol/globi/data/taxon/TaxonNameNormalizerTest.java)
+For examples of whats gets scrubbed to what, please see [normalizer test case](eol-globi-data/eol-globi-data-tool/src/test/java/org/eol/globi/data/taxon/TaxonNameNormalizerTest.java)
 
 #Corrections
 For a list of most recent corrections applied, see [corrections csv file](src/main/resources/org/eol/globi/data/taxon/taxonNameCorrections.csv).
