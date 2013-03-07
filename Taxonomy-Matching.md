@@ -4,7 +4,7 @@ Dealing with a heterogeneous collection of interaction datasets requires flexibl
  name | description | link
  --- | --- | ---
  scrubber | examples to what gets scrubbed to what | [normalizer test case](../tree/master/eol-globi-data-tool/src/test/java/org/eol/globi/data/taxon/TaxonNameNormalizerTest.java) 
- corrections | list of most recent corrections applied | (../tree/master/eol-globi-data-tool/src/main/resources/org/eol/globi/data/taxon/taxonNameCorrections.csv)
+ corrections | list of most recent corrections applied | [correction list](../tree/master/eol-globi-data-tool/src/main/resources/org/eol/globi/data/taxon/taxonNameCorrections.csv)
  unmatched taxa | list of taxon names that did not match against any of the external taxonomies | [unmatched source taxa](https://s3.amazonaws.com/globi/snapshot/target/data/unmatchedSourceTaxa.csv)
  normalized dataset neo4j | dump of http://neo4j.org with normalized datasets |  [neo4j graph db tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-neo4j-graph-db.tar.gz)
  normalized datasets csv | dump of various experimental csv format of interaction datasets | [csv datasets tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-csv-all.tar.gz)
