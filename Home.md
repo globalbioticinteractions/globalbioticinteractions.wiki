@@ -3,8 +3,13 @@ Welcome to the trophic-graph wiki!
 
 [![Build Status](https://travis-ci.org/jhpoelen/eol-globi-data.png?branch=master)](https://travis-ci.org/jhpoelen/eol-globi-data)
 
+#Mission
 This mission of this project is to find efficient ways to normalize and integrate species interaction data to enable researchers and enthusiasts to answer questions like: which species does an Angel Shark ( _Squatina_ _squatina_ ) eat in the Gulf of Mexico? 
 
+#Support
+This project is funded by EOL's [Rubenstein Fellowship Program 2013](http://eol.org/info/485) and would not be possible without the hard work and dedication of scientist around the world that have gathered species interaction data and shared their datasets. 
+
+#Introduction
 This project contains code to normalize and integrate existing species interaction datasets and export the resulting integrated interaction dataset.  One example of such an exported dataset can be found a related project http://github.com/jhpoelen/eol-globi-service/wiki . This projects contains a graph database (http://neo4j.com) preloaded with the species integration dataset. 
 
 #Taxonomy Matching
@@ -24,5 +29,4 @@ As part of this maven build, the eol globi data tool is executed in module ```eo
 
 # Normalization Process
 [![Data Flow](http://www.websequencediagrams.com/cgi-bin/cdraw?lz=Y3JlYXRpbmcgZ2xvYmkgZGF0YXNldHMKCmNtZGxpbmUvY3Jvbi0-Z2l0aHViLmNvbTogY2xvbmUgZW9sLQAvBS1kYXRhACAPbWF2ZW46IG12biBjbGVhbiBkZXBsb3kKABMFABYJcnVuIGFsbCBhdXRvbWF0ZWQgdGVzdHMAFw8AgR0FAGAQLXRvb2wuamFyAEsIczMgUmVwb3NpdG9yeTogdXBsb2FkAIEWD3Rvb2wARxZub3JtYWxpemVkAIF6CCB1c2luZwCCCwUAKwwAURYALRJzIAo&s=modern-blue)](http://www.websequencediagrams.com/?lz=Y3JlYXRpbmcgZ2xvYmkgZGF0YXNldHMKCmNtZGxpbmUvY3Jvbi0-Z2l0aHViLmNvbTogY2xvbmUgZW9sLQAvBS1kYXRhACAPbWF2ZW46IG12biBjbGVhbiBkZXBsb3kKABMFABYJcnVuIGFsbCBhdXRvbWF0ZWQgdGVzdHMAFw8AgR0FAGAQLXRvb2wuamFyAEsIczMgUmVwb3NpdG9yeTogdXBsb2FkAIEWD3Rvb2wARxZub3JtYWxpemVkAIF6CCB1c2luZwCCCwUAKwwAURYALRJzIAo&s=modern-blue)
-
 
