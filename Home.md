@@ -13,7 +13,7 @@ This project is funded by EOL's [Rubenstein Fellowship Program 2013](http://eol.
 This project contains code to normalize and integrate existing species interaction datasets and export the resulting integrated interaction dataset.  One example of such an exported dataset can be found a related project http://github.com/jhpoelen/eol-globi-service/wiki . This projects contains a graph database (http://neo4j.com) preloaded with the species integration dataset. 
 
 #Taxonomy Matching
-This tool provide a mechanisms for robust taxonomy matching. Please see [[Taxonomy Matching]] for more information.
+As part of the species interaction normalization process, we provide a mechanisms for (robust) taxonomy matching. Please see [[Taxonomy Matching]] for more information.
 
 #Generate Normalized Datasets
 `mvn clean install` runs the tests, builds the eol-globi-data-tool, and uses this to normalize all the datasets and export this to neo4j graph db and an archive of csv exports files.  This might take awhile, depending on your network and computer configuration.  At time of writing, Feb 2013, it takes about 10-20 minutes to complete the import/normalize/export cycle on a run of the mill laptop with a crappy consumer grade network connection.
