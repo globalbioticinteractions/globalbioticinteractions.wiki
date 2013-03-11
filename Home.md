@@ -6,8 +6,8 @@ Welcome to the trophic-graph wiki!
 #Mission
 This mission of this project is to find efficient ways to normalize and integrate species interaction data to enable researchers and enthusiasts to answer questions like: which species does an Angel Shark ( _Squatina_ _squatina_ ) eat in the Gulf of Mexico? 
 
-#Support
-This project is funded by EOL's [Rubenstein Fellowship Program 2013](http://eol.org/info/485) and would not be possible without the hard work and dedication of (citizen) scientists around the world that have gathered species interaction data and shared their datasets. 
+#Support and Community
+This project is funded by EOL's [Rubenstein Fellowship Program 2013](http://eol.org/info/485) and would not be possible without the hard work and dedication of (citizen) scientists around the world that have gathered species interaction data and shared their datasets. For more news about our efforts please visit [our blog](http://globalbioticinteractions.wordpress.com).
 
 #Introduction
 This project contains code to normalize and integrate existing species interaction datasets and export the resulting integrated interaction dataset.  One example of such an exported dataset can be found a related project http://github.com/jhpoelen/eol-globi-service/wiki . This projects contains a graph database (http://neo4j.com) preloaded with the species integration dataset. 
