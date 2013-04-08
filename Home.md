@@ -23,8 +23,8 @@ As part of this Maven build, the EOL GloBI data tool is executed in module ```eo
 #Normalized Datasets
  name | description | link
  --- | --- | ---
- normalized dataset neo4j | dump of http://neo4j.org with normalized datasets |  [neo4j graph db tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-neo4j-graph-db.tar.gz)
- normalized datasets csv | dump of various experimental csv format of interaction datasets | [csv datasets tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-csv-all.tar.gz)
+ normalized datasets Neo4j | dump of http://neo4j.org with normalized datasets |  [neo4j graph db tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-neo4j-graph-db.tar.gz)
+ normalized datasets CSV | dump of various experimental CSV formats of interaction datasets | [csv datasets tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-csv-all.tar.gz)
 
 
 # Normalization Process
