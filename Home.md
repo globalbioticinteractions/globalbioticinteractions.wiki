@@ -10,13 +10,13 @@ The mission of this project is to find efficient ways to normalize and integrate
 This project is funded by EOL's [Rubenstein Fellowship Program 2013](http://eol.org/info/485) and would not be possible without the hard work and dedication of academic, government, and citizen scientists around the world that have gathered species interaction data and shared their datasets. For more news about our efforts, please visit [our blog](http://globalbioticinteractions.wordpress.com).
 
 #Introduction
-This project contains code to normalize and integrate existing species-interaction datasets and export the resulting integrated interaction dataset. One example of such an exported dataset can be found in a related project at http://github.com/jhpoelen/eol-globi-service/wiki. This project contains a graph database (http://neo4j.com) preloaded with a species integration dataset. 
+GloBI contains code to normalize and integrate existing species-interaction datasets and export the resulting integrated interaction dataset. One example of such an exported dataset can be found in a related project at http://github.com/jhpoelen/eol-globi-service/wiki. This project contains a graph database (http://neo4j.com) preloaded with a species integration dataset. 
 
 #Taxonomy Matching
-As part of the species-interaction normalization process, we provide mechanisms for robust taxonomy matching. Please see [[Taxonomy Matching]] for more information.
+As part of the species-interaction normalization process, GloBI provides mechanisms for robust taxonomy matching. Please see [[Taxonomy Matching]] for more information.
 
 #Generating Normalized Datasets
-`mvn clean install` runs tests, builds the eol-globi-data-tool, and uses this to normalize all the datasets and export this to neo4j graph db and an archive of csv exports files. This might take awhile, depending on your network and computer configuration. At time of writing, Feb 2013, it takes about 10-20 minutes to complete the import/normalize/export cycle on a run of the mill laptop with a crappy consumer grade network connection.
+`mvn clean install` runs tests, builds the eol-globi-data-tool, normalizes all the datasets, and exports the normalized data to both a Neo4j graph database and an archive of CSV files. This process might take awhile, depending on your network and computer configuration. As of February 2013, the import-normalize-export cycle took about 10–20 minutes on a run-of-the-mill laptop with a crappy consumer-grade network connection.
 
 As part of this maven build, the eol globi data tool is executed in module ```eol-globi-datasets``` and imports, normalizes, integrates and exports the biotic interaction datasets. Exported formats of the normalized and integrated datasets include a neo4j graph database, and various flat (e.g. .csv) files.  
 
