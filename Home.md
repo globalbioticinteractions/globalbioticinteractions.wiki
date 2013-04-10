@@ -10,7 +10,7 @@ The mission of this project is to find efficient ways to normalize and integrate
 This project is funded by EOL's [Rubenstein Fellowship Program 2013](http://eol.org/info/485) and would not be possible without the hard work and dedication of academic, government, and citizen scientists around the world that have gathered species interaction data and shared their datasets. For more news about our efforts, please visit [our blog](http://globalbioticinteractions.wordpress.com).
 
 #Introduction
-GloBI contains code to normalize and integrate existing species-interaction datasets and export the resulting integrated interaction dataset. One example of such an exported dataset can be found in a related project at http://github.com/jhpoelen/eol-globi-service/wiki. This project contains a graph database (http://neo4j.com) preloaded with a species integration dataset. 
+GloBI contains code to normalize and integrate existing species-interaction datasets and export the resulting integrated interaction dataset. One example of such an exported dataset can be found in a related project at http://github.com/jhpoelen/eol-globi-service/wiki. The eol-globi-service project contains a graph database (http://neo4j.com) preloaded with a species integration dataset. 
 
 #Taxonomy Matching
 As part of the species-interaction normalization process, GloBI provides mechanisms for robust taxonomy matching. Please see [[Taxonomy Matching]] for more information.
