@@ -20,7 +20,7 @@ As part of the species-interaction normalization process, GloBI provides mechani
 
 As part of this Maven build, the eol-globi-data tool is executed in module ```eol-globi-datasets``` and imports, normalizes, integrates, and exports the biotic interaction datasets. Exported formats of the normalized and integrated datasets include a Neo4j graph database and various flat files (e.g., CSV).  
 
-The datasets below are (re-)created daily.  A list of interaction dataset contributors can be found (http://eol-globi-web.herokuapp.com/data_contributors)[here].
+The datasets below are (re-)created daily.  A list of interaction dataset contributors can be found [here](http://eol-globi-web.herokuapp.com/data_contributors).
 
 #Normalized Datasets
  Name | Description | Link
