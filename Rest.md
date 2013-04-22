@@ -26,3 +26,6 @@ http://trophicgraph.com:8080/images/EOL:276287
 
 Find an url that points to an overview page of brown shrimp _(Farfantepenaeus aztecus)_: 
 http://46.4.36.142:8080/findExternalUrlForTaxon/Farfantepenaeus%20aztecus
+
+Find an url that points to an overview page of taxon with external id **EOL:344212**: 
+http://46.4.36.142:8080/findExternalUrlForTaxon/Farfantepenaeus%20aztecus
