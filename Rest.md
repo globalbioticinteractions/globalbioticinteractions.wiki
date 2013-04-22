@@ -28,4 +28,4 @@ Find an url that points to an overview page of brown shrimp _(Farfantepenaeus az
 http://46.4.36.142:8080/findExternalUrlForTaxon/Farfantepenaeus%20aztecus
 
 Find an url that points to an overview page of taxon with external id **EOL:344212**: 
-http://46.4.36.142:8080/findExternalUrlForTaxon/Farfantepenaeus%20aztecus
+http://46.4.36.142:8080/findExternalUrlForExternalId/EOL:344212
