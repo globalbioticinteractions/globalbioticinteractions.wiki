@@ -19,7 +19,7 @@ As part of the species-interaction normalization process, GloBI provides mechani
 
 There are roughly three ways you can get access to normalized species interaction data: flat files, REST service and neo4j server instance.  
 
-##Flat files 
+##Access via Flat files 
 Use the table below to download an exported dataset in various formats.
 
  Name | Description | Link
@@ -27,10 +27,10 @@ Use the table below to download an exported dataset in various formats.
  normalized datasets Neo4j | dump of http://neo4j.org with normalized datasets |  [Neo4j graph db tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-neo4j-graph-db.tar.gz)
  normalized datasets CSV | dump of various experimental CSV formats of interaction datasets | [CSV datasets tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-csv-all.tar.gz)
 
-## REST service
+## Access via REST service
 Use our test service described at [[rest]] wiki page provides a window into the species interaction data that allows for easy (web) integration of the data.  The rest service layer source code can be found [here](https://github.com/jhpoelen/eol-globi-data/tree/master/eol-globi-rest).
 
-## Neo4j Server 
+## Access via Neo4j Server 
 Use our test neo4j server to run (cypher) queries against the species interaction datasets.  For example queries, please see [GloBI Neo4j Server Wiki](http://github.com/jhpoelen/eol-globi-service).
  
 #Generating Normalized Datasets
