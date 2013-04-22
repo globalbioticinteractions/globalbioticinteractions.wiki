@@ -3,6 +3,9 @@ This wiki gives information on a REST service interface to [EOL's GloBI data](ht
 # Examples
 
 ## Interactions
+Find all available interaction at a specific latitude 18.24829 and longitude -66.49989:
+http://trophicgraph.com:8080/interaction?lat=18.24829&lng=-66.49989
+
 Find all distinct predators of rat _(Rattus rattus)_: http://46.4.36.142:8080/taxon/Rattus%20rattus/preyedUponBy
 
 Find all distinct prey of human _(Homo sapiens)_ at exactly at latitude 39.76 and longitude -98.5: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?lat=39.76&lng=-98.5
