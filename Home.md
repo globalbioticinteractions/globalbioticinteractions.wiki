@@ -15,18 +15,30 @@ GloBI contains code to normalize and integrate existing species-interaction data
 #Taxonomy Matching
 As part of the species-interaction normalization process, GloBI provides mechanisms for robust taxonomy matching. Please see [[Taxonomy Matching]] for more information.
 
+#Accessing Normalized Species Interaction Data
+
+There are roughly three ways you can get access to normalized species interaction data: flat files, REST service and neo4j server instance.  
+
+##Flat files 
+Use the table below to download an exported dataset in various formats.
+
+ Name | Description | Link
+ --- | --- | ---
+ normalized datasets Neo4j | dump of http://neo4j.org with normalized datasets |  [Neo4j graph db tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-neo4j-graph-db.tar.gz)
+ normalized datasets CSV | dump of various experimental CSV formats of interaction datasets | [CSV datasets tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-csv-all.tar.gz)
+
+## REST service
+Use our test service described at [[rest]] wiki page provides a window into the species interaction data that allows for easy (web) integration of the data.  The rest service layer source code can be found [here](https://github.com/jhpoelen/eol-globi-data/tree/master/eol-globi-rest).
+
+## Neo4j Server 
+Use our test neo4j server to run (cypher) queries against the species interaction datasets.  For example queries, please see [GloBI Neo4j Server Wiki](http://github.com/jhpoelen/eol-globi-service).
+ 
 #Generating Normalized Datasets
 `mvn clean install` runs tests, builds the eol-globi-data tool, normalizes the imported datasets, and exports the normalized data to both a Neo4j graph database and an archive of CSV files. This process might take awhile, depending on your network and computer configuration. 
 
 As part of this Maven build, the eol-globi-data tool is executed in module ```eol-globi-datasets``` and imports, normalizes, integrates, and exports the biotic interaction datasets. Exported formats of the normalized and integrated datasets include a Neo4j graph database and various flat files (e.g., CSV).  
 
 The datasets below are (re-)created daily.  A list of interaction dataset contributors can be found [here](http://eol-globi-web.herokuapp.com/data_contributors).
-
-#Normalized Datasets
- Name | Description | Link
- --- | --- | ---
- normalized datasets Neo4j | dump of http://neo4j.org with normalized datasets |  [Neo4j graph db tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-neo4j-graph-db.tar.gz)
- normalized datasets CSV | dump of various experimental CSV formats of interaction datasets | [CSV datasets tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-csv-all.tar.gz)
 
 # Normalization Process
 [![Data Flow](http://www.websequencediagrams.com/cgi-bin/cdraw?lz=Y3JlYXRpbmcgZ2xvYmkgZGF0YXNldHMKCmNtZGxpbmUvY3Jvbi0-Z2l0aHViLmNvbTogY2xvbmUgZW9sLQAvBS1kYXRhACAPbWF2ZW46IG12biBjbGVhbiBkZXBsb3kKABMFABYJcnVuIGFsbCBhdXRvbWF0ZWQgdGVzdHMAFw8AgR0FAGAQLXRvb2wuamFyAEsIczMgUmVwb3NpdG9yeTogdXBsb2FkAIEWD3Rvb2wARxZub3JtYWxpemVkAIF6CCB1c2luZwCCCwUAKwwAURYALRJzIAo&s=modern-blue)](http://www.websequencediagrams.com/?lz=Y3JlYXRpbmcgZ2xvYmkgZGF0YXNldHMKCmNtZGxpbmUvY3Jvbi0-Z2l0aHViLmNvbTogY2xvbmUgZW9sLQAvBS1kYXRhACAPbWF2ZW46IG12biBjbGVhbiBkZXBsb3kKABMFABYJcnVuIGFsbCBhdXRvbWF0ZWQgdGVzdHMAFw8AgR0FAGAQLXRvb2wuamFyAEsIczMgUmVwb3NpdG9yeTogdXBsb2FkAIEWD3Rvb2wARxZub3JtYWxpemVkAIF6CCB1c2luZwCCCwUAKwwAURYALRJzIAo&s=modern-blue)
