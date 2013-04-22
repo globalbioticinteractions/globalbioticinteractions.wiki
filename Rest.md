@@ -2,6 +2,7 @@ This wiki gives information on a REST service interface to [EOL's GloBI data](ht
 
 # Examples
 
+## Interactions
 Find all distinct predators of rat _(Rattus rattus)_: http://46.4.36.142:8080/taxon/Rattus%20rattus/preyedUponBy
 
 Find all distinct prey of human _(Homo sapiens)_ at exactly at latitude 39.76 and longitude -98.5: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?lat=39.76&lng=-98.5
@@ -18,3 +19,8 @@ Find prey for observations of predator hardhead catfish _(Ariopsis felis)_: http
 
 Find an url that points to an overview page of brown shrimp _(Farfantepenaeus aztecus)_: 
 http://46.4.36.142:8080/findExternalUrlForTaxon/Farfantepenaeus%20aztecus
+
+Find urls that point to images on eol for taxon with external id **EOL:276287** http://trophicgraph.com:8080/images/EOL:276287
+
+Find urls that point to images on eol for taxon with external id **urn:lsid:itis.gov:itis_tsn:165653**:
+http://trophicgraph.com:8080/images/urn:lsid:itis.gov:itis_tsn:165653
