@@ -2,9 +2,9 @@ This wiki gives information on a REST service interface to [EOL's GloBI data](ht
 
 # Examples
 
-Find all distinct predators of rat _(Rattus rattus)_: http://46.4.36.142:8080/prey/Rattus%20rattus/listPredators
+Find all distinct predators of rat _(Rattus rattus)_: http://46.4.36.142:8080/Rattus%20rattus/preyedUponBy
 
-Find all distinct prey of humans _(Homo sapiens)_: http://46.4.36.142:8080/predator/Homo%20sapiens/listPrey
+Find all distinct prey of humans _(Homo sapiens)_: http://46.4.36.142:8080/Homo%20sapiens/preysOn
 
 Find available taxa with known interactions starting with Ario: http://46.4.36.142:8080/findTaxon/Ario
 
