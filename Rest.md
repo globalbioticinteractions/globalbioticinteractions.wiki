@@ -3,8 +3,8 @@ This wiki gives information on a REST service interface to [EOL's GloBI data](ht
 # Examples
 
 ## Interactions
-Find all available interaction at a specific latitude 18.24829 and longitude -66.49989:
-http://trophicgraph.com:8080/interaction?lat=18.24829&lng=-66.49989
+### Distinct taxa interactions
+Examples below return all **distinct** predator or prey of a specific taxon.
 
 Find all distinct predators of rat _(Rattus rattus)_: http://46.4.36.142:8080/taxon/Rattus%20rattus/preyedUponBy
 
@@ -16,9 +16,21 @@ Find available taxa with known interactions starting with Ario: http://46.4.36.1
 
 Find taxa that closely or loosely match _(Homo SALIents)_: http://46.4.36.142:8080/findCloseMatchesForTaxon/Homo%20SALIents
 
+### show individual interaction observations (low level of details)
+Examples below return all observed interaction with predator or prey of a specific taxon.
+
 Find all predator observations that ate blue crab _(Callinectes sapidus)_: http://46.4.36.142:8080/taxon/Callinectes%20sapidus/preyedUponBy?includeObservations=true
 
 Find prey for observations of predator hardhead catfish _(Ariopsis felis)_: http://46.4.36.142:8080/taxon/Ariopsis%20felis/preysOn?includeObservations=true
+
+### Spatially restricted (point and box)
+For each of the observation or distinct interaction queries, you can add lat/lng (point) or nw_lat/nw_lng/se_lat/se_lng spatial search parameters.  The former restricts by a specific point, the latter selects all locations with a rectangular search are defined by the north west (upper left) and south east (lower right) coordinates.
+
+Find all available interaction at a specific latitude 18.24829 and longitude -66.49989:
+http://trophicgraph.com:8080/interaction?lat=18.24829&lng=-66.49989
+
+Find all available observed prey of hardhead catfish _(Ariopsis felis)_  in a rectangular search area with northwest corner at latitude 29.3 and latitude -97.0 and southeast corner at latitude 26.3 and longitude -96.1  :
+http://trophicgraph.com:8080/taxon/Ariopsis%20felis/preysOn?includeObservations=true&nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1
 
 ## Taxon Information like images or overview pages
 Find urls that point to images on eol for taxon with external id **EOL:276287**: 
