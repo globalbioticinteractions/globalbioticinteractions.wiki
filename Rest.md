@@ -6,7 +6,7 @@ This wiki gives information on a REST service interface to [EOL's GloBI data](ht
 ### Shortest paths
 List all shortest paths that connects two taxa in the species interaction graph/web: http://trophicgraph.com:8080/shortestPathsBetweenTaxon/Homo%20sapiens/andTaxon/Rattus%20rattus
 
-Result containing ```"Homo sapiens", "Aves", "Diptera", "Rattus rattus"``` means: Homo sapiens (humans) interact with [Aves](http://eol.org/pages/695/overview) (birds) who interact with [Diptera](http://eol.org/pages/421/overview) (true flies, mosquitoes and gnats) who interact with [Rattus rattus](http://eol.org/pages/328447/overview) (rats). 
+Result containing ```"Homo sapiens", "Aves", "Diptera", "Rattus rattus"``` means that a shortest interaction paths from a human to a rat is: Homo sapiens (humans) interact with [Aves](http://eol.org/pages/695/overview) (birds) who interact with [Diptera](http://eol.org/pages/421/overview) (true flies, mosquitoes and gnats) who interact with [Rattus rattus](http://eol.org/pages/328447/overview) (rats). 
 
 ### Distinct Taxa Interactions
 Examples below return all **distinct** predator or prey of a specific taxon.
