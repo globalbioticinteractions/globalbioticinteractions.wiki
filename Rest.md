@@ -22,6 +22,8 @@ Find prey for observations of predator hardhead catfish _(Ariopsis felis)_: http
 ### Spatial Interaction Search Parameters (point and box search)
 For each of the observation or distinct interaction queries, you can add lat/lng (point) or nw_lat/nw_lng/se_lat/se_lng spatial search parameters.  The former restricts by a specific point, the latter selects all locations with a rectangular search are defined by the north west (upper left) and south east (lower right) coordinates.
 
+Find all distinct locations at which interactions have been observed: http://trophicgraph.com:8080/interactions
+
 Find all available interaction at a specific latitude 18.24829 and longitude -66.49989:
 http://trophicgraph.com:8080/interaction?lat=18.24829&lng=-66.49989
 
