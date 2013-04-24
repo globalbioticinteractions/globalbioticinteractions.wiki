@@ -3,6 +3,9 @@ This wiki gives information on a REST service interface to [EOL's GloBI data](ht
 # GloBI REST API Examples
 
 ## Interactions
+### Shortest paths
+List all shortest paths that connects two taxa in the species interaction graph/web: http://trophicgraph.com:8080/shortestPathsBetweenTaxon/Homo%20sapiens/andTaxon/Rattus%20rattus
+
 ### Distinct Taxa Interactions
 Examples below return all **distinct** predator or prey of a specific taxon.
 
