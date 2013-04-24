@@ -33,7 +33,7 @@ Find all available observed prey of hardhead catfish _(Ariopsis felis)_  in a re
 http://trophicgraph.com:8080/taxon/Ariopsis%20felis/preysOn?includeObservations=true&nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1
 
 Find all distinct predators of observed prey of  brown shrimp _(Farfantepenaeus aztecus)_  in a rectangular search area with northwest corner at latitude 29.3 and latitude -97.0 and southeast corner at latitude 26.3 and longitude -96.1  :
-http://trophicgraph.com:8080/taxon/Ariopsis%20felis/preyedUponBy?nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1
+http://trophicgraph.com:8080/taxon/Farfantepenaeus%20aztecus/preyedUponBy?nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1
 
 ## Taxon Information (images, overview pages)
 Find urls that point to images on eol for taxon with external id **EOL:276287**: 
