@@ -12,7 +12,7 @@ Find all distinct prey of human _(Homo sapiens)_ at exactly at latitude 39.76 an
 
 Find all distinct prey of humans _(Homo sapiens)_: http://46.4.36.142:8080/taxon/Homo%20sapiens/preysOn
 
-### Individual Interaction Observations (low level of details)
+### Individual Interaction Observations (low level of detail)
 Examples below return all observed interaction with predator or prey of a specific taxon.
 
 Find all predator observations that ate blue crab _(Callinectes sapidus)_: http://46.4.36.142:8080/taxon/Callinectes%20sapidus/preyedUponBy?includeObservations=true
