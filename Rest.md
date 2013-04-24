@@ -8,8 +8,6 @@ Examples below return all **distinct** predator or prey of a specific taxon.
 
 Find all distinct predators of rat _(Rattus rattus)_: http://46.4.36.142:8080/taxon/Rattus%20rattus/preyedUponBy
 
-Find all distinct prey of human _(Homo sapiens)_ at exactly at latitude 39.76 and longitude -98.5: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?lat=39.76&lng=-98.5
-
 Find all distinct prey of humans _(Homo sapiens)_: http://46.4.36.142:8080/taxon/Homo%20sapiens/preysOn
 
 ### Individual Interaction Observations (low level of detail)
@@ -23,6 +21,8 @@ Find prey for observations of predator hardhead catfish _(Ariopsis felis)_: http
 For each of the observation or distinct interaction queries, you can add lat/lng (point) or nw_lat/nw_lng/se_lat/se_lng spatial search parameters.  The former restricts by a specific point, the latter selects all locations with a rectangular search are defined by the north west (upper left) and south east (lower right) coordinates.
 
 Find all distinct locations at which interactions have been observed: http://trophicgraph.com:8080/locations
+
+Find all distinct prey of human _(Homo sapiens)_ at exactly at latitude 39.76 and longitude -98.5: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?lat=39.76&lng=-98.5
 
 Find all available interaction at a specific latitude 18.24829 and longitude -66.49989:
 http://trophicgraph.com:8080/interaction?lat=18.24829&lng=-66.49989
