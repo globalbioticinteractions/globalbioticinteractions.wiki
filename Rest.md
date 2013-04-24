@@ -4,11 +4,11 @@ This wiki gives information on a REST service interface to [EOL's GloBI data](ht
 
 ## Interactions
 ### Shortest paths
-List all shortest paths that connect humans (_Homo sapiens_) with rats (_Rattus rattus_) in the species interaction graph/web: http://trophicgraph.com:8080/shortestPathsBetweenTaxon/Homo%20sapiens/andTaxon/Rattus%20rattus
+List all shortest paths that connect humans _(Homo sapiens)_ with rats _(Rattus rattus)_ in the species interaction graph/web: http://trophicgraph.com:8080/shortestPathsBetweenTaxon/Homo%20sapiens/andTaxon/Rattus%20rattus
 
-Result containing ```"Homo sapiens", "Aves", "Diptera", "Rattus rattus"``` means that a shortest interaction paths from a human to a rat is: Homo sapiens (humans) interact with [Aves](http://eol.org/pages/695/overview) (birds) who interact with [Diptera](http://eol.org/pages/421/overview) (true flies, mosquitoes and gnats) who interact with [Rattus rattus](http://eol.org/pages/328447/overview) (rats). 
+Result containing ```"Homo sapiens", "Aves", "Diptera", "Rattus rattus"``` means that a shortest interaction paths from a human to a rat is: humans _(Homo sapiens)_ interact with [birds](http://eol.org/pages/695/overview) _(Aves)_ who interact with [true flies, mosquitoes and gnats](http://eol.org/pages/421/overview) _(Diptera)_ who interact with [rats](http://eol.org/pages/328447/overview) _(Rattus rattus)_ . 
 
-List all shortest paths that connect humans (_Homo sapiens_) and a a marine isopod parasite called __Cymothoa excisa__ in the species interaction graph/web: 
+List all shortest paths that connect humans _(Homo sapiens)_ and a [marine isopod parasite](http://repositories.lib.utexas.edu/handle/2152/ETD-UT-2012-08-6285) _(Cymothoa excisa)_ in the species interaction graph/web: 
 http://trophicgraph.com:8080/shortestPathsBetweenTaxon/Homo%20sapiens/andTaxon/Cymothoa%20excisa
 
 Note that interactions include predation, but also parasitic and other types of interactions.
