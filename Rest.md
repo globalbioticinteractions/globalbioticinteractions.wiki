@@ -12,10 +12,6 @@ Find all distinct prey of human _(Homo sapiens)_ at exactly at latitude 39.76 an
 
 Find all distinct prey of humans _(Homo sapiens)_: http://46.4.36.142:8080/taxon/Homo%20sapiens/preysOn
 
-Find available taxa with known interactions starting with Ario: http://46.4.36.142:8080/findTaxon/Ario
-
-Find taxa that closely or loosely match _(Homo SALIents)_: http://46.4.36.142:8080/findCloseMatchesForTaxon/Homo%20SALIents
-
 ### Individual Interaction Observations (low level of details)
 Examples below return all observed interaction with predator or prey of a specific taxon.
 
@@ -35,7 +31,7 @@ http://trophicgraph.com:8080/taxon/Ariopsis%20felis/preysOn?includeObservations=
 Find all distinct predators of observed prey of  brown shrimp _(Farfantepenaeus aztecus)_  in a rectangular search area with northwest corner at latitude 29.3 and latitude -97.0 and southeast corner at latitude 26.3 and longitude -96.1  :
 http://trophicgraph.com:8080/taxon/Farfantepenaeus%20aztecus/preyedUponBy?nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1
 
-## Taxon Information (images, overview pages)
+## Taxon Information (images, overview pages, taxon name lookup)
 Find urls that point to images on eol for taxon with external id **EOL:276287**: 
 http://trophicgraph.com:8080/images/EOL:276287
 
@@ -44,3 +40,7 @@ http://46.4.36.142:8080/findExternalUrlForTaxon/Farfantepenaeus%20aztecus
 
 Find an url that points to an overview page of taxon with external id **EOL:344212**: 
 http://46.4.36.142:8080/findExternalUrlForExternalId/EOL:344212
+
+Find available taxa with known interactions starting with Ario: http://46.4.36.142:8080/findTaxon/Ario
+
+Find taxa that closely or loosely match _(Homo SALIents)_: http://46.4.36.142:8080/findCloseMatchesForTaxon/Homo%20SALIents
