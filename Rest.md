@@ -1,6 +1,6 @@
 This wiki gives information on a REST service interface to [EOL's GloBI data](http://github.com/jhpoelen/eol-globi-data/wiki).
 
-# Examples
+# GloBI REST Api Examples
 
 ## Interactions
 ### Distinct Taxa Interactions
