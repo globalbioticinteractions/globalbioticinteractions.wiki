@@ -1,6 +1,6 @@
-This wiki gives information on a REST service interface to [EOL's GloBI data](http://github.com/jhpoelen/eol-globi-data/wiki).
+This wiki gives information on a REST service interface to [EOL's GloBI data](http://github.com/jhpoelen/eol-globi-data/wiki). The goal is this API is to provide (easy) access to interaction data for the purpose of integrating the data into wikis, custom webpages or other interaction exploration tools.
 
-# GloBI REST Api Examples
+# GloBI REST API Examples
 
 ## Interactions
 ### Distinct Taxa Interactions
