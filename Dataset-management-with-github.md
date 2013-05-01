@@ -15,6 +15,6 @@ You should now have a local version of the eol-gloib-data repository.  The inter
 ## Step 5 - commit and sync 
 Now that changes are made and you'd like to upload them to github: commit and sync. 
 
-## Step 6 - done!
-
+## Step 6 - verify
+Go to https://github.com/jhpoelen/eol-globi-data/commits/master and verify that the changes you have committed actually made it all the way to github.com
 
