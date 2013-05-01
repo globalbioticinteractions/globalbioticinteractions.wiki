@@ -1,4 +1,4 @@
-This page contains a step-by-step instructions on how to update or add an interaction dataset to the eol-globi-data project.
+This page contains a step-by-step instructions on how to manage a interaction dataset in the eol-globi-data project.
 
 ## Step 1 - get access 
 You have to be granted permission to add / update datasets to this repository.  Simply open an issue to request this.
