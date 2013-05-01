@@ -15,6 +15,9 @@ GloBI contains code to normalize and integrate existing species-interaction data
 #Taxonomy Matching
 As part of the species-interaction normalization process, GloBI provides mechanisms for robust taxonomy matching. Please see [[Taxonomy Matching]] for more information.
 
+#Dataset Management
+Most original dataset are managed in this github repository.  For a step-by-step plan to update/ edit datasets, please visit [[Dataset Management with GitHub]].
+
 #Accessing Normalized Species Interaction Data
 
 There are roughly three ways you can get access to normalized species interaction data: flat files, REST service and neo4j server instance.  
