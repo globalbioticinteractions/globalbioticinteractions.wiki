@@ -10,7 +10,7 @@ If you are not familiar with github, download [GitHub for windows](http://window
 Search for repository jhpoelen/eol-globi-data and clone it.
 
 ## Step 4 - Make Changes in Datasets
-You should now have a local version of the eol-gloib-data repository.  The interaction datasets now sit on your local computer, ready to be edited.  Go to directory ```eol-globi-data-tool/main/resources/org/eol/globi/data/``` to access the root of the datasets.  The folders are organized by last name of contributor, or project name.  Use your favorite editor to make changes.  
+You should now have a local version of the eol-gloib-data repository.  The interaction datasets now sit on your local computer, ready to be edited.  Go to directory ```eol-globi-data-tool/src/main/resources/org/eol/globi/data/``` to access the root of the datasets.  The folders are organized by last name of contributor, or project name.  Use your favorite editor to make changes.  
 
 ## Step 5 - Commit and Sync 
 Now that changes are made and you'd like to upload them to github: commit and sync. 
