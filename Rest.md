@@ -20,10 +20,14 @@ Find all distinct predators of rat _(Rattus rattus)_: http://46.4.36.142:8080/ta
 
 Find all distinct prey of humans _(Homo sapiens)_: http://46.4.36.142:8080/taxon/Homo%20sapiens/preysOn
 
+Find all prey items classified as birds _(Aves)_ of humans _(Homo sapiens)_: http://46.4.36.142:8080/taxon/Homo%20sapiens/preysOn/Aves
+
 ### Individual Interaction Observations (low level of detail)
 Examples below return all observed interaction with predator or prey of a specific taxon.
 
 Find all predator observations that ate blue crab _(Callinectes sapidus)_: http://46.4.36.142:8080/taxon/Callinectes%20sapidus/preyedUponBy?includeObservations=true
+
+Find all observations of humans _(Homo sapiens)_ that ate birds _(Aves)_: http://46.4.36.142:8080/taxon/Homo%20sapiens/preysOn/Aves?includeObservations=true
 
 Find prey for observations of predator hardhead catfish _(Ariopsis felis)_: http://46.4.36.142:8080/taxon/Ariopsis%20felis/preysOn?includeObservations=true
 
