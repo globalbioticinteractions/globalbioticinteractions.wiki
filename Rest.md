@@ -3,6 +3,9 @@ This wiki gives information on a REST service interface to [EOL's GloBI data](ht
 # GloBI REST API Examples
 
 ## Interactions
+### Supported Interaction Types
+List all the supported interaction types : http://trophicgraph.com:8080/interactionTypes
+
 ### Shortest paths
 List all shortest paths that connect humans _(Homo sapiens)_ with rats _(Rattus rattus)_ in the species interaction graph/web: http://trophicgraph.com:8080/shortestPathsBetweenTaxon/Homo%20sapiens/andTaxon/Rattus%20rattus
 
