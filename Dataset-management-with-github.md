@@ -39,7 +39,7 @@ You have to be granted permission to add / update datasets to this repository.  
 Login to http://github.com using your credentials
 
 ## Step 3 - Navigate to Dataset
-Most datasets are available at this location: https://github.com/jhpoelen/eol-globi-data/tree/master/eol-globi-data-tool/src/main/resources/org/eol/globi/data/ . Simply click on the link and find the dataset you'd like to update (e.g. (GoMexSI King Mackerel Dataset)[https://github.com/jhpoelen/eol-globi-data/tree/master/eol-globi-data-tool/src/main/resources/org/eol/globi/data/gomexsi_km])
+Most datasets are available at this location: https://github.com/jhpoelen/eol-globi-data/tree/master/eol-globi-data-tool/src/main/resources/org/eol/globi/data/ . Simply click on the link and find the dataset you'd like to update (e.g. [GoMexSI King Mackerel Dataset](https://github.com/jhpoelen/eol-globi-data/tree/master/eol-globi-data-tool/src/main/resources/org/eol/globi/data/gomexsi_km))
 
 ## Step 4 - Select the data file, and open editor.
 Click on file you'd like to change.  Now click "edit" to open the web editor.
