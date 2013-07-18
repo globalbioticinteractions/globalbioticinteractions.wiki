@@ -7,19 +7,16 @@ Welcome to the trophic-graph wiki!
 The mission of this project is to find efficient ways to normalize and integrate species-interaction data. By making this data readily available, GloBI will enable researchers and enthusiasts to answer questions about localized, one-to-one species interactions and big-picture changes in species interactions over time. For example, GloBI can answer which species an Angel Shark _(Squatina_ _squatina)_ eats in the Gulf of Mexico, or return the results of a query for the number of Angel Sharks feeding in the Gulf of Mexico between 2005 and 2010.
 
 #FAQ
-How do I . . . 
+##How do I . . . 
 
-... correct taxonomic names (e.g. Homo saliens --> Homo sapiens) without changing the original data file? 
+###... correct taxonomic names (e.g. Homo saliens --> Homo sapiens) without changing the original data file? 
+See [[Taxonomy-Matching#submitting-name-corrections]].
 
- See [[Taxonomy-Matching#submitting-name-corrections]].
+###... update an existing dataset? 
+See [[Dataset-management-with-github]] for instructions.
 
-... update an existing dataset? 
-
- See [[Dataset-management-with-github]] for instructions.
-
-... submit a new dataset?
-
- [Submit a new issue](../issues/new) and attach the dataset / url you'd like to include in GLoBI.
+###... submit a new dataset?
+[Submit a new issue](../issues/new) and attach the dataset / url you'd like to include in GLoBI.
 
 #Support and Community
 This project is funded by EOL's [Rubenstein Fellowship Program 2013](http://eol.org/info/485) and would not be possible without the hard work and dedication of academic, government, and citizen scientists around the world that have gathered species interaction data and shared their datasets. For more news about our efforts, please visit [our blog](http://globalbioticinteractions.wordpress.com).
