@@ -34,6 +34,14 @@ Find all observations of humans _(Homo sapiens)_ that ate birds _(Aves)_: http:/
 
 Find prey for observations of predator hardhead catfish _(Ariopsis felis)_: http://46.4.36.142:8080/taxon/Ariopsis%20felis/preysOn?includeObservations=true
 
+### CSV Raw data query #
+
+http://trophicgraph:8080/taxon/Rattus%20rattus/preyedUponBy?type=csv&includeObservations=true
+
+or even:
+
+http://trophicgraph.com:8080/taxon/Ariopsis%20felis/preysOn?includeObservations=true&nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1&type=csv
+
 ### Spatial Interaction Search Parameters (point and box search)
 For each of the observation or distinct interaction queries, you can add lat/lng (point) or nw_lat/nw_lng/se_lat/se_lng spatial search parameters.  The former restricts by a specific point, the latter selects all locations with a rectangular search are defined by the north west (upper left) and south east (lower right) coordinates.
 
