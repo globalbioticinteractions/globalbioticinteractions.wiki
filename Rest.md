@@ -1,5 +1,14 @@
 This wiki gives information on a REST service interface to [EOL's GloBI data](http://github.com/jhpoelen/eol-globi-data/wiki). The goal is this API is to provide (easy) access to interaction data for the purpose of integrating the data into wikis, custom webpages or other interaction exploration tools.
 
+# GloBI REST API return formats
+
+The following return format are supported:
+ 1. csv - returns results in tabular comma separated value (csv) format
+ 2. json - returns results in tabular json format: fairly compact notation because column/ property names aren't repeated, but harder to parse.   
+ 3. json.v2 - returns results in denormalized json format: not efficient notation when optimizing for result download speed, but easy to parse.
+
+You can specify the result type by setting ```type=csv```, ```type=json```, or ```type=json.v2``` as a query parameters.  For example, url for requesting the list of the prey items of _Homo sapiens_ in json.v2 format would look like: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?type=json.v2 .  A csv result format can would be more like: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?type=csv .
+
 # GloBI REST API Examples
 
 ## Interactions
