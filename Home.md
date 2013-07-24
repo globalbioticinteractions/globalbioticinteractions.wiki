@@ -34,7 +34,7 @@ Most original dataset are managed in this github repository.  For a step-by-step
 
 There are roughly three ways you can get access to normalized species interaction data: flat files, REST service and neo4j server instance.  
 
-##Access via Flat files 
+##Access via Data File Downloads
 Use the table below to download an exported dataset in various formats.
 
  Name | Description | Link
@@ -42,7 +42,7 @@ Use the table below to download an exported dataset in various formats.
  normalized datasets Neo4j | dump of http://neo4j.org with normalized datasets |  [Neo4j graph db tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-neo4j-graph-db.tar.gz)
  darwin core archive | darwin core archive of species interaction data and related | [darwin code archive tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-csv-all.tar.gz)
 
-## Access via REST service
+## Access via REST Service
 Use our test service described at [[rest]] wiki page provides a window into the species interaction data that allows for easy (web) integration of the data.  The rest service layer source code can be found [here](https://github.com/jhpoelen/eol-globi-data/tree/master/eol-globi-rest).
 
 ## Access via Neo4j Server 
