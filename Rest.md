@@ -7,7 +7,9 @@ The following return format are supported:
  2. json - returns results in tabular json format: fairly compact notation because column/ property names aren't repeated, but harder to parse.   
  3. json.v2 - returns results in denormalized json format: not efficient notation when optimizing for result download speed, but easy to parse.
 
-You can specify the result type by setting ```type=csv```, ```type=json```, or ```type=json.v2``` as a query parameters.  For example, url for requesting the list of the prey items of _Homo sapiens_ in json.v2 format would look like: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?type=json.v2 .  A csv result format can would be more like: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?type=csv .
+You can specify the result type by setting ```type=csv```, ```type=json```, or ```type=json.v2``` as a query parameters.  
+
+For example, url for requesting the list of the prey items of _Homo sapiens_ in json.v2 format would look like: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?type=json.v2 .  A csv result format can would be more like: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?type=csv&includeObservations=true .
 
 # GloBI REST API Examples
 
