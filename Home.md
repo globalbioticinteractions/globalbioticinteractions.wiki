@@ -1,4 +1,4 @@
-Welcome to the trophic-graph wiki!
+Welcome to EOL's Global Biotic Interactions (GloBI) wiki!
 ==================================
 
 [![Build Status](https://travis-ci.org/jhpoelen/eol-globi-data.png?branch=master)](https://travis-ci.org/jhpoelen/eol-globi-data)
