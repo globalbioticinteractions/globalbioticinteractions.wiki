@@ -9,7 +9,7 @@ The mission of this project is to find efficient ways to normalize and integrate
 #FAQ
 ##How do I . . . 
 
-###... access original datasets
+###... access original datasets?
 Most original datasets are archived here https://github.com/jhpoelen/eol-globi-data/tree/master/eol-globi-data-tool/src/main/resources/org/eol/globi/data/ . 
 
 ###... correct taxonomic names (e.g. Homo saliens --> Homo sapiens) without changing the original data file? 
