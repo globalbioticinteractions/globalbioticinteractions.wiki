@@ -77,6 +77,10 @@ http://trophicgraph.com:8080/taxon/Farfantepenaeus%20aztecus/preyedUponBy?nw_lat
 Find urls that point to images on eol for taxon with external id **EOL:276287**: 
 http://trophicgraph.com:8080/images/EOL:276287
 
+Find urls that point to images on eol for taxon with name: 
+http://trophicgraph.com:8080/imagesForName/Homo%20sapiens
+
+
 Find an url that points to an overview page of brown shrimp _(Farfantepenaeus aztecus)_: 
 http://46.4.36.142:8080/findExternalUrlForTaxon/Farfantepenaeus%20aztecus
 
