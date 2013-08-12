@@ -43,7 +43,9 @@ Use the table below to download an exported dataset in various formats.
  Name | Description | Link
  --- | --- | ---
  normalized datasets Neo4j | dump of http://neo4j.org with normalized datasets |  [Neo4j graph db tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-neo4j-graph-db.tar.gz)
- darwin core archive | darwin core archive of species interaction data and related | [darwin code archive tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-csv-all.tar.gz)
+ darwin core archive | darwin core archive of species interaction data and related | [darwin code archive tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-darwin-core.tar.gz)
+ owl/turtle archive | archive of species interaction data expressed in globi and associated ontologies using owl/turtle | [owl/turtle archive tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-owl.tar.gz)
+
 
 ## Access via REST Service
 Use our test service described at [[rest]] wiki page provides a window into the species interaction data that allows for easy (web) integration of the data.  The rest service layer source code can be found [here](https://github.com/jhpoelen/eol-globi-data/tree/master/eol-globi-rest).
