@@ -38,13 +38,13 @@ To access normalized species interaction data you can download data archives, ja
 
  Name | Description | Link
  --- | --- | ---
- GloBI REST API | species interaction API to help integrate interaction data into your (web) app | see [[rest]] wiki for some example
-GloBI javascript libraries | for embedding interaction data (and widgets) into your web app | [eol-globi-js](http://github.com/jhpoelen/eol-globi-js) for widgets and [eol-globi-data-js](http://github.com/jhpoelen/eol-globi-data-js) for data api
+ globi rest api | species interaction api to help integrate interaction data into your (web) app | see [[rest]] wiki for some example
+globi javascript libraries | for embedding interaction data (and widgets) into your web app | [eol-globi-js](http://github.com/jhpoelen/eol-globi-js) for widgets and [eol-globi-data-js](http://github.com/jhpoelen/eol-globi-data-js) for data api
  [darwin core archive](https://en.wikipedia.org/wiki/Darwin_Core_Archive) | darwin core archive of species interaction data and related | [darwin code archive tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-darwin-core.tar.gz)
  [rdf turtle](http://www.w3.org/TeamSubmission/turtle/) archive | archive of species interaction data expressed in globi and associated ontologies in rdf/turtle format | [rdf/turtle archive tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-ttl.tar.gz)
- [neo4j REST API](http://docs.neo4j.org/chunked/snapshot/rest-api.html) | execute Cypher queries or use other [neo4j rest api](http://docs.neo4j.org/chunked/snapshot/rest-api.html) operations |  [Neo4j Data Browser](http://tinyurl.com/whatmammalsdohumanseat), mpre [examples](https://github.com/jhpoelen/eol-globi-service/wiki)
+ [neo4j rest api](http://docs.neo4j.org/chunked/snapshot/rest-api.html) | execute Cypher queries or use other [neo4j rest api](http://docs.neo4j.org/chunked/snapshot/rest-api.html) operations |  [Neo4j Data Browser](http://tinyurl.com/whatmammalsdohumanseat), more [examples](https://github.com/jhpoelen/eol-globi-service/wiki)
  [neo4j](http://neo4j.org) graphdb archive | dump of http://neo4j.org with normalized datasets |  [neo4j graph db tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-neo4j-graph-db.tar.gz)
- [SPARQL](https://en.wikipedia.org/wiki/SPARQL) endpoint | exposing interaction data using [globi ontology](/eol-globi-ontology) | [sparql console](http://trophicgraph.com:3030)
+ [sparql](https://en.wikipedia.org/wiki/SPARQL) endpoint | exposing interaction data using [globi ontology](/eol-globi-ontology) and [jena's fuseki](https://jena.apache.org/documentation/serving_data/) | [sparql console](http://trophicgraph.com:3030), endpoint available at http://trophicgraph.com:3030/globi/sparql
  
 #Generating Normalized Datasets
 `mvn clean install` runs tests, builds the eol-globi-data tool, normalizes the imported datasets, and exports the normalized data to various data archives such as a neo4j graphdb, darwin core archive and rdf/turtle archive. This process might take awhile, depending on your network and computer configuration. 
