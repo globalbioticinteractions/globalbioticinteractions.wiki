@@ -40,15 +40,15 @@ To access normalized species interaction data you can download data archives, or
  --- | --- | ---
  GloBI REST API | species interaction API to help integrate interaction data into your (web) app | see [[rest]] wiki for some example
  [darwin core archive](https://en.wikipedia.org/wiki/Darwin_Core_Archive) | darwin core archive of species interaction data and related | [darwin code archive tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-darwin-core.tar.gz)
- [rdf turtle](http://www.w3.org/TeamSubmission/turtle/) archive | archive of species interaction data expressed in globi and associated ontologies in rdf/turtle format | [rdf/turtle archive tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-owl.ttl.gz)
- [Neo4j REST API](http://docs.neo4j.org/chunked/snapshot/rest-api.html) | execute Cypher queries or use other [neo4j rest api](http://docs.neo4j.org/chunked/snapshot/rest-api.html) operations |  [Neo4j Data Browser](http://tinyurl.com/whatmammalsdohumanseat)
- [neo4j](http://neo4j.org) graphdb archive | dump of http://neo4j.org with normalized datasets |  [Neo4j graph db tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-neo4j-graph-db.tar.gz)
+ [rdf turtle](http://www.w3.org/TeamSubmission/turtle/) archive | archive of species interaction data expressed in globi and associated ontologies in rdf/turtle format | [rdf/turtle archive tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-ttl.tar.gz)
+ [neo4j REST API](http://docs.neo4j.org/chunked/snapshot/rest-api.html) | execute Cypher queries or use other [neo4j rest api](http://docs.neo4j.org/chunked/snapshot/rest-api.html) operations |  [Neo4j Data Browser](http://tinyurl.com/whatmammalsdohumanseat), mpre [examples](https://github.com/jhpoelen/eol-globi-service/wiki)
+ [neo4j](http://neo4j.org) graphdb archive | dump of http://neo4j.org with normalized datasets |  [neo4j graph db tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-neo4j-graph-db.tar.gz)
  [SPARQL](https://en.wikipedia.org/wiki/SPARQL) endpoint | exposing interaction data using [globi ontology](/eol-globi-ontology) | [sparql console](http://trophicgraph.com:3030)
  
 #Generating Normalized Datasets
-`mvn clean install` runs tests, builds the eol-globi-data tool, normalizes the imported datasets, and exports the normalized data to both a Neo4j graph database and an archive of CSV files. This process might take awhile, depending on your network and computer configuration. 
+`mvn clean install` runs tests, builds the eol-globi-data tool, normalizes the imported datasets, and exports the normalized data to various data archives such as a neo4j graphdb, darwin core archive and rdf/turtle archive. This process might take awhile, depending on your network and computer configuration. 
 
-As part of this Maven build, the eol-globi-data tool is executed in module ```eol-globi-datasets``` and imports, normalizes, integrates, and exports the biotic interaction datasets. Exported formats of the normalized and integrated datasets include a Neo4j graph database and various flat files (e.g., CSV).  
+As part of this Maven build, the eol-globi-data tool is executed in module ```eol-globi-datasets``` and imports, normalizes, integrates, and exports the biotic interaction datasets. 
 
 The datasets below are (re-)created daily.  A list of interaction dataset contributors can be found [here](http://trophicgraph.com/data_contributors).
 
