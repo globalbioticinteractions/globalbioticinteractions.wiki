@@ -33,32 +33,24 @@ As part of the species-interaction normalization process, GloBI provides mechani
 #Dataset Management
 Most original dataset are managed in this github repository.  For a step-by-step plan to update/ edit datasets, please visit [[Dataset Management with GitHub]].
 
-#Accessing Normalized Species Interaction Data
-
-There are roughly three ways you can get access to normalized species interaction data: flat files, REST service and neo4j server instance.  
-
-##Access via Data File Downloads
-Use the table below to download an exported dataset in various formats.
+#Accessing Species Interaction Data
+To access normalized species interaction data you can download data archives, or use one of the available web services. The table below gives an overview of ways to access the data.
 
  Name | Description | Link
  --- | --- | ---
- normalized datasets Neo4j | dump of http://neo4j.org with normalized datasets |  [Neo4j graph db tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-neo4j-graph-db.tar.gz)
- darwin core archive | darwin core archive of species interaction data and related | [darwin code archive tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-darwin-core.tar.gz)
- owl/turtle archive | archive of species interaction data expressed in globi and associated ontologies using owl/turtle | [owl/turtle archive tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-owl.tar.gz)
-
-
-## Access via REST Service
-Use our test service described at [[rest]] wiki page provides a window into the species interaction data that allows for easy (web) integration of the data.  The rest service layer source code can be found [here](https://github.com/jhpoelen/eol-globi-data/tree/master/eol-globi-rest).
-
-## Access via Neo4j Server 
-Use our test neo4j server to run (cypher) queries against the species interaction datasets.  For example queries, please see [GloBI Neo4j Server Wiki](http://github.com/jhpoelen/eol-globi-service).
+ GloBI REST API | species interaction API to help integrate interaction data into your (web) app | see [[rest]] wiki for some example
+ [darwin core archive](https://en.wikipedia.org/wiki/Darwin_Core_Archive) | darwin core archive of species interaction data and related | [darwin code archive tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-darwin-core.tar.gz)
+ [rdf turtle](http://www.w3.org/TeamSubmission/turtle/) archive | archive of species interaction data expressed in globi and associated ontologies in rdf/turtle format | [rdf/turtle archive tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-owl.ttl.gz)
+ [Neo4j REST API](http://docs.neo4j.org/chunked/snapshot/rest-api.html) | execute Cypher queries or use other [neo4j rest api](http://docs.neo4j.org/chunked/snapshot/rest-api.html) operations |  [Neo4j Data Browser](http://tinyurl.com/whatmammalsdohumanseat)
+ [neo4j](http://neo4j.org) graphdb archive | dump of http://neo4j.org with normalized datasets |  [Neo4j graph db tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-neo4j-graph-db.tar.gz)
+ [SPARQL](https://en.wikipedia.org/wiki/SPARQL) endpoint | exposing interaction data using [globi ontology](/eol-globi-ontology) | [sparql console](http://trophicgraph.com:3030)
  
 #Generating Normalized Datasets
 `mvn clean install` runs tests, builds the eol-globi-data tool, normalizes the imported datasets, and exports the normalized data to both a Neo4j graph database and an archive of CSV files. This process might take awhile, depending on your network and computer configuration. 
 
 As part of this Maven build, the eol-globi-data tool is executed in module ```eol-globi-datasets``` and imports, normalizes, integrates, and exports the biotic interaction datasets. Exported formats of the normalized and integrated datasets include a Neo4j graph database and various flat files (e.g., CSV).  
 
-The datasets below are (re-)created daily.  A list of interaction dataset contributors can be found [here](http://eol-globi-web.herokuapp.com/data_contributors).
+The datasets below are (re-)created daily.  A list of interaction dataset contributors can be found [here](http://trophicgraph.com/data_contributors).
 
 # Normalization Process
 [![Data Flow](http://www.websequencediagrams.com/cgi-bin/cdraw?lz=Y3JlYXRpbmcgZ2xvYmkgZGF0YXNldHMKCmNtZGxpbmUvY3Jvbi0-Z2l0aHViLmNvbTogY2xvbmUgZW9sLQAvBS1kYXRhACAPbWF2ZW46IG12biBjbGVhbiBkZXBsb3kKABMFABYJcnVuIGFsbCBhdXRvbWF0ZWQgdGVzdHMAFw8AgR0FAGAQLXRvb2wuamFyAEsIczMgUmVwb3NpdG9yeTogdXBsb2FkAIEWD3Rvb2wARxZub3JtYWxpemVkAIF6CCB1c2luZwCCCwUAKwwAURYALRJzIAo&s=modern-blue)](http://www.websequencediagrams.com/?lz=Y3JlYXRpbmcgZ2xvYmkgZGF0YXNldHMKCmNtZGxpbmUvY3Jvbi0-Z2l0aHViLmNvbTogY2xvbmUgZW9sLQAvBS1kYXRhACAPbWF2ZW46IG12biBjbGVhbiBkZXBsb3kKABMFABYJcnVuIGFsbCBhdXRvbWF0ZWQgdGVzdHMAFw8AgR0FAGAQLXRvb2wuamFyAEsIczMgUmVwb3NpdG9yeTogdXBsb2FkAIEWD3Rvb2wARxZub3JtYWxpemVkAIF6CCB1c2luZwCCCwUAKwwAURYALRJzIAo&s=modern-blue)
