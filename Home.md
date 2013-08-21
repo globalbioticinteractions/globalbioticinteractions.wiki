@@ -34,11 +34,12 @@ As part of the species-interaction normalization process, GloBI provides mechani
 Most original dataset are managed in this github repository.  For a step-by-step plan to update/ edit datasets, please visit [[Dataset Management with GitHub]].
 
 #Accessing Species Interaction Data
-To access normalized species interaction data you can download data archives, or use one of the available web services. The table below gives an overview of ways to access the data.
+To access normalized species interaction data you can download data archives, javascript libraries or use one of the available web services. The table below gives an overview of ways to access the data.
 
  Name | Description | Link
  --- | --- | ---
  GloBI REST API | species interaction API to help integrate interaction data into your (web) app | see [[rest]] wiki for some example
+globi javascript libraries | for embedding interaction data (and widgets) into your web app | [eol-globi-js](http://github.com/jhpoelen/eol-globi-js) for widgets and [eol-globi-data-js](http://github.com/jhpoelen/eol-globi-data-js) for data api
  [darwin core archive](https://en.wikipedia.org/wiki/Darwin_Core_Archive) | darwin core archive of species interaction data and related | [darwin code archive tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-darwin-core.tar.gz)
  [rdf turtle](http://www.w3.org/TeamSubmission/turtle/) archive | archive of species interaction data expressed in globi and associated ontologies in rdf/turtle format | [rdf/turtle archive tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-ttl.tar.gz)
  [neo4j REST API](http://docs.neo4j.org/chunked/snapshot/rest-api.html) | execute Cypher queries or use other [neo4j rest api](http://docs.neo4j.org/chunked/snapshot/rest-api.html) operations |  [Neo4j Data Browser](http://tinyurl.com/whatmammalsdohumanseat), mpre [examples](https://github.com/jhpoelen/eol-globi-service/wiki)
