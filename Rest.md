@@ -66,7 +66,8 @@ http://trophicgraph.com:8080/interaction?lat=18.24829&lng=-66.49989
 Find all available interaction in a rectangular search area with northwest corner at latitude 29.3 and latitude -97.0 and southeast corner at latitude 26.3 and longitude -96.1  :
 http://trophicgraph.com:8080/interaction?nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1
 
-
+Find all available interactions in rectangular area for specific source taxon _(Mammalia)_ and target taxon _(Actinopterygii)_ and _(Insecta)_: 
+http://trophicgraph.com:8080/interaction?nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1&sourceTaxon=Scomberomorus%20cavalla&targetTaxon=Actinopterygii&targetTaxon=Insecta
 Find all available observed prey of hardhead catfish _(Ariopsis felis)_  in a rectangular search area with northwest corner at latitude 29.3 and latitude -97.0 and southeast corner at latitude 26.3 and longitude -96.1  :
 http://trophicgraph.com:8080/taxon/Ariopsis%20felis/preysOn?includeObservations=true&nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1
 
