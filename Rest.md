@@ -89,6 +89,15 @@ http://46.4.36.142:8080/findExternalUrlForTaxon/Farfantepenaeus%20aztecus
 Find an url that points to an overview page of taxon with external id **EOL:344212**: 
 http://46.4.36.142:8080/findExternalUrlForExternalId/EOL:344212
 
+
 Find available taxa with known interactions starting with Ario: http://46.4.36.142:8080/findTaxon/Ario
 
+### Fuzzy search on scientific taxonomic ranks
 Find taxa that closely or loosely match _(Homo SALIents)_: http://46.4.36.142:8080/findCloseMatchesForTaxon/Homo%20SALIents
+
+Find taxa that closely or loosely match _(Mammelia)_, a misspelling of _(Mammalia)_, a scientific term for describing mammals. http://46.4.36.142:8080/findCloseMatchesForTaxon/Mammelia
+
+
+
+### Fuzzy search on common names
+Find taxa that closely match __Mencsh__, a misspelling of the __(Mensch)__ the german common name for human or man. http://46.4.36.142:8080/findCloseMatchesForTaxon/Mencsh
