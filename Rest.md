@@ -89,6 +89,22 @@ http://46.4.36.142:8080/findExternalUrlForTaxon/Farfantepenaeus%20aztecus
 Find an url that points to an overview page of taxon with external id **EOL:344212**: 
 http://46.4.36.142:8080/findExternalUrlForExternalId/EOL:344212
 
+Retrieve a list containing information about the contributors to GloBI:
+http://trophicgraph.com:8080/contributors
+
+Retrieve an externalUrl for studies associated to a study with title/ref **Palacios Sanchez 2001**:  
+http://trophicgraph.com:8080/findExternalUrlForStudy/Palacios%20Sanchez%202001
+
+where ```Palacios%20Sanchez%202001```is the study title reference used in url encoding.
+
+returns:
+```
+{"url":"http://research.myfwc.com/game/Survey.aspx?id=2969"}
+```
+
+when no study matches or no url is available, an empty json object, ```{}```, is returned. 
+
+
 
 Find available taxa with known interactions starting with Ario: http://46.4.36.142:8080/findTaxon/Ario
 
