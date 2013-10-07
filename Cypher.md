@@ -2,7 +2,7 @@ This page provides some examples on how to access [GloBI](../) using [neo4j](htt
 
 ## Cypher / REST query examples
 
-### List prey taxons for specific prey
+### List first 10 prey taxa for predator _Syacium papillosum_
 
 Look up first 10 distinct prey taxons for predator specimens that were classified as _Syacium papillosum_ and matched against external taxonomy.
 
