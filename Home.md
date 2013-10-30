@@ -9,6 +9,8 @@ The mission of this project is to find efficient ways to normalize and integrate
 #FAQ
 ##How do I . . . 
 
+###... get to the interaction data?
+There's many ways to access the GloBI interaction data.  Please see [#Accessing Species Interaction Data] for your options.
 ###... access original datasets?
 Most original datasets are archived here https://github.com/jhpoelen/eol-globi-data/tree/master/eol-globi-data-tool/src/main/resources/org/eol/globi/data/ . 
 
