@@ -19,7 +19,7 @@ This wiki gives information on a REST service interface to [EOL's GloBI data](ht
  description | examples
  --- | ---
  find close matches for available GloBI taxa by name | Find taxa that closely or loosely match _(Homo SALIents)_: http://trophicgraph.com:8080/findCloseMatchesForTaxon/Homo%20SALIents. Or, find taxa that closely or loosely match _(Mammelia)_, a misspelling of _(Mammalia)_, a scientific term for describing mammals. http://trophicgraph.com:8080/findCloseMatchesForTaxon/Mammelia . Or even by common name: find taxa that closely match __Mencsh__, a misspelling of the __(Mensch)__ the german common name for human or man. http://trophicgraph.com:8080/findCloseMatchesForTaxon/Mencsh
- Find images for taxon id (e.g. eol page id) | http://trophicgraph.com:8080/image/EOL:327955
+ Find images for taxon id (e.g. eol page id) | http://trophicgraph.com:8080/images/EOL:327955
  Find urls images of taxa | http://trophicgraph.com:8080/imagesForName/Homo%20sapiens
  Find an url for taxon page for taxon | Find url to information about Brown Shrimp _(Farfantepenaeus aztecus)_: http://46.4.36.142:8080/findExternalUrlForTaxon/Farfantepenaeus%20aztecus
 
