@@ -11,7 +11,26 @@ You can specify the result type by setting ```type=csv```, ```type=json```, or `
 
 For example, url for requesting the list of the prey items of _Homo sapiens_ in json.v2 format would look like: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?type=json.v2 .  A csv result format can would be more like: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?type=csv&includeObservations=true .
 
-# GloBI REST API Examples
+# GloBI REST API 
+
+ description |  example
+ --- | --- 
+ list support interaction types | http://trophicgraph.com:8080/interactionTypes 
+ shortest interaction path between two taxa | List all shortest paths that connect humans _(Homo sapiens)_ with rats _(Rattus rattus)_ in the species interaction graph/web: http://trophicgraph.com:8080/shortestPathsBetweenTaxon/Homo%20sapiens/andTaxon/Rattus%20rattus
+ find distinct prey (or any other [interaction type](http://trophicgraph.com:8080/interactionTypes)) of taxon | Find all predators of a rat _(Rattus rattus)_: http://trophicgraph.com:8080/taxon/Rattus%20rattus/preyedUponBy . Or, find taxa that humans _(Homo sapiens)_ prey on: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn
+ find distinct prey (or any other [interaction type](http://trophicgraph.com:8080/interactionTypes)) of a specific taxonomic rank | Find all birds _(Aves)_ that humans _(Homo sapiens)_ prey on: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn/Aves 
+ find all interaction observations for a specific taxon | Find all predator observations that ate blue crab _(Callinectes sapidus)_: http://46.4.36.142:8080/taxon/Callinectes%20sapidus/preyedUponBy?includeObservations=true
+ find all interaction observations between specific taxa | Find all birds _(Aves)_ that preyed on blue crab _(Callinectes sapidus)_: http://46.4.36.142:8080/taxon/Callinectes%20sapidus/preyedUponBy/Aves?includeObservations=true
+ find all interactions in a square spatial region | Find all available interaction in a rectangular search area with northwest corner at latitude 29.3 and latitude -97.0 and southeast corner at latitude 26.3 and longitude -96.1  : http://trophicgraph.com:8080/interaction?nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1 . Or, find all available interactions in rectangular area for specific source taxon _(Mammalia)_ and target taxa _(Actinopterygii)_ and _(Insecta)_: http://trophicgraph.com:8080/interaction?nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1&sourceTaxon=Scomberomorus%20cavalla&targetTaxon=Actinopterygii&targetTaxon=Insecta
+ find all locations at which interactions were observed | http://trophicgraph.com:8080/locations
+ find statistics and references to GloBI interaction data sets | http://trophicgraph.com:8080/contributors
+ find close matches for available GloBI taxa by name | ### Fuzzy search on scientific taxonomic ranks
+Find taxa that closely or loosely match _(Homo SALIents)_: http://46.4.36.142:8080/findCloseMatchesForTaxon/Homo%20SALIents. Or, find taxa that closely or loosely match _(Mammelia)_, a misspelling of _(Mammalia)_, a scientific term for describing mammals. http://46.4.36.142:8080/findCloseMatchesForTaxon/Mammelia
+
+### Fuzzy search on common names
+Find taxa that closely match __Mencsh__, a misspelling of the __(Mensch)__ the german common name for human or man. http://46.4.36.142:8080/findCloseMatchesForTaxon/Mencsh
+
+# More Examples
 
 ## Interactions
 ### Supported Interaction Types
@@ -81,7 +100,6 @@ http://trophicgraph.com:8080/images/EOL:276287
 
 Find urls that point to images on eol for taxon with name: 
 http://trophicgraph.com:8080/imagesForName/Homo%20sapiens
-
 
 Find an url that points to an overview page of brown shrimp _(Farfantepenaeus aztecus)_: 
 http://46.4.36.142:8080/findExternalUrlForTaxon/Farfantepenaeus%20aztecus
