@@ -12,22 +12,19 @@ This wiki gives information on a REST service interface to [EOL's GloBI data](ht
  find all interaction observations between specific taxa | Find all birds _(Aves)_ that preyed on blue crab _(Callinectes sapidus)_: http://46.4.36.142:8080/taxon/Callinectes%20sapidus/preyedUponBy/Aves?includeObservations=true
  find all interactions in a square spatial region | Find all available interaction in a rectangular search area with northwest corner at latitude 29.3 and latitude -97.0 and southeast corner at latitude 26.3 and longitude -96.1  : http://trophicgraph.com:8080/interaction?nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1 . Or, find all available interactions in rectangular area for specific source taxon _(Mammalia)_ and target taxa _(Actinopterygii)_ and _(Insecta)_: http://trophicgraph.com:8080/interaction?nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1&sourceTaxon=Scomberomorus%20cavalla&targetTaxon=Actinopterygii&targetTaxon=Insecta
  find all locations at which interactions were observed | http://trophicgraph.com:8080/locations
- --- | ---
  **taxon specific** | 
  find close matches for available GloBI taxa by name | Find taxa that closely or loosely match _(Homo SALIents)_: http://trophicgraph.com:8080/findCloseMatchesForTaxon/Homo%20SALIents. Or, find taxa that closely or loosely match _(Mammelia)_, a misspelling of _(Mammalia)_, a scientific term for describing mammals. http://trophicgraph.com:8080/findCloseMatchesForTaxon/Mammelia . Or even by common name: find taxa that closely match __Mencsh__, a misspelling of the __(Mensch)__ the german common name for human or man. http://trophicgraph.com:8080/findCloseMatchesForTaxon/Mencsh
  Find urls images of taxa | http://trophicgraph.com:8080/imagesForName/Homo%20sapiens
  Find an url for taxon page for taxon | Find url to information about Brown Shrimp _(Farfantepenaeus aztecus)_: http://46.4.36.142:8080/findExternalUrlForTaxon/Farfantepenaeus%20aztecus
- --- | ---
- ** study / datasets ** | 
- Find an url for info about a study by | Find url for study with title/ref **Palacios Sanchez 2001**:  
-http://trophicgraph.com:8080/findExternalUrlForStudy/Palacios%20Sanchez%202001
+ **study / datasets** | 
+ Find an url for info about a study by | Find url for study with title/ref **Palacios Sanchez 2001**: http://trophicgraph.com:8080/findExternalUrlForStudy/Palacios%20Sanchez%202001
  Find statistics of and references to GloBI interaction data sets | http://trophicgraph.com:8080/contributors
 
 ## Query parameters
 
 Some query parameters are used to make specific requests related to return format, region of interest and/or taxa of interest.  A query parameters is the stuff after the ```?``` in the url. For instance, in http://trophicgraph.com:8080/taxon/Callinectes%20sapidus/preyedUponBy?includeObservations=true , the ```includeObservations=true``` is a query parameter.  See [Query String](https://en.wikipedia.org/wiki/Query_string) for more information. 
 
-### Return Format 
+### Result Format 
 The following return format are supported:
  1. ```type=csv``` - returns results in tabular comma separated value (csv) format
  2. ```type=json``` - returns results in tabular json format: fairly compact notation because column/ property names aren't repeated, but harder to parse.   
