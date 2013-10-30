@@ -1,16 +1,5 @@
 This wiki gives information on a REST service interface to [EOL's GloBI data](http://github.com/jhpoelen/eol-globi-data/wiki). The goal is this API is to provide (easy) access to interaction data for the purpose of integrating the data into wikis, custom webpages or other interaction exploration tools.
 
-# GloBI REST API return formats
-
-The following return format are supported:
- 1. csv - returns results in tabular comma separated value (csv) format
- 2. json - returns results in tabular json format: fairly compact notation because column/ property names aren't repeated, but harder to parse.   
- 3. json.v2 - returns results in denormalized json format: not efficient notation when optimizing for result download speed, but easy to parse.
-
-You can specify the result type by setting ```type=csv```, ```type=json```, or ```type=json.v2``` as a query parameters.  
-
-For example, url for requesting the list of the prey items of _Homo sapiens_ in json.v2 format would look like: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?type=json.v2 .  A csv result format can would be more like: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?type=csv&includeObservations=true .
-
 # GloBI REST API 
 
  description |  example
@@ -24,8 +13,19 @@ For example, url for requesting the list of the prey items of _Homo sapiens_ in 
  find all interactions in a square spatial region | Find all available interaction in a rectangular search area with northwest corner at latitude 29.3 and latitude -97.0 and southeast corner at latitude 26.3 and longitude -96.1  : http://trophicgraph.com:8080/interaction?nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1 . Or, find all available interactions in rectangular area for specific source taxon _(Mammalia)_ and target taxa _(Actinopterygii)_ and _(Insecta)_: http://trophicgraph.com:8080/interaction?nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1&sourceTaxon=Scomberomorus%20cavalla&targetTaxon=Actinopterygii&targetTaxon=Insecta
  find all locations at which interactions were observed | http://trophicgraph.com:8080/locations
  find statistics and references to GloBI interaction data sets | http://trophicgraph.com:8080/contributors
- find close matches for available GloBI taxa by name | ### Fuzzy search on scientific taxonomic ranks
+ find close matches for available GloBI taxa by name | Fuzzy search on scientific taxonomic ranks
 Find taxa that closely or loosely match _(Homo SALIents)_: http://trophicgraph.com:8080/findCloseMatchesForTaxon/Homo%20SALIents. Or, find taxa that closely or loosely match _(Mammelia)_, a misspelling of _(Mammalia)_, a scientific term for describing mammals. http://trophicgraph.com:8080/findCloseMatchesForTaxon/Mammelia . Or even by common name: find taxa that closely match __Mencsh__, a misspelling of the __(Mensch)__ the german common name for human or man. http://trophicgraph.com:8080/findCloseMatchesForTaxon/Mencsh
+
+# GloBI REST API return formats
+
+The following return format are supported:
+ 1. csv - returns results in tabular comma separated value (csv) format
+ 2. json - returns results in tabular json format: fairly compact notation because column/ property names aren't repeated, but harder to parse.   
+ 3. json.v2 - returns results in denormalized json format: not efficient notation when optimizing for result download speed, but easy to parse.
+
+You can specify the result type by setting ```type=csv```, ```type=json```, or ```type=json.v2``` as a query parameters.  
+
+For example, url for requesting the list of the prey items of _Homo sapiens_ in json.v2 format would look like: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?type=json.v2 .  A csv result format can would be more like: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?type=csv&includeObservations=true .
 
 # More Examples
 
