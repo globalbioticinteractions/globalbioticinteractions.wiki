@@ -25,10 +25,7 @@ For example, url for requesting the list of the prey items of _Homo sapiens_ in 
  find all locations at which interactions were observed | http://trophicgraph.com:8080/locations
  find statistics and references to GloBI interaction data sets | http://trophicgraph.com:8080/contributors
  find close matches for available GloBI taxa by name | ### Fuzzy search on scientific taxonomic ranks
-Find taxa that closely or loosely match _(Homo SALIents)_: http://46.4.36.142:8080/findCloseMatchesForTaxon/Homo%20SALIents. Or, find taxa that closely or loosely match _(Mammelia)_, a misspelling of _(Mammalia)_, a scientific term for describing mammals. http://46.4.36.142:8080/findCloseMatchesForTaxon/Mammelia
-
-### Fuzzy search on common names
-Find taxa that closely match __Mencsh__, a misspelling of the __(Mensch)__ the german common name for human or man. http://46.4.36.142:8080/findCloseMatchesForTaxon/Mencsh
+Find taxa that closely or loosely match _(Homo SALIents)_: http://trophicgraph.com:8080/findCloseMatchesForTaxon/Homo%20SALIents. Or, find taxa that closely or loosely match _(Mammelia)_, a misspelling of _(Mammalia)_, a scientific term for describing mammals. http://trophicgraph.com:8080/findCloseMatchesForTaxon/Mammelia . Or even by common name: find taxa that closely match __Mencsh__, a misspelling of the __(Mensch)__ the german common name for human or man. http://trophicgraph.com:8080/findCloseMatchesForTaxon/Mencsh
 
 # More Examples
 
