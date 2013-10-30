@@ -4,6 +4,7 @@ This wiki gives information on a REST service interface to [EOL's GloBI data](ht
 
  description |  example
  --- | --- 
+ ** interactions ** | 
  list support interaction types | http://trophicgraph.com:8080/interactionTypes 
  shortest interaction path between two taxa | List all shortest paths that connect humans _(Homo sapiens)_ with rats _(Rattus rattus)_ in the species interaction graph/web: http://trophicgraph.com:8080/shortestPathsBetweenTaxon/Homo%20sapiens/andTaxon/Rattus%20rattus
  find distinct prey (or any other [interaction type](http://trophicgraph.com:8080/interactionTypes)) of taxon | Find all predators of a rat _(Rattus rattus)_: http://trophicgraph.com:8080/taxon/Rattus%20rattus/preyedUponBy . Or, find taxa that humans _(Homo sapiens)_ prey on: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn
@@ -12,20 +13,53 @@ This wiki gives information on a REST service interface to [EOL's GloBI data](ht
  find all interaction observations between specific taxa | Find all birds _(Aves)_ that preyed on blue crab _(Callinectes sapidus)_: http://46.4.36.142:8080/taxon/Callinectes%20sapidus/preyedUponBy/Aves?includeObservations=true
  find all interactions in a square spatial region | Find all available interaction in a rectangular search area with northwest corner at latitude 29.3 and latitude -97.0 and southeast corner at latitude 26.3 and longitude -96.1  : http://trophicgraph.com:8080/interaction?nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1 . Or, find all available interactions in rectangular area for specific source taxon _(Mammalia)_ and target taxa _(Actinopterygii)_ and _(Insecta)_: http://trophicgraph.com:8080/interaction?nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1&sourceTaxon=Scomberomorus%20cavalla&targetTaxon=Actinopterygii&targetTaxon=Insecta
  find all locations at which interactions were observed | http://trophicgraph.com:8080/locations
- find statistics and references to GloBI interaction data sets | http://trophicgraph.com:8080/contributors
- find close matches for available GloBI taxa by name | Fuzzy search on scientific taxonomic ranks
-Find taxa that closely or loosely match _(Homo SALIents)_: http://trophicgraph.com:8080/findCloseMatchesForTaxon/Homo%20SALIents. Or, find taxa that closely or loosely match _(Mammelia)_, a misspelling of _(Mammalia)_, a scientific term for describing mammals. http://trophicgraph.com:8080/findCloseMatchesForTaxon/Mammelia . Or even by common name: find taxa that closely match __Mencsh__, a misspelling of the __(Mensch)__ the german common name for human or man. http://trophicgraph.com:8080/findCloseMatchesForTaxon/Mencsh
+ **taxon information** | 
+ find close matches for available GloBI taxa by name | Find taxa that closely or loosely match _(Homo SALIents)_: http://trophicgraph.com:8080/findCloseMatchesForTaxon/Homo%20SALIents. Or, find taxa that closely or loosely match _(Mammelia)_, a misspelling of _(Mammalia)_, a scientific term for describing mammals. http://trophicgraph.com:8080/findCloseMatchesForTaxon/Mammelia . Or even by common name: find taxa that closely match __Mencsh__, a misspelling of the __(Mensch)__ the german common name for human or man. http://trophicgraph.com:8080/findCloseMatchesForTaxon/Mencsh
+ Find urls that point to images on eol for taxon with external id **EOL:276287**: 
+http://trophicgraph.com:8080/images/EOL:276287
+ Find urls images of taxa | http://trophicgraph.com:8080/imagesForName/Homo%20sapiens
+ Find an url for taxon page for taxon | Find url to information about Brown Shrimp _(Farfantepenaeus aztecus)_: 
+http://46.4.36.142:8080/findExternalUrlForTaxon/Farfantepenaeus%20aztecus
+ ** study / datasets ** | 
+ Find an url for info about a study by | Find url for study with title/ref **Palacios Sanchez 2001**:  
+http://trophicgraph.com:8080/findExternalUrlForStudy/Palacios%20Sanchez%202001
+ Find statistics of and references to GloBI interaction data sets | http://trophicgraph.com:8080/contributors
 
-# GloBI REST API return formats
+## Query parameters
 
+Some query parameters are used to make specific requests related to return format, region of interest and/or taxa of interest.  A query parameters is the stuff after the ```?``` in the url. For instance, in http://trophicgraph.com:8080/taxon/Callinectes%20sapidus/preyedUponBy?includeObservations=true , the ```includeObservations=true``` is a query parameter.  See [Query String](https://en.wikipedia.org/wiki/Query_string) for more information. 
+
+### Return Format 
 The following return format are supported:
- 1. csv - returns results in tabular comma separated value (csv) format
- 2. json - returns results in tabular json format: fairly compact notation because column/ property names aren't repeated, but harder to parse.   
- 3. json.v2 - returns results in denormalized json format: not efficient notation when optimizing for result download speed, but easy to parse.
+ 1. ```type=csv``` - returns results in tabular comma separated value (csv) format
+ 2. ```type=json``` - returns results in tabular json format: fairly compact notation because column/ property names aren't repeated, but harder to parse.   
+ 3. ```type=json.v2``` - returns results in denormalized json format: not efficient notation when optimizing for result download speed, but easy to parse.
 
 You can specify the result type by setting ```type=csv```, ```type=json```, or ```type=json.v2``` as a query parameters.  
 
 For example, url for requesting the list of the prey items of _Homo sapiens_ in json.v2 format would look like: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?type=json.v2 .  A csv result format can would be more like: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?type=csv&includeObservations=true .
+
+### Spatial Query Parameters
+For each of the observation or distinct interaction queries, you can add lat/lng (point) or nw_lat/nw_lng/se_lat/se_lng spatial search parameters.  The former restricts by a specific point, the latter selects all locations with a rectangular search are defined by the north west (upper left) and south east (lower right) coordinates.
+
+Find all distinct locations at which interactions have been observed: http://trophicgraph.com:8080/locations
+
+Find all distinct prey of human _(Homo sapiens)_ at exactly at latitude 39.76 and longitude -98.5: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?lat=39.76&lng=-98.5
+
+Find all available interaction at a specific latitude 18.24829 and longitude -66.49989:
+http://trophicgraph.com:8080/interaction?lat=18.24829&lng=-66.49989
+
+Find all available interaction in a rectangular search area with northwest corner at latitude 29.3 and latitude -97.0 and southeast corner at latitude 26.3 and longitude -96.1  :
+http://trophicgraph.com:8080/interaction?nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1
+
+Find all available interactions in rectangular area for specific source taxon _(Mammalia)_ and target taxon _(Actinopterygii)_ and _(Insecta)_: 
+http://trophicgraph.com:8080/interaction?nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1&sourceTaxon=Scomberomorus%20cavalla&targetTaxon=Actinopterygii&targetTaxon=Insecta
+
+Find all available observed prey of hardhead catfish _(Ariopsis felis)_  in a rectangular search area with northwest corner at latitude 29.3 and latitude -97.0 and southeast corner at latitude 26.3 and longitude -96.1  :
+http://trophicgraph.com:8080/taxon/Ariopsis%20felis/preysOn?includeObservations=true&nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1
+
+Find all distinct predators of observed prey of  brown shrimp _(Farfantepenaeus aztecus)_  in a rectangular search area with northwest corner at latitude 29.3 and latitude -97.0 and southeast corner at latitude 26.3 and longitude -96.1  :
+http://trophicgraph.com:8080/taxon/Farfantepenaeus%20aztecus/preyedUponBy?nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1
 
 # More Examples
 
@@ -68,28 +102,6 @@ http://trophicgraph:8080/taxon/Rattus%20rattus/preyedUponBy?type=csv&includeObse
 or even:
 
 http://trophicgraph.com:8080/taxon/Ariopsis%20felis/preysOn?includeObservations=true&nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1&type=csv
-
-### Spatial Interaction Search Parameters (point and box search)
-For each of the observation or distinct interaction queries, you can add lat/lng (point) or nw_lat/nw_lng/se_lat/se_lng spatial search parameters.  The former restricts by a specific point, the latter selects all locations with a rectangular search are defined by the north west (upper left) and south east (lower right) coordinates.
-
-Find all distinct locations at which interactions have been observed: http://trophicgraph.com:8080/locations
-
-Find all distinct prey of human _(Homo sapiens)_ at exactly at latitude 39.76 and longitude -98.5: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?lat=39.76&lng=-98.5
-
-Find all available interaction at a specific latitude 18.24829 and longitude -66.49989:
-http://trophicgraph.com:8080/interaction?lat=18.24829&lng=-66.49989
-
-Find all available interaction in a rectangular search area with northwest corner at latitude 29.3 and latitude -97.0 and southeast corner at latitude 26.3 and longitude -96.1  :
-http://trophicgraph.com:8080/interaction?nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1
-
-Find all available interactions in rectangular area for specific source taxon _(Mammalia)_ and target taxon _(Actinopterygii)_ and _(Insecta)_: 
-http://trophicgraph.com:8080/interaction?nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1&sourceTaxon=Scomberomorus%20cavalla&targetTaxon=Actinopterygii&targetTaxon=Insecta
-
-Find all available observed prey of hardhead catfish _(Ariopsis felis)_  in a rectangular search area with northwest corner at latitude 29.3 and latitude -97.0 and southeast corner at latitude 26.3 and longitude -96.1  :
-http://trophicgraph.com:8080/taxon/Ariopsis%20felis/preysOn?includeObservations=true&nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1
-
-Find all distinct predators of observed prey of  brown shrimp _(Farfantepenaeus aztecus)_  in a rectangular search area with northwest corner at latitude 29.3 and latitude -97.0 and southeast corner at latitude 26.3 and longitude -96.1  :
-http://trophicgraph.com:8080/taxon/Farfantepenaeus%20aztecus/preyedUponBy?nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1
 
 ## Taxon Information (images, overview pages, taxon name lookup)
 Find urls that point to images on eol for taxon with external id **EOL:276287**: 
