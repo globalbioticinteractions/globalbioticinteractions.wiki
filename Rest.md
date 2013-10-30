@@ -6,7 +6,7 @@ This wiki gives information on a REST service interface to [EOL's GloBI data](ht
 
  description |  example
  --- | ---
- list support interaction types | http://trophicgraph.com:8080/interactionTypes 
+ list supported interaction types | http://trophicgraph.com:8080/interactionTypes 
  find distinct prey (or any other [interaction type](http://trophicgraph.com:8080/interactionTypes)) of taxon | Find all predators of a rat _(Rattus rattus)_: http://trophicgraph.com:8080/taxon/Rattus%20rattus/preyedUponBy . Or, find taxa that humans _(Homo sapiens)_ prey on: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn
  find distinct prey (or any other [interaction type](http://trophicgraph.com:8080/interactionTypes)) of a specific taxonomic rank | Find all birds _(Aves)_ that humans _(Homo sapiens)_ prey on: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn/Aves 
  find all interaction observations for a specific taxon | Find all predator observations that ate blue crab _(Callinectes sapidus)_: http://46.4.36.142:8080/taxon/Callinectes%20sapidus/preyedUponBy?includeObservations=true
