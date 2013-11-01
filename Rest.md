@@ -27,8 +27,10 @@ This wiki gives information on a REST service interface to [EOL's GloBI data](ht
 
  description | example 
  --- | ---
+ Find sources of GloBI interaction sets | http://trophicgraph.com:8080/sources lists the sources that contributed datasets to GloBI
+ Find statistics of and references to GloBI interaction data sets | http://trophicgraph.com:8080/contributors optionally, you can select datasets of a particular data source like: http://trophicgraph.com:8080/contributors/SPIRE .
+ Find aggregates statistics of GloBI interaction data sets | http://trophicgraph.com:8080/info optionally, add the source like http://trophicgraph.com:8080/info/SPIRE to list aggregate statistics for a specific data source.
  Find an url for info about a study by | Find url for study with title/ref **Palacios Sanchez 2001**: http://trophicgraph.com:8080/findExternalUrlForStudy/Palacios%20Sanchez%202001
- Find statistics of and references to GloBI interaction data sets | http://trophicgraph.com:8080/contributors
 
 ## Query parameters
 
