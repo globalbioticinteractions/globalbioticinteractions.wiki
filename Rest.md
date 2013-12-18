@@ -11,7 +11,7 @@ This wiki gives information on a REST service interface to [EOL's GloBI data](ht
  find distinct prey (or any other [interaction type](http://trophicgraph.com:8080/interactionTypes)) of a specific taxonomic rank | Find all birds _(Aves)_ that humans _(Homo sapiens)_ prey on: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn/Aves 
  find all interaction observations for a specific taxon | Find all predator observations that ate blue crab _(Callinectes sapidus)_: http://46.4.36.142:8080/taxon/Callinectes%20sapidus/preyedUponBy?includeObservations=true
  find all interaction observations between specific taxa | Find all birds _(Aves)_ that preyed on blue crab _(Callinectes sapidus)_: http://46.4.36.142:8080/taxon/Callinectes%20sapidus/preyedUponBy/Aves?includeObservations=true
- find all interactions in a square spatial region | Find all available interaction in a rectangular search area with northwest corner at latitude 29.3 and latitude -97.0 and southeast corner at latitude 26.3 and longitude -96.1  : http://trophicgraph.com:8080/interaction?nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1 . Or, find all available interactions in rectangular area for specific source taxon _(Mammalia)_ and target taxa _(Actinopterygii)_ and _(Insecta)_: http://trophicgraph.com:8080/interaction?nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1&sourceTaxon=Scomberomorus%20cavalla&targetTaxon=Actinopterygii&targetTaxon=Insecta
+ find all interactions in a square spatial region | Find all available interaction in a rectangular search area using bounding box or point as defined in [opensearch geo draft] (http://www.opensearch.org/Specifications/OpenSearch/Extensions/Geo/1.0/Draft_2#The_.22box.22_parameter). For example : http://trophicgraph.com:8080/interaction?bbox=-67.87,12.79,-57.08,23.32 . Or, find all available interactions in rectangular area for specific source taxon _(Mammalia)_ and target taxa _(Actinopterygii)_ and _(Insecta)_: http://trophicgraph.com:8080/interaction?bbox=-67.87,12.79,-57.08,23.32&sourceTaxon=Scomberomorus%20cavalla&targetTaxon=Actinopterygii&targetTaxon=Insecta
  find all locations at which interactions were observed | http://trophicgraph.com:8080/locations
 
 ## Taxon Convenience Methods
@@ -56,17 +56,17 @@ Find all distinct prey of human _(Homo sapiens)_ at exactly at latitude 39.76 an
 Find all available interaction at a specific latitude 18.24829 and longitude -66.49989:
 http://trophicgraph.com:8080/interaction?lat=18.24829&lng=-66.49989
 
-Find all available interaction in a rectangular search area with northwest corner at latitude 29.3 and latitude -97.0 and southeast corner at latitude 26.3 and longitude -96.1  :
-http://trophicgraph.com:8080/interaction?nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1
+Find all available interaction in a bounding box east of longitude -67.87, north of 12.79 latitude, west of -57.08 longitude, and south of longitude 23.32:
+http://trophicgraph.com:8080/interaction?bbox=-67.87,12.79,-57.08,23.32
 
 Find all available interactions in rectangular area for specific source taxon _(Mammalia)_ and target taxon _(Actinopterygii)_ and _(Insecta)_: 
-http://trophicgraph.com:8080/interaction?nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1&sourceTaxon=Scomberomorus%20cavalla&targetTaxon=Actinopterygii&targetTaxon=Insecta
+http://trophicgraph.com:8080/interaction?bbox=-67.87,12.79,-57.08,23.32&sourceTaxon=Scomberomorus%20cavalla&targetTaxon=Actinopterygii&targetTaxon=Insecta
 
 Find all available observed prey of hardhead catfish _(Ariopsis felis)_  in a rectangular search area with northwest corner at latitude 29.3 and latitude -97.0 and southeast corner at latitude 26.3 and longitude -96.1  :
-http://trophicgraph.com:8080/taxon/Ariopsis%20felis/preysOn?includeObservations=true&nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1
+http://trophicgraph.com:8080/taxon/Ariopsis%20felis/preysOn?includeObservations=true&bbox=-67.87,12.79,-57.08,23.32
 
 Find all distinct predators of observed prey of  brown shrimp _(Farfantepenaeus aztecus)_  in a rectangular search area with northwest corner at latitude 29.3 and latitude -97.0 and southeast corner at latitude 26.3 and longitude -96.1  :
-http://trophicgraph.com:8080/taxon/Farfantepenaeus%20aztecus/preyedUponBy?nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1
+http://trophicgraph.com:8080/taxon/Farfantepenaeus%20aztecus/preyedUponBy?bbox=-67.87,12.79,-57.08,23.32
 
 # More Examples
 
@@ -108,7 +108,7 @@ http://trophicgraph:8080/taxon/Rattus%20rattus/preyedUponBy?type=csv&includeObse
 
 or even:
 
-http://trophicgraph.com:8080/taxon/Ariopsis%20felis/preysOn?includeObservations=true&nw_lat=29.3&nw_lng=-97.0&se_lat=26.3&se_lng=96.1&type=csv
+http://trophicgraph.com:8080/taxon/Ariopsis%20felis/preysOn?includeObservations=true&bbox=-67.87,12.79,-57.08,23.32&type=csv
 
 ## Taxon Information (images, overview pages, taxon name lookup)
 Find urls that point to images on eol for taxon with external id **EOL:276287**: 
