@@ -22,7 +22,7 @@ See [[Taxonomy-Matching#submitting-name-corrections]].
 See [[Dataset-management-with-github]] for instructions.
 
 ###... submit a new dataset?
-[Submit a new issue](../issues/new) and attach the dataset / url you'd like to include in GLoBI.
+[Submit a new issue](issues/new) and attach the dataset / url you'd like to include in GLoBI.
 
 #Support and Community
 This project is funded by EOL's [Rubenstein Fellowship Program 2013](http://eol.org/info/485) and would not be possible without the hard work and dedication of academic, government, and citizen scientists around the world that have gathered species interaction data and shared their datasets. For more news about our efforts, please visit [our blog](http://globalbioticinteractions.wordpress.com).
