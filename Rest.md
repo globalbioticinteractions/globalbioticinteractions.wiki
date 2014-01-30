@@ -47,7 +47,7 @@ You can specify the result type by setting ```type=csv```, ```type=json```, or `
 For example, url for requesting the list of the prey items of _Homo sapiens_ in json.v2 format would look like: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?type=json.v2 .  A csv result format can would be more like: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?type=csv&includeObservations=true .
 
 ### Spatial Query Parameters
-For each of the observation or distinct interaction queries, you can add lat/lng (point) or nw_lat/nw_lng/se_lat/se_lng spatial search parameters.  The former restricts by a specific point, the latter selects all locations with a rectangular search are defined by the north west (upper left) and south east (lower right) coordinates.
+For each of the observation or distinct interaction queries, you can add lat/lng (point) or [https://wiki.openstreetmap.org/wiki/Bounding_Box](bounding box) spatial search parameters.  The former restricts by a specific point, the latter selects all locations with a bounding box of left (min Longitude) , bottom (min Latitude) , right (max Longitude) , and top (max Latitude) .
 
 Find all distinct locations at which interactions have been observed: http://trophicgraph.com:8080/locations
 
@@ -59,13 +59,13 @@ http://trophicgraph.com:8080/interaction?lat=18.24829&lng=-66.49989
 Find all available interaction in a bounding box east of longitude -67.87, north of 12.79 latitude, west of -57.08 longitude, and south of longitude 23.32:
 http://trophicgraph.com:8080/interaction?bbox=-67.87,12.79,-57.08,23.32
 
-Find all available interactions in rectangular area for specific source taxon _(Mammalia)_ and target taxon _(Actinopterygii)_ and _(Insecta)_: 
-http://trophicgraph.com:8080/interaction?bbox=-67.87,12.79,-57.08,23.32&sourceTaxon=Scomberomorus%20cavalla&targetTaxon=Actinopterygii&targetTaxon=Insecta
+Find all available interactions in rectangular area for specific source taxon _(Octopus)_ and _(Actinopterygii)_ target taxon _(Isopoda)_: 
+http://trophicgraph.com:8080/interaction?bbox=-67.87,12.79,-57.08,23.32&sourceTaxon=Octopus&sourceTaxon=Actinopterygii&targetTaxon=Isopoda
 
-Find all available observed prey of hardhead catfish _(Ariopsis felis)_  in a rectangular search area with northwest corner at latitude 29.3 and latitude -97.0 and southeast corner at latitude 26.3 and longitude -96.1  :
+Find all available observed prey of hardhead catfish _(Ariopsis felis)_  in a bounding box:
 http://trophicgraph.com:8080/taxon/Ariopsis%20felis/preysOn?includeObservations=true&bbox=-67.87,12.79,-57.08,23.32
 
-Find all distinct predators of observed prey of  brown shrimp _(Farfantepenaeus aztecus)_  in a rectangular search area with northwest corner at latitude 29.3 and latitude -97.0 and southeast corner at latitude 26.3 and longitude -96.1  :
+Find all distinct predators of observed prey of  brown shrimp _(Farfantepenaeus aztecus)_  in a bounding box:
 http://trophicgraph.com:8080/taxon/Farfantepenaeus%20aztecus/preyedUponBy?bbox=-67.87,12.79,-57.08,23.32
 
 # More Examples
