@@ -41,7 +41,7 @@ The following return format are supported:
  1. ```type=csv``` - returns results in tabular comma separated value (csv) format
  2. ```type=json``` - returns results in tabular json format: fairly compact notation because column/ property names aren't repeated, but harder to parse.   
  3. ```type=json.v2``` - returns results in denormalized json format: not efficient notation when optimizing for result download speed, but easy to parse.
- 4. ```type=dot``` - returns results in dot format. Dot a file format that is commonly used to visualize complex networks (like food webs!) using tools like [GraphViz](http://graphviz.org/), [Cytoscape](http://www.cytoscape.org/), and [Gephi](http://gephi.org/).
+ 4. ```type=dot``` - returns results in the [dot language](https://en.wikipedia.org/wiki/DOT_language). Dot a is commonly used to visualize complex networks (like food webs!) using tools like [GraphViz](http://graphviz.org/), [Cytoscape](http://www.cytoscape.org/), and [Gephi](http://gephi.org/).
 
 
 You can specify the result type by setting ```type=csv```, ```type=json```, or ```type=json.v2``` as a query parameters.  
