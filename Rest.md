@@ -50,7 +50,7 @@ For example, url for requesting the list of the prey items of _Homo sapiens_ in 
 
 ### Pagination
 
-To ensure quick responses to requests, most operations support pagination. By default, the maximum amount of results (e.g. rows) returned is limited to 1024. You can control this by setting the ```limit``` and ```offset``` parameter in the request url. For instance, to retrieve the first 5 observations of predators eating the blue crab _(Callinectes sapidus)_ use http://trophicgraph.com:8080/taxon/Callinectes%20sapidus/preyedUponBy?limit=5 . Alternatively, you can retrieve the 5 following predators starting from the 6th predator using http://trophicgraph.com:8080/taxon/Callinectes%20sapidus/preyedUponBy?offset=6&limit=5 .
+To ensure quick responses to requests, most operations support pagination. By default, the maximum amount of results (e.g. rows) returned is limited to 1024. You can control this by setting the ```limit``` and ```offset``` parameter in the request url. For instance, to retrieve the first 5 observations of predators eating the blue crab _(Callinectes sapidus)_ use http://trophicgraph.com:8080/interaction?targetTaxon=Callinectes%20sapidus?limit=5 . Alternatively, you can retrieve the 5 following predators starting from the 6th predator using http://trophicgraph.com:8080/interaction?Callinectes%20sapidus&offset=6&limit=5 .
 
 ### Spatial Query Parameters
 For each of the observation or distinct interaction queries, you can add lat/lng (point) or [https://wiki.openstreetmap.org/wiki/Bounding_Box](bounding box) spatial search parameters.  The former restricts by a specific point, the latter selects all locations with a bounding box of left (min Longitude) , bottom (min Latitude) , right (max Longitude) , and top (max Latitude) .
