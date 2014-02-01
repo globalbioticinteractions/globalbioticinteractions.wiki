@@ -46,7 +46,7 @@ The following return format are supported:
 
 You can specify the result type by setting ```type=csv```, ```type=json```, or ```type=json.v2``` as a query parameters.  
 
-For example, url for requesting the list of the prey items of _Homo sapiens_ in json.v2 format would look like: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?type=json.v2 .  A csv result format can would be more like: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?type=csv&includeObservations=true . Using dot, would look something like http://trophicgraph.com:8080/interaction?sourceTaxon=Felidae&type=dot .
+For example, url for requesting the list of the prey items of _Homo sapiens_ in json.v2 format would look like: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?type=json.v2 .  A csv result format can would be more like: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?type=csv&includeObservations=true . Using dot, you could visualize a food web near the Cayman Islands downloading the dot file using http://trophicgraph.com:8080/interaction?bbox=-82.203,17.077,-79.215,20.632&type=dot .
 
 
 
