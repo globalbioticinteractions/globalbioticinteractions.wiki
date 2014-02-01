@@ -140,8 +140,6 @@ when no study matches or no url is available, an empty json object, ```{}```, is
 
 
 
-Find available taxa with known interactions starting with Ario: http://46.4.36.142:8080/findTaxon/Ario
-
 ### Fuzzy search on scientific taxonomic ranks
 Find taxa that closely or loosely match _(Homo SALIents)_: http://46.4.36.142:8080/findCloseMatchesForTaxon/Homo%20SALIents
 
