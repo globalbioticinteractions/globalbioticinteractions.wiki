@@ -10,7 +10,7 @@ The mission of this project is to find efficient ways to normalize and integrate
 ##How do I . . . 
 
 ###... get to the interaction data?
-There's many ways to access the GloBI interaction data.  Please see [[home#accessing-species-interaction-data]] for your options.
+There's many ways to access the GloBI interaction data.  Please see [[Home#accessing-species-interaction-data]] for your options.
 
 ###... access original datasets?
 Most original datasets are archived here https://github.com/jhpoelen/eol-globi-data/tree/master/eol-globi-data-tool/src/main/resources/org/eol/globi/data/ . 
@@ -45,7 +45,7 @@ To access normalized species interaction data you can download data archives, ja
 globi javascript libraries | for embedding interaction data (and widgets) into your web app | [eol-globi-js](http://github.com/jhpoelen/eol-globi-js) for widgets and [eol-globi-data-js](http://github.com/jhpoelen/eol-globi-data-js) for data api
  [darwin core archive](https://en.wikipedia.org/wiki/Darwin_Core_Archive) | [darwin core archive](http://en.wikipedia.org/wiki/Darwin_Core_Archive) of species interaction data and related | [darwin core archive](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-darwin-core.tar.gz) or [darwin core archive with interactions aggregated by study](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-darwin-core-aggregated.tar.gz)
  [rdf turtle](http://www.w3.org/TeamSubmission/turtle/) archive | archive of species interaction data expressed in globi and associated ontologies in rdf/turtle format | [rdf/turtle archive tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-ttl.tar.gz)
- [sparql](https://en.wikipedia.org/wiki/SPARQL) endpoint | exposing interaction data using [globi ontology](./tree/master/eol-globi-ontology) and [jena's fuseki](https://jena.apache.org/documentation/serving_data/) | [sparql console](http://trophicgraph.com:3030), [example query that should return first ten triples in json format](http://trophicgraph.com:3030/globi/sparql?query=SELECT+*+WHERE+{%3FX+%3FP+%3FY}+LIMIT+10&output=json&stylesheet=%2Fxml-to-html.xsl&force-accept=text%2Fplain)
+ [sparql](https://en.wikipedia.org/wiki/SPARQL) endpoint | exposing interaction data using [globi ontology](../tree/master/eol-globi-ontology) and [jena's fuseki](https://jena.apache.org/documentation/serving_data/) | [sparql console](http://trophicgraph.com:3030), [example query that should return first ten triples in json format](http://trophicgraph.com:3030/globi/sparql?query=SELECT+*+WHERE+{%3FX+%3FP+%3FY}+LIMIT+10&output=json&stylesheet=%2Fxml-to-html.xsl&force-accept=text%2Fplain)
  [neo4j](http://neo4j.org) graphdb archive | dump of http://neo4j.org with normalized datasets |  [neo4j graph db tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-neo4j-graph-db.tar.gz)
  [neo4j rest api](http://docs.neo4j.org/chunked/snapshot/rest-api.html) | execute Cypher queries or use other [neo4j rest api](http://docs.neo4j.org/chunked/snapshot/rest-api.html) operations |  [Neo4j Data Browser](http://tinyurl.com/whatmammalsdohumanseat), more [[examples|Cypher]]
  [cypher](http://tinyurl.com/whatdohumanseat) query interface | use [Cypher query language](http://www.neo4j.org/learn/cypher) to explore species interaction data |  for more information see [[Cypher examples|Cypher]] 
