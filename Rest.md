@@ -18,10 +18,10 @@ This wiki gives information on a REST service interface to [EOL's GloBI data](ht
 
  description | examples
  --- | ---
- find close matches for available GloBI taxa by name | Find taxa that closely or loosely match _(Homo SALIents)_: http://trophicgraph.com:8080/findCloseMatchesForTaxon/Homo%20SALIents. Or, find taxa that closely or loosely match _(Mammelia)_, a misspelling of _(Mammalia)_, a scientific term for describing mammals. http://trophicgraph.com:8080/findCloseMatchesForTaxon/Mammelia . Or even by common name: find taxa that closely match __Mencsh__, a misspelling of the __(Mensch)__ the german common name for human or man. http://trophicgraph.com:8080/findCloseMatchesForTaxon/Mencsh
+ find close matches for available GloBI taxa by name | Find taxa that closely or loosely match _(Homo SALIents)_: http://trophicgraph.com/findCloseMatchesForTaxon/Homo%20SALIents. Or, find taxa that closely or loosely match _(Mammelia)_, a misspelling of _(Mammalia)_, a scientific term for describing mammals. http://trophicgraph.com/findCloseMatchesForTaxon/Mammelia . Or even by common name: find taxa that closely match __Mencsh__, a misspelling of the __(Mensch)__ the german common name for human or man. http://trophicgraph.com/findCloseMatchesForTaxon/Mencsh
  Find images for taxon id (e.g. eol page id) | http://trophicgraph.com/images/EOL:327955
  Find urls images of taxa | http://trophicgraph.com/imagesForName/Homo%20sapiens
- Find an url for taxon page for taxon | Find url to information about Brown Shrimp _(Farfantepenaeus aztecus)_: http://46.4.36.142/findExternalUrlForTaxon/Farfantepenaeus%20aztecus
+ Find an url for taxon page for taxon | Find url to information about Brown Shrimp _(Farfantepenaeus aztecus)_: http://trophicgraph.com/findExternalUrlForTaxon/Farfantepenaeus%20aztecus
 
 ## References to datasets 
 
@@ -29,7 +29,7 @@ This wiki gives information on a REST service interface to [EOL's GloBI data](ht
  --- | ---
  Find sources of GloBI interaction sets | http://trophicgraph.com/sources lists the sources that contributed datasets to GloBI
  Find statistics of and references to GloBI interaction data sets | http://trophicgraph.com/contributors optionally, you can select datasets of a particular data source like: http://trophicgraph.com/contributors?source=SPIRE .
- Find aggregates statistics of GloBI interaction data sets | http://trophicgraph.com/info optionally, add the source like http://trophicgraph.com:8080/info?source=SPIRE to list aggregate statistics for a specific data source.
+ Find aggregates statistics of GloBI interaction data sets | http://trophicgraph.com/info optionally, add the source like http://trophicgraph.com/info?source=SPIRE to list aggregate statistics for a specific data source.
  Find an url for info about a study by | Find url for study with title/ref **Palacios Sanchez 2001**: http://trophicgraph.com/findExternalUrlForStudy/Palacios%20Sanchez%202001
 
 ## Query parameters
@@ -46,7 +46,7 @@ The following return format are supported:
 
 You can specify the result type by setting ```type=csv```, ```type=json```, or ```type=json.v2``` as a query parameters.  
 
-For example, url for requesting the list of the prey items of _Homo sapiens_ in json.v2 format would look like: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?type=json.v2 .  A csv result format can would be more like: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?type=csv&includeObservations=true . Using dot, you could visualize a food web near the Cayman Islands downloading the dot file using http://trophicgraph.com/interaction?bbox=-82.203,17.077,-79.215,20.632&type=dot .
+For example, url for requesting the list of the prey items of _Homo sapiens_ in json.v2 format would look like: http://trophicgraph.com/taxon/Homo%20sapiens/preysOn?type=json.v2 .  A csv result format can would be more like: http://trophicgraph.com/taxon/Homo%20sapiens/preysOn?type=csv&includeObservations=true . Using dot, you could visualize a food web near the Cayman Islands downloading the dot file using http://trophicgraph.com/interaction?bbox=-82.203,17.077,-79.215,20.632&type=dot .
 
 
 
@@ -57,7 +57,7 @@ To ensure quick responses to requests, most operations support pagination. By de
 ### Spatial Query Parameters
 For each of the observation or distinct interaction queries, you can add lat/lng (point) or [https://wiki.openstreetmap.org/wiki/Bounding_Box](bounding box) spatial search parameters.  The former restricts by a specific point, the latter selects all locations with a bounding box of left (min Longitude) , bottom (min Latitude) , right (max Longitude) , and top (max Latitude) .
 
-Find all distinct locations at which interactions have been observed: http://trophicgraph.com:8080/locations
+Find all distinct locations at which interactions have been observed: http://trophicgraph.com/locations
 
 Find all distinct prey of human _(Homo sapiens)_ at exactly at latitude 39.76 and longitude -98.5: http://trophicgraph.com/taxon/Homo%20sapiens/preysOn?lat=39.76&lng=-98.5
 
