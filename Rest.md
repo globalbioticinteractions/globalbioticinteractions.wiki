@@ -6,35 +6,35 @@ This wiki gives information on a REST service interface to [EOL's GloBI data](ht
 
  description |  example
  --- | ---
- list supported interaction types | http://trophicgraph.com:8080/interactionTypes 
- find distinct prey (or any other [interaction type](http://trophicgraph.com:8080/interactionTypes)) of taxon | Find all predators of a rat _(Rattus rattus)_: http://trophicgraph.com:8080/taxon/Rattus%20rattus/preyedUponBy . Or, find taxa that humans _(Homo sapiens)_ prey on: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn
- find distinct prey (or any other [interaction type](http://trophicgraph.com:8080/interactionTypes)) of a specific taxonomic rank | Find all birds _(Aves)_ that humans _(Homo sapiens)_ prey on: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn/Aves 
- find all interaction observations for a specific taxon | Find all predator observations that ate blue crab _(Callinectes sapidus)_: http://46.4.36.142:8080/taxon/Callinectes%20sapidus/preyedUponBy?includeObservations=true
- find all interaction observations between specific taxa | Find all birds _(Aves)_ that preyed on blue crab _(Callinectes sapidus)_: http://46.4.36.142:8080/taxon/Callinectes%20sapidus/preyedUponBy/Aves?includeObservations=true
- find all interactions in a square spatial region | Find all available interaction in a rectangular search area using bounding box or point as defined in [opensearch geo draft] (http://www.opensearch.org/Specifications/OpenSearch/Extensions/Geo/1.0/Draft_2#The_.22box.22_parameter). For example : http://trophicgraph.com:8080/interaction?bbox=-67.87,12.79,-57.08,23.32 . Or, find all available interactions in rectangular area for specific source taxon _(Actinopterygii)_ and target taxa _(Arthropoda)_: http://trophicgraph.com:8080/interaction?bbox=-67.87,12.79,-57.08,23.32&sourceTaxon=Actinopterygii&targetTaxon=Arthropoda
- find all locations at which interactions were observed | http://trophicgraph.com:8080/locations
+ list supported interaction types | http://trophicgraph.com/interactionTypes 
+ find distinct prey (or any other [interaction type](http://trophicgraph.com/interactionTypes)) of taxon | Find all predators of a rat _(Rattus rattus)_: http://trophicgraph.com/taxon/Rattus%20rattus/preyedUponBy . Or, find taxa that humans _(Homo sapiens)_ prey on: http://trophicgraph.com/taxon/Homo%20sapiens/preysOn
+ find distinct prey (or any other [interaction type](http://trophicgraph.com/interactionTypes)) of a specific taxonomic rank | Find all birds _(Aves)_ that humans _(Homo sapiens)_ prey on: http://trophicgraph.com/taxon/Homo%20sapiens/preysOn/Aves 
+ find all interaction observations for a specific taxon | Find all predator observations that ate blue crab _(Callinectes sapidus)_: http://trophicgraph.com/taxon/Callinectes%20sapidus/preyedUponBy?includeObservations=true
+ find all interaction observations between specific taxa | Find all birds _(Aves)_ that preyed on blue crab _(Callinectes sapidus)_: http://46.4.36.142/taxon/Callinectes%20sapidus/preyedUponBy/Aves?includeObservations=true
+ find all interactions in a square spatial region | Find all available interaction in a rectangular search area using bounding box or point as defined in [opensearch geo draft] (http://www.opensearch.org/Specifications/OpenSearch/Extensions/Geo/1.0/Draft_2#The_.22box.22_parameter). For example : http://trophicgraph.com/interaction?bbox=-67.87,12.79,-57.08,23.32 . Or, find all available interactions in rectangular area for specific source taxon _(Actinopterygii)_ and target taxa _(Arthropoda)_: http://trophicgraph.com/interaction?bbox=-67.87,12.79,-57.08,23.32&sourceTaxon=Actinopterygii&targetTaxon=Arthropoda
+ find all locations at which interactions were observed | http://trophicgraph.com/locations
 
 ## Taxon Convenience Methods
 
  description | examples
  --- | ---
  find close matches for available GloBI taxa by name | Find taxa that closely or loosely match _(Homo SALIents)_: http://trophicgraph.com:8080/findCloseMatchesForTaxon/Homo%20SALIents. Or, find taxa that closely or loosely match _(Mammelia)_, a misspelling of _(Mammalia)_, a scientific term for describing mammals. http://trophicgraph.com:8080/findCloseMatchesForTaxon/Mammelia . Or even by common name: find taxa that closely match __Mencsh__, a misspelling of the __(Mensch)__ the german common name for human or man. http://trophicgraph.com:8080/findCloseMatchesForTaxon/Mencsh
- Find images for taxon id (e.g. eol page id) | http://trophicgraph.com:8080/images/EOL:327955
- Find urls images of taxa | http://trophicgraph.com:8080/imagesForName/Homo%20sapiens
- Find an url for taxon page for taxon | Find url to information about Brown Shrimp _(Farfantepenaeus aztecus)_: http://46.4.36.142:8080/findExternalUrlForTaxon/Farfantepenaeus%20aztecus
+ Find images for taxon id (e.g. eol page id) | http://trophicgraph.com/images/EOL:327955
+ Find urls images of taxa | http://trophicgraph.com/imagesForName/Homo%20sapiens
+ Find an url for taxon page for taxon | Find url to information about Brown Shrimp _(Farfantepenaeus aztecus)_: http://46.4.36.142/findExternalUrlForTaxon/Farfantepenaeus%20aztecus
 
 ## References to datasets 
 
  description | example 
  --- | ---
- Find sources of GloBI interaction sets | http://trophicgraph.com:8080/sources lists the sources that contributed datasets to GloBI
- Find statistics of and references to GloBI interaction data sets | http://trophicgraph.com:8080/contributors optionally, you can select datasets of a particular data source like: http://trophicgraph.com:8080/contributors?source=SPIRE .
- Find aggregates statistics of GloBI interaction data sets | http://trophicgraph.com:8080/info optionally, add the source like http://trophicgraph.com:8080/info?source=SPIRE to list aggregate statistics for a specific data source.
- Find an url for info about a study by | Find url for study with title/ref **Palacios Sanchez 2001**: http://trophicgraph.com:8080/findExternalUrlForStudy/Palacios%20Sanchez%202001
+ Find sources of GloBI interaction sets | http://trophicgraph.com/sources lists the sources that contributed datasets to GloBI
+ Find statistics of and references to GloBI interaction data sets | http://trophicgraph.com/contributors optionally, you can select datasets of a particular data source like: http://trophicgraph.com/contributors?source=SPIRE .
+ Find aggregates statistics of GloBI interaction data sets | http://trophicgraph.com/info optionally, add the source like http://trophicgraph.com:8080/info?source=SPIRE to list aggregate statistics for a specific data source.
+ Find an url for info about a study by | Find url for study with title/ref **Palacios Sanchez 2001**: http://trophicgraph.com/findExternalUrlForStudy/Palacios%20Sanchez%202001
 
 ## Query parameters
 
-Some query parameters are used to make specific requests related to return format, region of interest and/or taxa of interest.  A query parameters is the stuff after the ```?``` in the url. For instance, in http://trophicgraph.com:8080/taxon/Callinectes%20sapidus/preyedUponBy?includeObservations=true , the ```includeObservations=true``` is a query parameter.  See [Query String](https://en.wikipedia.org/wiki/Query_string) for more information. 
+Some query parameters are used to make specific requests related to return format, region of interest and/or taxa of interest.  A query parameters is the stuff after the ```?``` in the url. For instance, in http://trophicgraph.com/taxon/Callinectes%20sapidus/preyedUponBy?includeObservations=true , the ```includeObservations=true``` is a query parameter.  See [Query String](https://en.wikipedia.org/wiki/Query_string) for more information. 
 
 ### Result Format 
 The following return format are supported:
@@ -46,96 +46,96 @@ The following return format are supported:
 
 You can specify the result type by setting ```type=csv```, ```type=json```, or ```type=json.v2``` as a query parameters.  
 
-For example, url for requesting the list of the prey items of _Homo sapiens_ in json.v2 format would look like: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?type=json.v2 .  A csv result format can would be more like: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?type=csv&includeObservations=true . Using dot, you could visualize a food web near the Cayman Islands downloading the dot file using http://trophicgraph.com:8080/interaction?bbox=-82.203,17.077,-79.215,20.632&type=dot .
+For example, url for requesting the list of the prey items of _Homo sapiens_ in json.v2 format would look like: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?type=json.v2 .  A csv result format can would be more like: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?type=csv&includeObservations=true . Using dot, you could visualize a food web near the Cayman Islands downloading the dot file using http://trophicgraph.com/interaction?bbox=-82.203,17.077,-79.215,20.632&type=dot .
 
 
 
 ### Pagination
 
-To ensure quick responses to requests, most operations support pagination. By default, the maximum amount of results (e.g. rows) returned is limited to 1024. You can control this by setting the ```limit``` and ```offset``` parameter in the request url. For instance, to retrieve the first 5 observations of predators eating the blue crab _(Callinectes sapidus)_ use http://trophicgraph.com:8080/interaction?targetTaxon=Callinectes%20sapidus&limit=5 . Alternatively, you can retrieve the 5 following predators starting from the 6th predator using http://trophicgraph.com:8080/interaction?targetTaxon=Callinectes%20sapidus&offset=6&limit=5 .
+To ensure quick responses to requests, most operations support pagination. By default, the maximum amount of results (e.g. rows) returned is limited to 1024. You can control this by setting the ```limit``` and ```offset``` parameter in the request url. For instance, to retrieve the first 5 observations of predators eating the blue crab _(Callinectes sapidus)_ use http://trophicgraph.com/interaction?targetTaxon=Callinectes%20sapidus&limit=5 . Alternatively, you can retrieve the 5 following predators starting from the 6th predator using http://trophicgraph.com/interaction?targetTaxon=Callinectes%20sapidus&offset=6&limit=5 .
 
 ### Spatial Query Parameters
 For each of the observation or distinct interaction queries, you can add lat/lng (point) or [https://wiki.openstreetmap.org/wiki/Bounding_Box](bounding box) spatial search parameters.  The former restricts by a specific point, the latter selects all locations with a bounding box of left (min Longitude) , bottom (min Latitude) , right (max Longitude) , and top (max Latitude) .
 
 Find all distinct locations at which interactions have been observed: http://trophicgraph.com:8080/locations
 
-Find all distinct prey of human _(Homo sapiens)_ at exactly at latitude 39.76 and longitude -98.5: http://trophicgraph.com:8080/taxon/Homo%20sapiens/preysOn?lat=39.76&lng=-98.5
+Find all distinct prey of human _(Homo sapiens)_ at exactly at latitude 39.76 and longitude -98.5: http://trophicgraph.com/taxon/Homo%20sapiens/preysOn?lat=39.76&lng=-98.5
 
 Find all available interaction at a specific latitude 18.24829 and longitude -66.49989:
-http://trophicgraph.com:8080/interaction?lat=18.24829&lng=-66.49989
+http://trophicgraph.com/interaction?lat=18.24829&lng=-66.49989
 
 Find all available interaction in a bounding box east of longitude -67.87, north of 12.79 latitude, west of -57.08 longitude, and south of longitude 23.32:
-http://trophicgraph.com:8080/interaction?bbox=-67.87,12.79,-57.08,23.32
+http://trophicgraph.com/interaction?bbox=-67.87,12.79,-57.08,23.32
 
 Find all available interactions in rectangular area for specific source taxon _(Octopus)_ and _(Actinopterygii)_ target taxon _(Arthropoda)_: 
-http://trophicgraph.com:8080/interaction?bbox=-67.87,12.79,-57.08,23.32&sourceTaxon=Octopus&sourceTaxon=Actinopterygii&targetTaxon=Arthropoda
+http://trophicgraph.com/interaction?bbox=-67.87,12.79,-57.08,23.32&sourceTaxon=Octopus&sourceTaxon=Actinopterygii&targetTaxon=Arthropoda
 
 Find all available observed prey of hardhead catfish _(Ariopsis felis)_  in a bounding box:
-http://trophicgraph.com:8080/taxon/Ariopsis%20felis/preysOn?includeObservations=true&bbox=-67.87,12.79,-57.08,23.32
+http://trophicgraph.com/taxon/Ariopsis%20felis/preysOn?includeObservations=true&bbox=-67.87,12.79,-57.08,23.32
 
 Find all distinct predators of observed prey of  brown shrimp _(Farfantepenaeus aztecus)_  in a bounding box:
-http://trophicgraph.com:8080/taxon/Farfantepenaeus%20aztecus/preyedUponBy?bbox=-67.87,12.79,-57.08,23.32
+http://trophicgraph.com/taxon/Farfantepenaeus%20aztecus/preyedUponBy?bbox=-67.87,12.79,-57.08,23.32
 
 # More Examples
 
 ## Interactions
 ### Supported Interaction Types
-List all the supported interaction types : http://trophicgraph.com:8080/interactionTypes
+List all the supported interaction types : http://trophicgraph.com/interactionTypes
 
 ### Shortest paths
-List all shortest paths that connect humans _(Homo sapiens)_ with rats _(Rattus rattus)_ in the species interaction graph/web: http://trophicgraph.com:8080/shortestPathsBetweenTaxon/Homo%20sapiens/andTaxon/Rattus%20rattus
+List all shortest paths that connect humans _(Homo sapiens)_ with rats _(Rattus rattus)_ in the species interaction graph/web: http://trophicgraph.com/shortestPathsBetweenTaxon/Homo%20sapiens/andTaxon/Rattus%20rattus
 
 Result containing ```"Homo sapiens", "Aves", "Diptera", "Rattus rattus"``` means that a shortest interaction paths from a human to a rat is: humans _(Homo sapiens)_ interact with [birds](http://eol.org/pages/695/overview) _(Aves)_ who interact with [true flies, mosquitoes and gnats](http://eol.org/pages/421/overview) _(Diptera)_ who interact with [rats](http://eol.org/pages/328447/overview) _(Rattus rattus)_ . 
 
 List all shortest paths that connect humans _(Homo sapiens)_ and a [marine isopod parasite](http://repositories.lib.utexas.edu/handle/2152/ETD-UT-2012-08-6285) _(Cymothoa excisa)_ in the species interaction graph/web: 
-http://trophicgraph.com:8080/shortestPathsBetweenTaxon/Homo%20sapiens/andTaxon/Cymothoa%20excisa
+http://trophicgraph.com/shortestPathsBetweenTaxon/Homo%20sapiens/andTaxon/Cymothoa%20excisa
 
 Note that interactions include predation, but also parasitic and other types of interactions.
 
 ### Distinct Taxa Interactions
 Examples below return all **distinct** predator or prey of a specific taxon.
 
-Find all distinct predators of rat _(Rattus rattus)_: http://46.4.36.142:8080/taxon/Rattus%20rattus/preyedUponBy
+Find all distinct predators of rat _(Rattus rattus)_: http://trophicgraph.com/taxon/Rattus%20rattus/preyedUponBy
 
-Find all distinct prey of humans _(Homo sapiens)_: http://46.4.36.142:8080/taxon/Homo%20sapiens/preysOn
+Find all distinct prey of humans _(Homo sapiens)_: http://trophicgraph.com/taxon/Homo%20sapiens/preysOn
 
-Find all prey items classified as birds _(Aves)_ of humans _(Homo sapiens)_: http://46.4.36.142:8080/taxon/Homo%20sapiens/preysOn/Aves
+Find all prey items classified as birds _(Aves)_ of humans _(Homo sapiens)_: http://trophicgraph.com/taxon/Homo%20sapiens/preysOn/Aves
 
 ### Individual Interaction Observations (low level of detail)
 Examples below return all observed interaction with predator or prey of a specific taxon.
 
-Find all predator observations that ate blue crab _(Callinectes sapidus)_: http://46.4.36.142:8080/taxon/Callinectes%20sapidus/preyedUponBy?includeObservations=true
+Find all predator observations that ate blue crab _(Callinectes sapidus)_: http://trophicgraph.com/taxon/Callinectes%20sapidus/preyedUponBy?includeObservations=true
 
-Find all observations of humans _(Homo sapiens)_ that ate birds _(Aves)_: http://46.4.36.142:8080/taxon/Homo%20sapiens/preysOn/Aves?includeObservations=true
+Find all observations of humans _(Homo sapiens)_ that ate birds _(Aves)_: http://trophicgraph.com/taxon/Homo%20sapiens/preysOn/Aves?includeObservations=true
 
-Find prey for observations of predator hardhead catfish _(Ariopsis felis)_: http://46.4.36.142:8080/taxon/Ariopsis%20felis/preysOn?includeObservations=true
+Find prey for observations of predator hardhead catfish _(Ariopsis felis)_: http://trophicgraph.com/taxon/Ariopsis%20felis/preysOn?includeObservations=true
 
 ### CSV Raw data query #
 
-http://trophicgraph:8080/taxon/Rattus%20rattus/preyedUponBy?type=csv&includeObservations=true
+http://trophicgraph.com/taxon/Rattus%20rattus/preyedUponBy?type=csv&includeObservations=true
 
 or even:
 
-http://trophicgraph.com:8080/taxon/Ariopsis%20felis/preysOn?includeObservations=true&bbox=-67.87,12.79,-57.08,23.32&type=csv
+http://trophicgraph.com/taxon/Ariopsis%20felis/preysOn?includeObservations=true&bbox=-67.87,12.79,-57.08,23.32&type=csv
 
 ## Taxon Information (images, overview pages, taxon name lookup)
 Find urls that point to images on eol for taxon with external id **EOL:276287**: 
-http://trophicgraph.com:8080/images/EOL:276287
+http://trophicgraph.com/images/EOL:276287
 
 Find urls that point to images on eol for taxon with name: 
-http://trophicgraph.com:8080/imagesForName/Homo%20sapiens
+http://trophicgraph.com/imagesForName/Homo%20sapiens
 
 Find an url that points to an overview page of brown shrimp _(Farfantepenaeus aztecus)_: 
-http://46.4.36.142:8080/findExternalUrlForTaxon/Farfantepenaeus%20aztecus
+http://46.4.36.142/findExternalUrlForTaxon/Farfantepenaeus%20aztecus
 
 Find an url that points to an overview page of taxon with external id **EOL:344212**: 
-http://46.4.36.142:8080/findExternalUrlForExternalId/EOL:344212
+http://46.4.36.142/findExternalUrlForExternalId/EOL:344212
 
 Retrieve a list containing information about the contributors to GloBI:
-http://trophicgraph.com:8080/contributors
+http://trophicgraph.com/contributors
 
 Retrieve an externalUrl for studies associated to a study with title/ref **Palacios Sanchez 2001**:  
-http://trophicgraph.com:8080/findExternalUrlForStudy/Palacios%20Sanchez%202001
+http://trophicgraph.com/findExternalUrlForStudy/Palacios%20Sanchez%202001
 
 where ```Palacios%20Sanchez%202001```is the study title reference used in url encoding.
 
@@ -149,11 +149,11 @@ when no study matches or no url is available, an empty json object, ```{}```, is
 
 
 ### Fuzzy search on scientific taxonomic ranks
-Find taxa that closely or loosely match _(Homo SALIents)_: http://46.4.36.142:8080/findCloseMatchesForTaxon/Homo%20SALIents
+Find taxa that closely or loosely match _(Homo SALIents)_: http://trophicgraph.com/findCloseMatchesForTaxon/Homo%20SALIents
 
-Find taxa that closely or loosely match _(Mammelia)_, a misspelling of _(Mammalia)_, a scientific term for describing mammals. http://46.4.36.142:8080/findCloseMatchesForTaxon/Mammelia
+Find taxa that closely or loosely match _(Mammelia)_, a misspelling of _(Mammalia)_, a scientific term for describing mammals. http://trophicgraph.com/findCloseMatchesForTaxon/Mammelia
 
 
 
 ### Fuzzy search on common names
-Find taxa that closely match __Mencsh__, a misspelling of the __(Mensch)__ the german common name for human or man. http://46.4.36.142:8080/findCloseMatchesForTaxon/Mencsh
+Find taxa that closely match __Mencsh__, a misspelling of the __(Mensch)__ the german common name for human or man. http://trophicgraph.com/findCloseMatchesForTaxon/Mencsh
