@@ -6,13 +6,13 @@ This wiki gives information about [EOL's GloBI data](http://github.com/jhpoelen/
 
  description |  example
  --- | ---
+ find all interactions in a square spatial region | Find all available interaction in a rectangular search area using bounding box or point as defined in [opensearch geo draft] (http://www.opensearch.org/Specifications/OpenSearch/Extensions/Geo/1.0/Draft_2#The_.22box.22_parameter). For example : http://api.globalbioticinteractions.org/interaction?bbox=-67.87,12.79,-57.08,23.32 . Or, find all available interactions in rectangular area for specific source taxon _(Actinopterygii)_ and target taxa _(Arthropoda)_: http://api.globalbioticinteractions.org/interaction?bbox=-67.87,12.79,-57.08,23.32&sourceTaxon=Actinopterygii&targetTaxon=Arthropoda
+ find all locations at which interactions were observed | http://api.globalbioticinteractions.org/locations
  list supported interaction types | http://api.globalbioticinteractions.org/interactionTypes 
  find distinct prey (or any other [interaction type](http://api.globalbioticinteractions.org/interactionTypes)) of taxon | Find all predators of a rat _(Rattus rattus)_: http://api.globalbioticinteractions.org/taxon/Rattus%20rattus/preyedUponBy . Or, find taxa that humans _(Homo sapiens)_ prey on: http://api.globalbioticinteractions.org/taxon/Homo%20sapiens/preysOn
  find distinct prey (or any other [interaction type](http://api.globalbioticinteractions.org/interactionTypes)) of a specific taxonomic rank | Find all birds _(Aves)_ that humans _(Homo sapiens)_ prey on: http://api.globalbioticinteractions.org/taxon/Homo%20sapiens/preysOn/Aves 
  find all interaction observations for a specific taxon | Find all predator observations that ate blue crab _(Callinectes sapidus)_: http://api.globalbioticinteractions.org/taxon/Callinectes%20sapidus/preyedUponBy?includeObservations=true
- find all interaction observations between specific taxa | Find all birds _(Aves)_ that preyed on blue crab _(Callinectes sapidus)_: http://46.4.36.142/taxon/Callinectes%20sapidus/preyedUponBy/Aves?includeObservations=true
- find all interactions in a square spatial region | Find all available interaction in a rectangular search area using bounding box or point as defined in [opensearch geo draft] (http://www.opensearch.org/Specifications/OpenSearch/Extensions/Geo/1.0/Draft_2#The_.22box.22_parameter). For example : http://api.globalbioticinteractions.org/interaction?bbox=-67.87,12.79,-57.08,23.32 . Or, find all available interactions in rectangular area for specific source taxon _(Actinopterygii)_ and target taxa _(Arthropoda)_: http://api.globalbioticinteractions.org/interaction?bbox=-67.87,12.79,-57.08,23.32&sourceTaxon=Actinopterygii&targetTaxon=Arthropoda
- find all locations at which interactions were observed | http://api.globalbioticinteractions.org/locations
+ find all interaction observations between specific taxa | Find all birds _(Aves)_ that preyed on blue crab _(Callinectes sapidus)_: http://api.globalbioticinteractions.org/taxon/Callinectes%20sapidus/preyedUponBy/Aves?includeObservations=true
 
 ## Taxon Convenience Methods
 
