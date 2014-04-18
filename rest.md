@@ -1,1 +1,1 @@
-this page moved to [[API|api]]
+Hi! This page moved to [[API|api]]
