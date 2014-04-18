@@ -41,8 +41,8 @@ To access normalized species interaction data you can download data archives, ja
 
  Name | Description | Link
  --- | --- | ---
- globi rest api | species interaction api to help integrate interaction data into your (web) app | see [[rest]] wiki for some example
-globi javascript libraries | for embedding interaction data (and widgets) into your web app | [eol-globi-js](http://github.com/jhpoelen/eol-globi-js) for widgets and [eol-globi-data-js](http://github.com/jhpoelen/eol-globi-data-js) for data api
+ GloBI API | species interaction API to help integrate interaction data into your (web) app | see [[api]] wiki for some example
+ GloBI javascript libraries | for embedding interaction data (and widgets) into your web app | [eol-globi-js](http://github.com/jhpoelen/eol-globi-js) for widgets and [eol-globi-data-js](http://github.com/jhpoelen/eol-globi-data-js) for data api
  [darwin core archive](https://en.wikipedia.org/wiki/Darwin_Core_Archive) | [darwin core archive](http://en.wikipedia.org/wiki/Darwin_Core_Archive) of species interaction data and related | [darwin core archive](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-darwin-core.tar.gz) or [darwin core archive with interactions aggregated by study](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-darwin-core-aggregated.tar.gz)
  [rdf turtle](http://www.w3.org/TeamSubmission/turtle/) archive | archive of species interaction data expressed in globi and associated ontologies in rdf/turtle format | [rdf/turtle archive tar ball](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-ttl.tar.gz)
  [sparql](https://en.wikipedia.org/wiki/SPARQL) endpoint | exposing interaction data using [globi ontology](../tree/master/eol-globi-ontology) and [jena's fuseki](https://jena.apache.org/documentation/serving_data/) | [sparql console](http://trophicgraph.com:3030), [example query that should return first ten triples in json format](http://trophicgraph.com:3030/globi/sparql?query=SELECT+*+WHERE+{%3FX+%3FP+%3FY}+LIMIT+10&output=json&stylesheet=%2Fxml-to-html.xsl&force-accept=text%2Fplain)
