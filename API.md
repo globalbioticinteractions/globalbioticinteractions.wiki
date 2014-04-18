@@ -1,4 +1,4 @@
-This wiki gives information on a REST service interface to [EOL's GloBI data](http://github.com/jhpoelen/eol-globi-data/wiki). The goal is this API is to provide access to interaction data for the purpose of integrating the data into wikis, custom webpages or other interaction exploration tools.  An example of a website that is uses this API is http://gomexsi.tamucc.edu . 
+This wiki gives information about [EOL's GloBI data](http://github.com/jhpoelen/eol-globi-data/wiki) API. The goal is this API is to provide access to interaction data for the purpose of integrating the data into wikis, custom webpages or other interaction exploration tools.  An example of a website that is uses this API is http://gomexsi.tamucc.edu . 
 
 # GloBI REST API 
 
