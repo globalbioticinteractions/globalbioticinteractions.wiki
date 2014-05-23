@@ -19,7 +19,7 @@ Most original datasets are archived here https://github.com/jhpoelen/eol-globi-d
 See [[Taxonomy-Matching#submitting-name-corrections]].
 
 ###... update an existing dataset? 
-See [[Dataset-management-with-github]] for instructions.
+See [[Dataset-Management]] for instructions.
 
 ###... submit a new dataset?
 [Submit a new issue](issues/new) and attach the dataset / url you'd like to include in GLoBI.
