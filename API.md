@@ -1,4 +1,4 @@
-This wiki gives information about [EOL's GloBI data](http://github.com/jhpoelen/eol-globi-data/wiki) API. The goal is this API is to provide access to interaction data for the purpose of integrating the data into wikis, custom webpages or other interaction exploration tools.  An example of a website that is uses this API is http://gomexsi.tamucc.edu . A [javascript](https://www.npmjs.org/package/globi-data) and [R library](https://github.com/ropensci/rglobi) are using this API to facilitate access to interactions data. 
+This wiki gives information about [EOL's GloBI data](http://github.com/jhpoelen/eol-globi-data/wiki) API. The goal is this API is to provide access to interaction data for the purpose of integrating the data into wikis, custom webpages or other interaction exploration tools.  An example of a website that is uses this API is http://gomexsi.tamucc.edu . A [javascript](https://www.npmjs.org/package/globi-data) and [R](https://github.com/ropensci/rglobi) library are using this API to facilitate access to interactions data. 
 
 # GloBI API 
 
