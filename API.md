@@ -28,8 +28,8 @@ This wiki gives information about [EOL's GloBI data](http://github.com/jhpoelen/
  description | example 
  --- | ---
  Find sources of GloBI interaction sets | http://api.globalbioticinteractions.org/sources lists the sources that contributed datasets to GloBI
- Find statistics of and references to GloBI interaction data sets | http://api.globalbioticinteractions.org/contributors optionally, you can select datasets of a particular data source like: http://api.globalbioticinteractions.org/contributors?source=SPIRE .
- Find aggregates statistics of GloBI interaction data sets | http://api.globalbioticinteractions.org/info optionally, add the source like http://api.globalbioticinteractions.org/info?source=SPIRE to list aggregate statistics for a specific data source.
+ Find statistics of and references to GloBI interaction data sets | http://api.globalbioticinteractions.org/contributors optionally, you can select datasets of a particular data source like: http://api.globalbioticinteractions.org/contributors?source=http://gomexsi.tamucc.edu .
+ Find aggregates statistics of GloBI interaction data sets | http://api.globalbioticinteractions.org/info optionally, add the source like http://api.globalbioticinteractions.org/info?source=http://gomexsi.tamucc.edu to list aggregate statistics for a specific data source.
  Find an url for info about a study by | Find url for study with title/ref **Palacios Sanchez 2001**: http://api.globalbioticinteractions.org/findExternalUrlForStudy/Palacios%20Sanchez%202001
 
 ## Query parameters
