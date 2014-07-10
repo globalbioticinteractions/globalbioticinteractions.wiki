@@ -1,8 +1,8 @@
 This wiki gives information about [EOL's GloBI data](http://github.com/jhpoelen/eol-globi-data/wiki) API. The goal is this API is to provide access to interaction data for the purpose of integrating the data into wikis, custom webpages or other interaction exploration tools.  An example of a website that is uses this API is http://gomexsi.tamucc.edu . A [javascript](https://www.npmjs.org/package/globi-data) and [R](https://github.com/ropensci/rglobi) library are using this API to facilitate access to interactions data. 
 
-# GloBI API 
+### GloBI API 
 
-## Interactions
+#### Interactions
 
  description |  example
  --- | ---
@@ -15,7 +15,7 @@ This wiki gives information about [EOL's GloBI data](http://github.com/jhpoelen/
  find all interaction observations for a specific taxon | Find all predator observations that ate blue crab _(Callinectes sapidus)_: http://api.globalbioticinteractions.org/taxon/Callinectes%20sapidus/preyedUponBy?includeObservations=true
  find all interaction observations between specific taxa | Find all birds _(Aves)_ that preyed on blue crab _(Callinectes sapidus)_: http://api.globalbioticinteractions.org/taxon/Callinectes%20sapidus/preyedUponBy/Aves?includeObservations=true
 
-## Taxon Convenience Methods
+#### Taxon Convenience Methods
 
  description | examples
  --- | ---
@@ -24,7 +24,7 @@ This wiki gives information about [EOL's GloBI data](http://github.com/jhpoelen/
  Find urls images of taxa | http://api.globalbioticinteractions.org/imagesForName/Homo%20sapiens
  Find an url for taxon page for taxon | Find url to information about Brown Shrimp _(Farfantepenaeus aztecus)_: http://api.globalbioticinteractions.org/findExternalUrlForTaxon/Farfantepenaeus%20aztecus
 
-## References to datasets 
+#### References to datasets 
 
  description | example 
  --- | ---
@@ -33,11 +33,11 @@ This wiki gives information about [EOL's GloBI data](http://github.com/jhpoelen/
  Find aggregates statistics of GloBI interaction data sets | http://api.globalbioticinteractions.org/info optionally, add the source like http://api.globalbioticinteractions.org/info?source=http://gomexsi.tamucc.edu to list aggregate statistics for a specific data source.
  Find an url for info about a study by | Find url for study with title/ref **Palacios Sanchez 2001**: http://api.globalbioticinteractions.org/findExternalUrlForStudy/Palacios%20Sanchez%202001
 
-## Query parameters
+#### Query parameters
 
 Some query parameters are used to make specific requests related to return format, region of interest and/or taxa of interest.  A query parameters is the stuff after the ```?``` in the url. For instance, in http://api.globalbioticinteractions.org/taxon/Callinectes%20sapidus/preyedUponBy?includeObservations=true , the ```includeObservations=true``` is a query parameter.  See [Query String](https://en.wikipedia.org/wiki/Query_string) for more information. 
 
-### Result Format 
+##### Result Format 
 The following return format are supported:
  1. ```type=csv``` - returns results in tabular comma separated value (csv) format
  2. ```type=json``` - returns results in tabular json format: fairly compact notation because column/ property names aren't repeated, but harder to parse.   
@@ -51,11 +51,11 @@ For example, url for requesting the list of the prey items of _Homo sapiens_ in 
 
 
 
-### Pagination
+##### Pagination
 
 To ensure quick responses to requests, most operations support pagination. By default, the maximum amount of results (e.g. rows) returned is limited to 1024. You can control this by setting the ```limit``` and ```offset``` parameter in the request url. For instance, to retrieve the first 5 observations of predators eating the blue crab _(Callinectes sapidus)_ use http://api.globalbioticinteractions.org/interaction?targetTaxon=Callinectes%20sapidus&limit=5 . Alternatively, you can retrieve the 5 following predators starting from the 6th predator using http://api.globalbioticinteractions.org/interaction?targetTaxon=Callinectes%20sapidus&offset=6&limit=5 .
 
-### Spatial Query Parameters
+##### Spatial Query Parameters
 For each of the observation or distinct interaction queries, you can add lat/lng (point) or [https://wiki.openstreetmap.org/wiki/Bounding_Box](bounding box) spatial search parameters.  The former restricts by a specific point, the latter selects all locations with a bounding box of left (min Longitude) , bottom (min Latitude) , right (max Longitude) , and top (max Latitude) .
 
 Find all distinct locations at which interactions have been observed: http://api.globalbioticinteractions.org/locations
@@ -77,13 +77,13 @@ http://api.globalbioticinteractions.org/taxon/Ariopsis%20felis/preysOn?includeOb
 Find all distinct predators of observed prey of  brown shrimp _(Farfantepenaeus aztecus)_  in a bounding box:
 http://api.globalbioticinteractions.org/taxon/Farfantepenaeus%20aztecus/preyedUponBy?bbox=-67.87,12.79,-57.08,23.32
 
-# More Examples
+### More Examples
 
-## Interactions
-### Supported Interaction Types
+#### Interactions
+##### Supported Interaction Types
 List all the supported interaction types : http://api.globalbioticinteractions.org/interactionTypes
 
-### Shortest paths
+##### Shortest paths
 List all shortest paths that connect humans _(Homo sapiens)_ with rats _(Rattus rattus)_ in the species interaction graph/web: http://api.globalbioticinteractions.org/shortestPathsBetweenTaxon/Homo%20sapiens/andTaxon/Rattus%20rattus
 
 Result containing ```"Homo sapiens", "Aves", "Diptera", "Rattus rattus"``` means that a shortest interaction paths from a human to a rat is: humans _(Homo sapiens)_ interact with [birds](http://eol.org/pages/695/overview) _(Aves)_ who interact with [true flies, mosquitoes and gnats](http://eol.org/pages/421/overview) _(Diptera)_ who interact with [rats](http://eol.org/pages/328447/overview) _(Rattus rattus)_ . 
@@ -93,7 +93,7 @@ http://api.globalbioticinteractions.org/shortestPathsBetweenTaxon/Homo%20sapiens
 
 Note that interactions include predation, but also parasitic and other types of interactions.
 
-### Distinct Taxa Interactions
+##### Distinct Taxa Interactions
 Examples below return all **distinct** predator or prey of a specific taxon.
 
 Find all distinct predators of rat _(Rattus rattus)_: http://api.globalbioticinteractions.org/taxon/Rattus%20rattus/preyedUponBy
@@ -102,7 +102,7 @@ Find all distinct prey of humans _(Homo sapiens)_: http://api.globalbioticintera
 
 Find all prey items classified as birds _(Aves)_ of humans _(Homo sapiens)_: http://api.globalbioticinteractions.org/taxon/Homo%20sapiens/preysOn/Aves
 
-### Individual Interaction Observations (low level of detail)
+##### Individual Interaction Observations (low level of detail)
 Examples below return all observed interaction with predator or prey of a specific taxon.
 
 Find all predator observations that ate blue crab _(Callinectes sapidus)_: http://api.globalbioticinteractions.org/taxon/Callinectes%20sapidus/preyedUponBy?includeObservations=true
@@ -111,7 +111,7 @@ Find all observations of humans _(Homo sapiens)_ that ate birds _(Aves)_: http:/
 
 Find prey for observations of predator hardhead catfish _(Ariopsis felis)_: http://api.globalbioticinteractions.org/taxon/Ariopsis%20felis/preysOn?includeObservations=true
 
-### CSV Raw data query #
+##### CSV Raw data query #
 
 http://api.globalbioticinteractions.org/taxon/Rattus%20rattus/preyedUponBy?type=csv&includeObservations=true
 
@@ -119,7 +119,7 @@ or even:
 
 http://api.globalbioticinteractions.org/taxon/Ariopsis%20felis/preysOn?includeObservations=true&bbox=-67.87,12.79,-57.08,23.32&type=csv
 
-## Taxon Information (images, overview pages, taxon name lookup)
+#### Taxon Information (images, overview pages, taxon name lookup)
 Find urls that point to images on eol for taxon with external id **EOL:276287**: 
 http://api.globalbioticinteractions.org/images/EOL:276287
 
@@ -149,12 +149,12 @@ when no study matches or no url is available, an empty json object, ```{}```, is
 
 
 
-### Fuzzy search on scientific taxonomic ranks
+##### Fuzzy search on scientific taxonomic ranks
 Find taxa that closely or loosely match _(Homo SALIents)_: http://api.globalbioticinteractions.org/findCloseMatchesForTaxon/Homo%20SALIents
 
 Find taxa that closely or loosely match _(Mammelia)_, a misspelling of _(Mammalia)_, a scientific term for describing mammals. http://api.globalbioticinteractions.org/findCloseMatchesForTaxon/Mammelia
 
 
 
-### Fuzzy search on common names
+##### Fuzzy search on common names
 Find taxa that closely match __Mencsh__, a misspelling of the __(Mensch)__ the german common name for human or man. http://api.globalbioticinteractions.org/findCloseMatchesForTaxon/Mencsh
