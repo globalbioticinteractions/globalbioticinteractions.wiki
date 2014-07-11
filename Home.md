@@ -12,9 +12,6 @@ The mission of this project is to find efficient ways to normalize and integrate
 #####... get to the interaction data?
 There's many ways to access the GloBI interaction data.  Please see [[Home#accessing-species-interaction-data]] for your options.
 
-#####... access original datasets?
-Most original datasets are archived here https://github.com/jhpoelen/eol-globi-data/tree/master/eol-globi-data-tool/src/main/resources/org/eol/globi/data/ . 
-
 #####... correct taxonomic names (e.g. Homo saliens --> Homo sapiens) without changing the original data file? 
 See [[Taxonomy-Matching#submitting-name-corrections]].
 
@@ -37,12 +34,13 @@ As part of the species-interaction normalization process, GloBI provides mechani
 Most original dataset are managed in this github repository.  For a step-by-step plan to update/ edit datasets, please visit [[Dataset Management]].
 
 ###Accessing Species Interaction Data
-To access normalized species interaction data you can download data archives, javascript libraries or use one of the available web services. The table below gives an overview of ways to access the data.
+To access normalized species interaction data you can download data in bulk, use software libraries ([R](https://github.com/ropensci/rglobi) and [javascript](http://npmjs.org/package/globi-data)) or access the [[API]] directly. The table below gives an overview of ways to access the data.
 
  Name | Description | Link
  --- | --- | ---
- GloBI API | species interaction API to help integrate interaction data into your (web) app | see [[api]] wiki for some example
- GloBI javascript libraries | for embedding interaction data (and widgets) into your web app | [eol-globi-js](http://github.com/jhpoelen/eol-globi-js) for widgets and [eol-globi-data-js](http://github.com/jhpoelen/eol-globi-data-js) for data api
+ Web API | species interaction API to help integrate interaction data into your (web) app | see [[api]] wiki for some example
+ javascript libraries | for embedding interaction data (and widgets) into your web app | [globi.js](https://www.npmjs.org/package/globi) for widgets and [globi-data.js](https://www.npmjs.org/package/globi-data) for data api
+ R library | for accessing GloBI data in [R](http://r-project.org) | [rglobi](https://github.com/ropensci/rglobi)
  [darwin core archive](https://en.wikipedia.org/wiki/Darwin_Core_Archive) | [darwin core archive](http://en.wikipedia.org/wiki/Darwin_Core_Archive) of species interaction data and related | [darwin core archive current](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-darwin-core.tar.gz)/ [stable](https://s3.amazonaws.com/globi/release/org/eol/eol-globi-datasets/0.1/eol-globi-datasets-0.1-darwin-core.tar.gz) or [darwin core archive with interactions aggregated by study current](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-darwin-core-aggregated.tar.gz)/ [stable](https://s3.amazonaws.com/globi/release/org/eol/eol-globi-datasets/0.1/eol-globi-datasets-0.1-darwin-core-aggregated.tar.gz)
  [rdf turtle](http://www.w3.org/TeamSubmission/turtle/) archive | archive of species interaction data expressed in globi and associated ontologies in rdf/turtle format | [rdf/turtle archive tar ball current](https://s3.amazonaws.com/globi/snapshot/target/eol-globi-datasets-1.0-SNAPSHOT-ttl.tar.gz)/ [stable](https://s3.amazonaws.com/globi/release/org/eol/eol-globi-datasets/0.1/eol-globi-datasets-0.1-ttl.tar.gz)
  [sparql](https://en.wikipedia.org/wiki/SPARQL) endpoint | exposing interaction data using [globi ontology](../tree/master/eol-globi-ontology) and [jena's fuseki](https://jena.apache.org/documentation/serving_data/) | [sparql console](http://trophicgraph.com:3030), [example query that should return first ten triples in json format](http://trophicgraph.com:3030/globi/sparql?query=SELECT+*+WHERE+{%3FX+%3FP+%3FY}+LIMIT+10&output=json&stylesheet=%2Fxml-to-html.xsl&force-accept=text%2Fplain)
