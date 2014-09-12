@@ -1,4 +1,4 @@
-This wiki gives information about [EOL's GloBI data](http://github.com/jhpoelen/eol-globi-data/wiki) API. The goal is this API is to provide access to interaction data for the purpose of integrating the data into wikis, custom webpages or other interaction exploration tools.  An example of a website that is uses this API is http://gomexsi.tamucc.edu . A [javascript](https://www.npmjs.org/package/globi-data) and [R](https://github.com/ropensci/rglobi) library are using this API to facilitate access to interactions data. 
+This wiki gives information about [EOL's GloBI data](http://github.com/jhpoelen/eol-globi-data/wiki) API. The goal is this API is to provide access to interaction data for the purpose of integrating the data into wikis, custom webpages or other interaction exploration tools.  [GoMexSI](http://gomexsi.tamucc.edu) is an example of a website that is uses this API. A [javascript](https://www.npmjs.org/package/globi-data) and [R](https://github.com/ropensci/rglobi) library are using this API to facilitate access to interactions data. 
 
 ### GloBI API 
 
@@ -48,8 +48,6 @@ The following return format are supported:
 You can specify the result type by setting ```type=csv```, ```type=json```, or ```type=json.v2``` as a query parameters.  
 
 For example, url for requesting the list of the prey items of _Homo sapiens_ in json.v2 format would look like: http://api.globalbioticinteractions.org/taxon/Homo%20sapiens/preysOn?type=json.v2 .  A csv result format can would be more like: http://api.globalbioticinteractions.org/taxon/Homo%20sapiens/preysOn?type=csv&includeObservations=true . Using dot, you could visualize a food web near the Cayman Islands downloading the dot file using http://api.globalbioticinteractions.org/interaction?bbox=-82.203,17.077,-79.215,20.632&type=dot .
-
-
 
 ##### Pagination
 
