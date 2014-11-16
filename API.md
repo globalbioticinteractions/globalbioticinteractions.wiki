@@ -125,10 +125,10 @@ Find urls that point to images on eol for taxon with name:
 http://api.globalbioticinteractions.org/imagesForName/Homo%20sapiens
 
 Find an url that points to an overview page of brown shrimp _(Farfantepenaeus aztecus)_: 
-http://api.globalbioticinteraactions.org/findExternalUrlForTaxon/Farfantepenaeus%20aztecus
+http://api.globalbioticinteractions.org/findExternalUrlForTaxon/Farfantepenaeus%20aztecus
 
 Find an url that points to an overview page of taxon with external id **EOL:344212**: 
-http://api.globalbioticinteraactions.org/findExternalUrlForExternalId/EOL:344212
+http://api.globalbioticinteractions.org/findExternalUrlForExternalId/EOL:344212
 
 Retrieve a list containing information about the contributors to GloBI:
 http://api.globalbioticinteractions.org/contributors
