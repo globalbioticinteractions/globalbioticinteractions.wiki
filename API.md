@@ -73,7 +73,7 @@ Find all available observed prey of hardhead catfish _(Ariopsis felis)_  in a bo
 http://api.globalbioticinteractions.org/taxon/Ariopsis%20felis/preysOn?includeObservations=true&bbox=-67.87,12.79,-57.08,23.32
 
 Find all distinct predators of observed prey of  brown shrimp _(Farfantepenaeus aztecus)_  in a bounding box:
-http://api.globalbioticinteractions.org/taxon/Farfantepenaeus%20aztecus/preyedUponBy?bbox=-67.87,12.79,-57.08,23.32
+http://api.globalbioticinteractions.org/taxon/Farfantepenaeus%20aztecus/preyedUponBy?bbox=-97.87,20.79,-95.08,30
 
 ### More Examples
 
