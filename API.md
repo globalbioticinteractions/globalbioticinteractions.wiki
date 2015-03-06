@@ -75,6 +75,10 @@ http://api.globalbioticinteractions.org/taxon/Ariopsis%20felis/preysOn?includeOb
 Find all distinct predators of observed prey of  brown shrimp _(Farfantepenaeus aztecus)_  in a bounding box:
 http://api.globalbioticinteractions.org/taxon/Farfantepenaeus%20aztecus/preyedUponBy?bbox=-97.87,20.79,-95.08,30
 
+##### Selecting return fields
+
+Returned fields can be selected by using the ```field``` query parameters. For instance, if only the names of predator and prey items are of interest, the following URL will point to the desired result: http://api.globalbioticinteractions.org/interaction?interactionType=preysOn&sourceTaxon=Enhydra&field=source_taxon_name&field=target_taxon_name .
+
 ### More Examples
 
 #### Interactions
