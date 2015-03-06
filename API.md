@@ -77,7 +77,7 @@ http://api.globalbioticinteractions.org/taxon/Farfantepenaeus%20aztecus/preyedUp
 
 ##### Selecting return fields
 
-Returned fields can be selected by using the ```field``` query parameters. For instance, if only the names of sea otter (_Enhydra_) predator and their prey names are of interest, the following URL will point to the desired result: http://api.globalbioticinteractions.org/interaction?interactionType=preysOn&sourceTaxon=Enhydra&field=source_taxon_name&field=target_taxon_name .
+Returned fields can be selected by using the ```field``` query parameters. For instance, if only the names of sea otter (Enhydra) predator and their prey names are of interest, the following URL will point to the desired result: http://api.globalbioticinteractions.org/interaction?interactionType=preysOn&sourceTaxon=Enhydra&field=source_taxon_name&field=target_taxon_name .
 
 ### More Examples
 
