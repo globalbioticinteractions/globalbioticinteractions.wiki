@@ -79,7 +79,7 @@ http://api.globalbioticinteractions.org/taxon/Farfantepenaeus%20aztecus/preyedUp
 
 Returned fields can be selected by using the ```field``` query parameters. For instance, if only the names of sea otter (Enhydra) predator and their prey names are of interest, the following URL will point to the desired result: http://api.globalbioticinteractions.org/interaction?interactionType=preysOn&sourceTaxon=Enhydra&field=source_taxon_name&field=target_taxon_name .
 
-##### Excluding child taxa results
+##### Excluding child taxa
 
 By default, returned taxonomic (interaction) queries return the results related to the specified taxa (e.g. ray-finned fishes (```Actinopterygii```), birds (```Aves```)) and their child taxa (e.g. Atlantic Bluefin Tuna (_Thunnus thynnus_), ducks (Anas) resp.). To exclude child taxa results, the query parameter ```excludeChildTaxa=true``` can be specified. So, a question like "what do birds eat?" can be answered using http://api.globalbioticinteractions.org/interaction?sourceTaxon=Anas&interactionType=eats . If you'd like to disable this taxonomic inference (e.g. a duck is a kind of bird, to duck interaction are included), query would look something like: http://api.globalbioticinteractions.org/interaction?sourceTaxon=Anas&interactionType=eats&excludeChildTaxa=true .
 
