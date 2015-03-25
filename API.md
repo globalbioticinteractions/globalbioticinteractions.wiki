@@ -79,7 +79,7 @@ http://api.globalbioticinteractions.org/taxon/Farfantepenaeus%20aztecus/preyedUp
 
 Returned fields can be selected by using the ```field``` query parameters. For instance, if only the names of sea otter (Enhydra) predator and their prey names are of interest, the following URL will point to the desired result: http://api.globalbioticinteractions.org/interaction?interactionType=preysOn&sourceTaxon=Enhydra&field=source_taxon_name&field=target_taxon_name . For a list of supported return fields, see http://api.globalbioticinteractions.org/interactionFields .
 
-##### According to 
+##### Selecting specific studies or sources 
 
 If only interactions from a specific data source or study are of interest, the parameter ```accordingTo``` can be used. The value of this parameter is used to include interactions that are provided by studies and/or data sources that contain the accordingTo value. For instance, the following url is used to selected interaction for only mammals (Mammalia) that were shared by inaturalist: http://api.globalbioticinteractions.org/interaction?sourceTaxon=Mammalia&accordingTo=inaturalist . If you'd like to include the fields ```study_source_citation```, ```study_citation``` and ```study_external_id```, make sure to specify the fields as well as the ```includeObservations=true``` query parameter (e.g. [mammal interactions according to inaturalist w/ study, source fields](http://api.globalbioticinteractions.org/interaction?sourceTaxon=Mammalia&accordingTo=inaturalist&field=source_taxon_name&field=target_taxon_name&field=study_citation&field=study_source_citation&field=study_external_id&includeObservations=T))
 
