@@ -10,8 +10,8 @@ This wiki gives information about [EOL's GloBI data](http://github.com/jhpoelen/
  find by interaction type |  find all interactions Arthropod parasites with their Mammalian hosts http://api.globalbioticinteractions.org/interaction?sourceTaxon=Arthropoda&targetTaxon=Mammalia&interactionType=parasiteOf
  find all locations at which interactions were observed | http://api.globalbioticinteractions.org/locations
  list supported interaction types | http://api.globalbioticinteractions.org/interactionTypes 
- find distinct prey (or any other [interaction type](http://api.globalbioticinteractions.org/interactionTypes)) of taxon | Find all predators of a rat _(Rattus rattus)_: http://api.globalbioticinteractions.org/taxon/Rattus%20rattus/preyedUponBy . Or, find taxa that humans _(Homo sapiens)_ prey on: http://api.globalbioticinteractions.org/taxon/Homo%20sapiens/preysOn
- find distinct prey (or any other [interaction type](http://api.globalbioticinteractions.org/interactionTypes)) of a specific taxonomic rank | Find all birds _(Aves)_ that humans _(Homo sapiens)_ prey on: http://api.globalbioticinteractions.org/taxon/Homo%20sapiens/preysOn/Aves 
+ find distinct prey (or any other [interaction type](http://api.globalbioticinteractions.org/interactionTypes)) of taxon | Find all predators of a rat _(Rattus rattus)_: http://api.globalbioticinteractions.org/taxon/Rattus%20rattus/preyedUponBy . Or, find taxa that humans _(Homo sapiens)_ prey on: http://api.globalbioticinteractions.org/taxon/Homo%20sapiens/eats
+ find distinct prey (or any other [interaction type](http://api.globalbioticinteractions.org/interactionTypes)) of a specific taxonomic rank | Find all birds _(Aves)_ that humans _(Homo sapiens)_ eats: http://api.globalbioticinteractions.org/taxon/Homo%20sapiens/eats/Aves 
  find all interaction observations for a specific taxon | Find all predator observations that ate blue crab _(Callinectes sapidus)_: http://api.globalbioticinteractions.org/taxon/Callinectes%20sapidus/preyedUponBy?includeObservations=true
  find all interaction observations between specific taxa | Find all birds _(Aves)_ that preyed on blue crab _(Callinectes sapidus)_: http://api.globalbioticinteractions.org/taxon/Callinectes%20sapidus/preyedUponBy/Aves?includeObservations=true
 
@@ -47,7 +47,7 @@ The following return format are supported:
 
 You can specify the result type by setting ```type=csv```, ```type=json```, or ```type=json.v2``` as a query parameters.  
 
-For example, url for requesting the list of the prey items of _Homo sapiens_ in json.v2 format would look like: http://api.globalbioticinteractions.org/taxon/Homo%20sapiens/preysOn?type=json.v2 .  A csv result format can would be more like: http://api.globalbioticinteractions.org/taxon/Homo%20sapiens/preysOn?type=csv&includeObservations=true . Using dot, you could visualize a food web near the Cayman Islands downloading the dot file using http://api.globalbioticinteractions.org/interaction?bbox=-82.203,17.077,-79.215,20.632&type=dot .
+For example, url for requesting the list of the prey items of _Homo sapiens_ in json.v2 format would look like: http://api.globalbioticinteractions.org/taxon/Homo%20sapiens/eats?type=json.v2 .  A csv result format can would be more like: http://api.globalbioticinteractions.org/taxon/Homo%20sapiens/eats?type=csv&includeObservations=true . Using dot, you could visualize a food web near the Cayman Islands downloading the dot file using http://api.globalbioticinteractions.org/interaction?bbox=-82.203,17.077,-79.215,20.632&type=dot .
 
 ##### Pagination
 
@@ -58,7 +58,7 @@ For each of the observation or distinct interaction queries, you can add lat/lng
 
 Find all distinct locations at which interactions have been observed: http://api.globalbioticinteractions.org/locations
 
-Find all distinct prey of human _(Homo sapiens)_ at exactly at latitude 39.76 and longitude -98.5: http://api.globalbioticinteractions.org/taxon/Homo%20sapiens/preysOn?lat=39.76&lng=-98.5
+Find all distinct prey of human _(Homo sapiens)_ at exactly at latitude 39.76 and longitude -98.5: http://api.globalbioticinteractions.org/taxon/Homo%20sapiens/eats?lat=39.76&lng=-98.5
 
 Find all available interaction at a specific latitude 18.24829 and longitude -66.49989:
 http://api.globalbioticinteractions.org/interaction?lat=18.24829&lng=-66.49989
@@ -69,15 +69,17 @@ http://api.globalbioticinteractions.org/interaction?bbox=-67.87,12.79,-57.08,23.
 Find all available interactions in rectangular area for specific source taxon _(Octopus)_ and _(Actinopterygii)_ target taxon _(Arthropoda)_: 
 http://api.globalbioticinteractions.org/interaction?bbox=-67.87,12.79,-57.08,23.32&sourceTaxon=Octopus&sourceTaxon=Actinopterygii&targetTaxon=Arthropoda
 
-Find all available observed prey of hardhead catfish _(Ariopsis felis)_  in a bounding box:
-http://api.globalbioticinteractions.org/taxon/Ariopsis%20felis/preysOn?includeObservations=true&bbox=-97.87,20.79,-95.08,30
+Find all available observed food items of hardhead catfish _(Ariopsis felis)_  in a bounding box:
+http://api.globalbioticinteractions.org/taxon/Ariopsis%20felis/eats?includeObservations=true&bbox=-97.87,20.79,-95.08,30
 
-Find all distinct predators of observed prey of  brown shrimp _(Farfantepenaeus aztecus)_  in a bounding box:
-http://api.globalbioticinteractions.org/taxon/Farfantepenaeus%20aztecus/preyedUponBy?bbox=-97.87,20.79,-95.08,30
+Find all distinct consumers of brown shrimp _(Farfantepenaeus aztecus)_  in a bounding box:
+http://api.globalbioticinteractions.org/taxon/Farfantepenaeus%20aztecus/eatenBy?bbox=-97.87,20.79,-95.08,30
 
 ##### Selecting return fields
 
-Returned fields can be selected by using the ```field``` query parameters. For instance, if only the names of sea otter (Enhydra) predator and their prey names are of interest, the following URL will point to the desired result: http://api.globalbioticinteractions.org/interaction?interactionType=preysOn&sourceTaxon=Enhydra&field=source_taxon_name&field=target_taxon_name . For a list of supported return fields, see http://api.globalbioticinteractions.org/interactionFields .
+Returned fields can be selected by using the ```field``` query parameters. For instance, if only the names of sea otter (Enhydra) predator and their prey names are of interest, the following URL will point to the desired result: http://api.globalbioticinteractions.org/interaction?interactionType=eats&sourceTaxon=Enhydra&field=source_taxon_name&field=target_taxon_name . For a list of supported return fields, see http://api.globalbioticinteractions.org/interactionFields .
+
+The return fields can also be supplied by a ```fields``` query parameter. Rather than repeating the query parameter, a comma delimited list of request fields is provided: http://api.globalbioticinteractions.org/interaction?interactionType=eats&sourceTaxon=Enhydra&fields=source_taxon_name,target_taxon_name .
 
 ##### Selecting specific studies or sources 
 
