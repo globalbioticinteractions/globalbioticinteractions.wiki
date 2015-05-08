@@ -1,0 +1,15 @@
+GloBI makes a best effort to link terms like taxa, body parts, physiological state and life history stage to existing ontologies and/or vocabularies.
+
+Ideally the datasets would provide machine readable term IRIs for terms used. However, many available species interaction datasets do not provide a link to ontologies and use labels only (e.g. human readable text), GloBI provides a pretty basic mapping to ontologies to help make the terms machine readable.
+
+GloBI is using various taxonomies for taxonomic matching (see [[Taxonomy Matching]]), [Uberon](http://uberon.org) for body parts, life history stage and physiological state, [EnvO](http://environmentalontology.org) for all things habitat/environment and [Relations Ontology](https://code.google.com/p/obo-relations/). 
+
+Please [submit an issue](../issues/new) if you have ideas on how to improve the links from terms used in existing datasets into curated ontologies/ vocabularies.
+
+Some examples of term mapping resources:
+
+ term types | mapping file | examples
+ --- | --- | ---
+ body parts | https://github.com/jhpoelen/eol-globi-data/blob/master/eol-globi-data-tool/src/main/resources/org/eol/globi/service/body-part-mapping.csv | http://tinyurl.com/globiBodyParts 
+ life history stage | https://github.com/jhpoelen/eol-globi-data/blob/master/eol-globi-data-tool/src/main/resources/org/eol/globi/service/life-stage-mapping.csv | http://tinyurl.com/globiLifeStage
+ taxa | https://github.com/jhpoelen/eol-globi-data/blob/master/eol-globi-data-tool/src/main/resources/org/eol/globi/service/taxon-name-mapping.csv | see [[Taxonomy Matching]]
