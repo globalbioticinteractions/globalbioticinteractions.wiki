@@ -13,3 +13,5 @@ Some examples of term mapping resources:
  body parts | https://github.com/jhpoelen/eol-globi-data/blob/master/eol-globi-data-tool/src/main/resources/org/eol/globi/service/body-part-mapping.csv | http://tinyurl.com/globiBodyParts 
  life history stage | https://github.com/jhpoelen/eol-globi-data/blob/master/eol-globi-data-tool/src/main/resources/org/eol/globi/service/life-stage-mapping.csv | http://tinyurl.com/globiLifeStage
  taxa | https://github.com/jhpoelen/eol-globi-data/blob/master/eol-globi-data-tool/src/main/resources/org/eol/globi/service/taxon-name-mapping.csv | see [[Taxonomy Matching]]
+ interaction types | https://github.com/jhpoelen/eol-globi-data/blob/master/eol-globi-lib/src/main/java/org/eol/globi/domain/InteractType.java | 
+ basis of record | :warning: needs an ontology
