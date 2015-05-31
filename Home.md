@@ -18,8 +18,8 @@ See [[Taxonomy-Matching#submitting-name-corrections]].
 #####... update an existing dataset? 
 See [[Dataset-Management]] for instructions.
 
-#####... submit a new dataset?
-[Submit a new issue](issues/new) and attach the dataset / url you'd like to include in GLoBI.
+#####... contribute a new dataset?
+See [[How to Contribute Data to Global Biotic Interactions?]] for a list of options on how to contribute data.
 
 ###Support and Community
 This project is funded by EOL's [Rubenstein Fellowship Program 2013](http://eol.org/info/485) and would not be possible without the hard work and dedication of academic, government, and citizen scientists around the world that have gathered species interaction data and shared their datasets. For more news about our efforts, please visit [our blog](http://globalbioticinteractions.wordpress.com).
