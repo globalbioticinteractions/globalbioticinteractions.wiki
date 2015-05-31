@@ -15,11 +15,11 @@ There's many ways to access the GloBI interaction data.  Please see [[Home#acces
 #####... correct taxonomic names (e.g. Homo saliens --> Homo sapiens) without changing the original data file? 
 See [[Taxonomy-Matching#submitting-name-corrections]].
 
-#####... update an existing dataset? 
-See [[Dataset-Management]] for instructions.
-
 #####... contribute a new dataset?
 See [[How to Contribute Data to Global Biotic Interactions?]] for a list of options on how to contribute data.
+
+#####... suggest a correction to an existing dataset? 
+Submit [an issue](http://github.com/jhpoelen/eol-globi-data/wiki) and describe what it is you think should be changed (see [this issue](https://github.com/jhpoelen/eol-globi-data/issues/60) for an example).
 
 ###Support and Community
 This project is funded by EOL's [Rubenstein Fellowship Program 2013](http://eol.org/info/485) and would not be possible without the hard work and dedication of academic, government, and citizen scientists around the world that have gathered species interaction data and shared their datasets. For more news about our efforts, please visit [our blog](http://globalbioticinteractions.wordpress.com).
