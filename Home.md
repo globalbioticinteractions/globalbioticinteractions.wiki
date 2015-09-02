@@ -22,7 +22,7 @@ See [[How to Contribute Data to Global Biotic Interactions?]] for a list of opti
 Submit [an issue](http://github.com/jhpoelen/eol-globi-data/wiki) and describe what it is you think should be changed (see [this issue](https://github.com/jhpoelen/eol-globi-data/issues/60) for an example).
 
 ###Support and Community
-This project is funded by EOL's [Rubenstein Fellowship Program 2013](http://eol.org/info/485) and would not be possible without the hard work and dedication of academic, government, and citizen scientists around the world that have gathered species interaction data and shared their datasets. For more news about our efforts, please visit [our blog](http://globalbioticinteractions.wordpress.com).
+This project is funded by EOL's [Rubenstein Fellowship Program 2013](http://eol.org/info/485) and would not be possible without the hard work and dedication of academic, government, and citizen scientists around the world that have gathered species interaction data and shared their datasets. For more news about our efforts, please visit [our blog](http://blog.globalbioticinteractions.org).
 
 ###Introduction
 GloBI contains code to normalize and integrate existing species-interaction datasets and export the resulting integrated interaction dataset. 
