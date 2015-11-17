@@ -22,17 +22,21 @@ Problems could originate at the source or happen during GloBI integration
 * track proportion of georeferenced records
 * track proportion of records derived from scholarly sources
 * track proportion of vouchered records (specimens, media)
-* develop a system for flagging outliers based on:
-    * taxonomy, e.g., all spider prey in the db is in arthropoda, expect for three records of octopus, fish, bird, which need to be curated.
-    * TraitBank terrestrial/marine data, e.g., there should not be any marine organisms in the middle of continents, e.g., no sea cucumbers in Hungary or no terrestrial organism in the middle of the sea.
-    * TraitBank first/last occurrence (in geologic time, e.g., there should not be associations between organisms that have non-overlapping time horizons.
-* create a curated list of unexpected associations based on taxonomy, e.g., plants do not prey on animals, vertebrates do not parasitize invertebrates
 
 # existing quality control methods
 
 # ideas for quality control methods
 
 * flag data sets with large numbers of errors reported
+* develop a system for flagging outliers/omitting records based on:
+    * taxonomy, e.g., all spider prey in the db is in arthropoda, except for three records of octopus, fish, bird, which need to be curated.
+    * TraitBank terrestrial/marine data, e.g., there should not be any marine organisms in the middle of continents, e.g., no sea cucumbers in Hungary or no terrestrial organism in the middle of the sea.
+    * TraitBank first/last occurrence (in geologic time, e.g., there should not be associations between organisms that have non-overlapping time horizons.
+* create a curated list of invalid data for particular association types based on taxonomy, e.g.: 
+    * plants do not prey on or pollinate animals
+    * only flowering plants can have flower visitors
+    * only animals can visit flowers
+    * vertebrates do not parasitize invertebrates and cannot be considered pathogens
 * identify gaps in data coverage
     * broad taxonomic survey: which species/genera/families have no/low/high association coverage?
         * would be more powerful based on a comprehensive taxonomy, but we could get a head start with one of the current larger reference taxonomies (e.g., Catalogue of Life)
@@ -42,5 +46,4 @@ Problems could originate at the source or happen during GloBI integration
         * what proportion of flowering plants has flower visitation/pollination data?
         * what proportion of land plants has herbivore data?
         * what proportion of mycorrhizal fungi has host plant data?
-
 
