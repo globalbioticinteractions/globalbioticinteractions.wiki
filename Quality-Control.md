@@ -1,4 +1,4 @@
-TODO add.
+TODO format page and document existing and future quality control methods.
 
 # potential data quality problems 
 
