@@ -29,11 +29,11 @@ Problems could originate at the source or happen during GloBI integration
 * all latitude/longitude locations are validated to be in [-90,90] and [-180, 180] range respectively.
 * various interactive interaction data browser tools are available (e.g. http://globalbioticinteractions.org, http://gomexsi.tamucc.edu, http://eol.org/) to spot possible errors and reporting of suspicious interactions is facilitated using github issues and an easily shareable url syntax (e.g. https://github.com/globalbioticinteractions/globalbioticinteractions.github.io/issues/59).
 * citations and DOIs associated to interaction data are resolved using http://crossref.org making is possible to *detect citations that are potentially invalid or malformed*.
-* usage of open data and open source approach makes it possible to openly track and resolve issues, creating a *sense of shared ownership and trust*. 
-* the integration of all data into GloBI is fully automated, as well as the generation of GloBI data products such as the [darwin core archive and the neo4j graph database instance](https://github.com/jhpoelen/eol-globi-data/wiki#accessing-species-interaction-data). This makes possible to *easily propagate bug fixes and data record updates in a reproducible manner*.
-* all interaction data in GloBI can be traced to its source, making it *possible for a data consumer to contact the curator or author the source data to propose changes or discuss issues*.
-* GloBI products are versioned and archived, making it easier to *reproduce and detect data errors that were observed at a specific time*.
-* GloBI can be queries using an open data browser at http://neo4j.globalbioticinteractions.org using the [[Cypher]] query language. This enables the creation of *custom queries that are specifically designed to data issues*. 
+* usage of open data and open source approach makes it possible to openly track and resolve issues, creating a **sense of shared ownership and trust**. 
+* the integration of all data into GloBI is fully automated, as well as the generation of GloBI data products such as the [darwin core archive and the neo4j graph database instance](https://github.com/jhpoelen/eol-globi-data/wiki#accessing-species-interaction-data). This makes possible to **propagate bug fixes and data record updates in a reproducible manner**.
+* all interaction data in GloBI can be traced to its source, making it **possible for a data consumer to contact the curator or author the source data to propose changes or discuss issues**.
+* GloBI products are versioned and archived, making it easier to **reproduce and detect data errors that were observed at a specific time**.
+* GloBI can be queries using an open data browser at http://neo4j.globalbioticinteractions.org using the [[Cypher]] query language. This enables the creation of **custom queries that are specifically designed to data issues**. 
 
 # ideas for quality control methods
 
