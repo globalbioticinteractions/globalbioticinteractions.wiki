@@ -1,4 +1,4 @@
-This page provides some examples on how to access [GloBI](../) using [neo4j](http://neo4j.org/)'s cypher query services. GloBI hosts a neo4j server instance that is publicly accessible, so you have a flexible way to query species interaction data.  Here's some examples of such queries using the GloBI neo4j instance: http://tinyurl.com/whatdohumanseat or http://tinyurl.com/whatdotunaeat.  Alternatives to accessing the GloBI species interaction data can be found [[here|Home#accessing-species-interaction-data]].  If you have any questions about using the GloBI cypher query interface, please open [an issue](https://github.com/jhpoelen/eol-globi-data/issues/new).
+This page provides some examples on how to access [GloBI](../) using [neo4j](http://neo4j.org/)'s cypher query services. GloBI hosts a neo4j server instance that is publicly accessible, so you have a flexible way to query species interaction data.  Here's some examples of such queries using the GloBI neo4j instance: http://tinyurl.com/whatthingsdohumanseat or http://tinyurl.com/whatdotunaeat.  Alternatives to accessing the GloBI species interaction data can be found [[here|Home#accessing-species-interaction-data]].  If you have any questions about using the GloBI cypher query interface, please open [an issue](https://github.com/jhpoelen/eol-globi-data/issues/new).
 
 ## Cypher / REST query examples
 
@@ -22,7 +22,7 @@ Look up first 10 distinct prey taxons for predator specimens that were classifie
     { "data" : [ [ "NCBITaxon:292503", "NCBITaxon:195649" ], [ "NCBITaxon:6805", "NCBITaxon:195649" ], [ "NCBITaxon:150701", "NCBITaxon:195649" ], [ "urn:lsid:marinespecies.org:taxname:101467", "NCBITaxon:195649" ], [ "NCBITaxon:111522", "NCBITaxon:195649" ], [ "NCBITaxon:338195", "NCBITaxon:195649" ], [ "urn:lsid:marinespecies.org:taxname:158021", "NCBITaxon:195649" ], [ "urn:lsid:marinespecies.org:taxname:118287", "NCBITaxon:195649" ], [ "urn:lsid:marinespecies.org:taxname:158368", "NCBITaxon:195649" ], [ "NCBITaxon:6810", "NCBITaxon:195649" ] ], "columns" : [ "preyTaxonId", "predatorTaxonId" ] }
 
 ### List instigator taxon, interaction type, and target taxon for _Adalia bipunctata_
-Copy and paste the Cypher query into http://tinyurl.com/whatdohumanseat to reproduce results.
+Copy and paste the Cypher query into http://tinyurl.com/whatthingsdohumanseat to reproduce results.
 
 **Example Cypher query**
 
