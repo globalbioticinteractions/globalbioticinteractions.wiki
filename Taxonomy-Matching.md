@@ -8,9 +8,9 @@ If you found an unmatched or incorrect name for target (e.g. prey) or source (e.
  --- | --- | ---
  scrubber | examples of scrubbed conversions | [TaxonNameCorrectorTest.java](../tree/master/eol-globi-data-tool/src/test/java/org/eol/globi/data/taxon/TaxonNameCorrectorTest.java) 
  corrections | list of most recent corrections | [taxon-name-mapping.csv](../tree/master/eol-globi-data-tool/src/main/resources/org/eol/globi/service/taxon-name-mapping.csv)
- all taxa | list of taxon names that occurred (or derived from) interaction datasets | [taxa.csv.gz](https://s3.amazonaws.com/globi/snapshot/target/data/taxa.tsv.gz)
- taxon links | links taxon ids that are believed to represent the same taxon | [linkedTaxa.csv.gz](https://s3.amazonaws.com/globi/snapshot/target/data/linkedTaxa.tsv.gz)
- unmatched taxa (e.g. predator, prey, parasite names) | list of taxon names that did not match against any of the external taxonomies | [unmatchedTaxa.csv](https://s3.amazonaws.com/globi/snapshot/target/data/unmatchedTaxa.tsv)
+ all taxa | list of taxon names that occurred (or derived from) interaction datasets | [taxonCache.tsv.gz](https://s3.amazonaws.com/globi/snapshot/target/data/taxa/taxonCache.tsv.gz)
+ taxon links | links taxon ids that are believed to represent the same taxon | [taxonMap.tsv.gz](https://s3.amazonaws.com/globi/snapshot/target/data/taxa/taxonMap.tsv.gz)
+ unmatched taxa (e.g. predator, prey, parasite names) | list of taxon names that did not match against any of the external taxonomies | [taxonUnmatched.tsv](https://s3.amazonaws.com/globi/snapshot/target/data/taxa/taxonUnmatched.tsv)
  query to show unmatched taxa | links to Neo4j admin interface with query for unmatched taxa prepopulated | [unmatched taxa query example](http://tinyurl.com/taxonNoMatch) 
  query to show normalized taxon names | links to Neo4j admin interface with query for which the GloBI normalization algorithm caused a change in the original name | [normalized names](http://tinyurl.com/normalizedTaxonNames)
 
