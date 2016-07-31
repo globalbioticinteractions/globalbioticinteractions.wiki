@@ -3,7 +3,7 @@ This page provides some examples on how to access [GloBI](../) using [neo4j](htt
 ## Cypher / REST query examples
 
 ### Find mammals eaten by _Homo sapiens_ in coastal areas.
-Copy / paste cypher query below in [Cypher Data Explorer](http://neo4j.globalbioticinteractions.org/webadmin/#/data). See [issue #19](../issues/19) for more information. 
+Copy / paste cypher query below in [Cypher Data Explorer](http://neo4j.globalbioticinteractions.org/webadmin/#/data/search). See [issue #19](../issues/19) for more information. 
 ```
 START predatorTaxon = node:taxons(name='Homo sapiens'), preyTaxon = node:taxonPaths('path:Mammalia'),envo = node:environments('*:*') MATCH predatorTaxon<-[:CLASSIFIED_AS]-predator-[:ATE]->prey-[:CLASSIFIED_AS]->preyTaxon<-[:CLASSIFIED_AS]-pred2-[:ATE]->prey2-[:CLASSIFIED_AS]->preyOfPreyTaxon, predator-[:COLLECTED_AT]->location-[:HAS_ENVIRONMENT]->envo
 WHERE envo.name = 'coast' RETURN envo.externalId, envo.name, preyTaxon.commonNames?, preyTaxon.path?, predatorTaxon.name as predatorName, preyTaxon.name as preyName, count(distinct preyOfPreyTaxon.name) as preyOfPreyCount
