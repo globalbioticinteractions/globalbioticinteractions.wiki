@@ -7,7 +7,7 @@ Gephi | https://gephi.org
 GraphViz | http://graphviz.org 
 D3 | http://d3js.org
 igraph | http://igraph.org/r/
-Apache Spark's GraphX | http://spark.apache.org/graphx/
+GraphX | http://spark.apache.org/graphx/
 Neo4j | http://neo4j.org
 Blazegraph | https://blazegraph.com
 
