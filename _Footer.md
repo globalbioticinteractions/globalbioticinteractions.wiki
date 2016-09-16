@@ -1,0 +1,1 @@
+<a href="http://globalbioticinteractions.org"><img src="http://www.globalbioticinteractions.org/assets/globi.png" alt="Global Biotic Interactions" srcset="http://www.globalbioticinteractions.org/assets/globi.svg" width="128"></a>
