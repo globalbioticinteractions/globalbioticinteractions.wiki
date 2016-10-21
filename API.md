@@ -87,6 +87,12 @@ If only interactions from a specific data source or study are of interest, the p
 
 Note that when valid urls (e.g. ```http://www.inaturalist.org/observations/404096```) are provided in the accordingTo parameter values, only results with exact study_url matches are returned. In this case, a valid url like ```http://inaturalist.org``` would return no matches, because no study has an external url with that exact same url. See https://github.com/jhpoelen/eol-globi-data/issues/120#issuecomment-93155731 for context.
 
+##### ID Prefixes
+
+On inspecting API results, you'll often find things like ```EOL:1``` or ```NCBI:9606```. These strings refer to resources that are defined elsewhere: the former is defined at http://eol.org/pages/1, while the latter can be found at https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9606 .
+
+ID prefixes used within GloBI can be found at http://api.globalbioticinteractions.org/prefixes .
+
 ##### Excluding child taxa
 
 By default, returned taxonomic (interaction) queries return the results related to the specified taxa (e.g. ray-finned fishes (```Actinopterygii```), birds (```Aves```)) and their child taxa (e.g. Atlantic Bluefin Tuna (_Thunnus thynnus_), ducks (Anas) resp.). To exclude child taxa results, the query parameter ```excludeChildTaxa=true``` can be specified. So, a question like "what do birds eat?" can be answered using http://api.globalbioticinteractions.org/interaction?sourceTaxon=Aves&interactionType=eats . If you'd like to disable this taxonomic inference (e.g. a duck is a kind of bird, to duck interaction are included), query would look something like: http://api.globalbioticinteractions.org/interaction?sourceTaxon=Anas&interactionType=eats&excludeChildTaxa=true . Now only interactions that explicitly state an interaction between specified taxa are included. In this example, ducks (Anas) will no longer appear in the result when this parameter is set.
