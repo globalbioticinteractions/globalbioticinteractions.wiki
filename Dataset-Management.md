@@ -1,53 +1,32 @@
-This page contains a step-by-step instructions on how to manage a interaction dataset in the eol-globi-data project.
+This page discusses a way to share and publish your species interaction datasets. This method gives you full control of the data while making it available through GloBI.
 
-There are roughly three ways to add or update datasets to GloBI:
+# For the impatient
+Poke around existing data repositories on the [status page](http://globalbioticinteractions.org/status). Then, make your species interaction data available by steps outlines on the [how-to-contribute page](http://globalbioticinteractions.org/contribute). 
 
-1. Using git client / github
-2. Using github web editor
-3. Using github issues
 
-Please see the steps below to get more familiar with how to do this.
+# Overview
+GloBI integrates with GitHub and Zenodo to discover species interaction datasets. GitHub is sort of a Google Docs for software and data. Zenodo is an open data publication platform that archives digital artifacts (e.g. papers, figures, datasets, software) and make them citable.  
 
-# Use Git Client
-## Step 1 - Get Access 
-You have to be granted permission to add / update datasets to this repository.  Simply open an issue to request this.
+Every day or so, GloBI queries GitHub and looks for repositories that mention globalbioticinteractions in their README.md. Then, for each of these repository, it attempts to locale and parse a file ```globi.json```. This file contains instructions for GloBI on how to read the dataset. You'll notice that some repositories do not contains data: for these, the ```globi.json``` file point to resources that are hosted elsewhere, like [figshare](https://figshare.com) or [esapubs](http://esapubs.org). Suggest to have a glance at the [how-to-contribute page](http://globalbioticinteractions.org/contribute) to hit the ground running.
 
-## Step 2 - Download GitHub Client 
-If you are not familiar with github, download [GitHub for windows](http://windows.github.com) or [GitHub for mac](http://mac.github.com)
+Aside from scanning GitHub, GloBI also queries [Zenodo's Global Biotic Interaction Community](https://zenodo.org/communities/globalbioticinteractions). This community contains published species interaction datasets. If a dataset is published from GitHub to Zenodo, the published version used instead of the "working copy" in the originating GitHub repository. 
 
-## Step 3 - Clone eol-globi-data Repository
-Search for repository jhpoelen/eol-globi-data and clone it.
+# Quality Control
 
-## Step 4 - Sync
-Ensure to get the latest version of the repository by synching.
+If you use GitHub as your method to manage your dataset, you'll be able to leverage some tools to help you monitor the integrity of your dataset.
 
-## Step 5 - Make Changes in Datasets
-You should now have a local version of the eol-gloib-data repository.  The interaction datasets now sit on your local computer, ready to be edited.  Go to directory ```eol-globi-data-tool/src/main/resources/org/eol/globi/data/``` to access the root of the datasets.  The folders are organized by last name of contributor, or project name.  Use your favorite editor to make changes.  
+## readability
+First, you can automatically run a readability test by connecting your repository to travis-ci.org after adding a travis configuration file ```.travis.yml``` to your repository. Once this is setup, each time you make a change to your dataset, travis will run a GloBI validation tool to check whether the data can be ingested. The tools spits out warnings and errors to help you detect data errors or other bugs. Travis sends notifications and offers badges like [![Build Status](https://travis-ci.org/globalbioticinteractions/template-dataset.svg)](https://travis-ci.org/globalbioticinteractions/template-dataset) to help you monitor the health of you dataset. 
 
-## Step 6 - Commit and Sync 
-Now that changes are made and you'd like to upload them to github: commit and sync. 
 
-## Step 7 - Verify
-Go to https://github.com/jhpoelen/eol-globi-data/commits/master and verify that the changes you have committed actually made it all the way to github.com
+ 
+## searchability
+Once you have added your data to a github repository, GloBI takes a day or so to make your accessible through GloBI. You can use a GloBI badge like [![GloBI](http://api.globalbioticinteractions.org/interaction.svg?accordingTo=globalbioticinteractions/template-dataset)](http://globalbioticinteractions.org/?accordingTo=globalbioticinteractions/template-dataset) as a way to keep track of the searchability of your dataset. 
 
-# Using Github Web Editor
+## citability
+While GitHub is suited to manage source code and data, it is not specifically built for publishing citable products or artifacts. However, GitHub and Zenodo collaborate and create a way to publish releases of GitHub repository to Zenodo. See https://guides.github.com/activities/citable-code/ for more information. After publishing your repository to Zenodo you can use their spiffy badges like [![DOI](https://zenodo.org/badge/26293374.svg)](https://zenodo.org/badge/latestdoi/26293374) to let others know about your publication. If you submit your Zenodo publication to [Zenodo's Global Biotic Interactions community](https://zenodo.org/communities/globalbioticinteractions), then GloBI will use your published version instead of your GitHub repository. 
 
-## Step 1 - Get Access 
-You have to be granted permission to add / update datasets to this repository.  Simply open an issue to request this.
+# Conclusion
+By re-using existing, openly available, infrastructure (e.g. [GitHub](https://github.com), [Zenodo](https://zenodo.org), [Travis](https://travis-ci.org), [GloBI](http://globalbioticinteractions.org), you can manage and publish your openly accessible dataset and make it searchable through GloBI. 
 
-## Step 2 - Login
-Login to http://github.com using your credentials
-
-## Step 3 - Navigate to Dataset
-Most datasets are available at this location: https://github.com/jhpoelen/eol-globi-data/tree/master/eol-globi-data-tool/src/main/resources/org/eol/globi/data/ . Simply click on the link and find the dataset you'd like to update (e.g. [GoMexSI King Mackerel Dataset](https://github.com/jhpoelen/eol-globi-data/tree/master/eol-globi-data-tool/src/main/resources/org/eol/globi/data/gomexsi_km))
-
-## Step 4 - Select the data file, and open editor.
-Click on file you'd like to change.  Now click "edit" to open the web editor.
-
-## Step 5 - Make changes, enter comment and commit
-Apply your changes in the web editor.  Once you are done, provide a comment to describe why you made the change.  After this, click on "commit" to save your changes.
-
-# Using GitHub Issues
-
-If you are hesitant to use the methods about, you might want to submit an issue here: http://github.com/jhpoelen/eol-globi-data/issues/new .  Describe the changes you'd like to make and attach data files if possible.
-
+Please do holler if you have any questions about this, see contact info at [doi:10.1016/j.ecoinf.2014.08.005](http://dx.doi.org/10.1016/j.ecoinf.2014.08.005) or [open an issue](https://github.com/jhpoelen/eol-globi-data/issues/new).
