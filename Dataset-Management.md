@@ -1,30 +1,30 @@
 This page discusses a way to share and publish your species interaction datasets. This method gives you full control of the data while making it available through GloBI.
 
-# For the impatient
+## For the impatient
 Poke around existing data repositories on the [status page](http://globalbioticinteractions.org/status). Then, make your species interaction data available by steps outlines on the [how-to-contribute page](http://globalbioticinteractions.org/contribute). 
 
 
-# Overview
+## Overview
 GloBI integrates with GitHub and Zenodo to discover species interaction datasets. GitHub is sort of a Google Docs for software and data. Zenodo is an open data publication platform that archives digital artifacts (e.g. papers, figures, datasets, software) so that they can be cited in (academic) publications. 
 
 Every day or so, GloBI queries GitHub and looks for repositories that mention ```globalbioticinteractions``` in their README.md. Then, for each of these repositories, it attempts to locale and parse a file ```globi.json```. This file contains instructions for GloBI on how to read the dataset. You'll notice that some repositories do not contain data, but point to existing, publicshed datasets. For these "meta" datasets, the ```globi.json``` file points to resources that are hosted elsewhere, like on [figshare](https://figshare.com) or [esapubs](http://esapubs.org). 
 
 Aside from scanning GitHub, GloBI also queries [Zenodo's Global Biotic Interaction community](https://zenodo.org/communities/globalbioticinteractions). This community contains published species interaction datasets. If a dataset is published from GitHub to Zenodo, the published version used instead of the "working copy" in the originating GitHub repository. 
 
-# Quality Control
+## Quality Control
 
 If you use the GitHub/Zenodo tools as your method to manage and publish your dataset, you'll be able to leverage some tools to help you monitor the integrity of your dataset.
 
-## readability
+### readability
 First, you can automatically run a readability test by [connecting your repository to travis-ci.org](https://docs.travis-ci.com/user/getting-started/#To-get-started-with-Travis-CI%3A) after adding a specific GloBI travis configuration file [```.travis.yml```](https://github.com/globalbioticinteractions/template-dataset/blob/master/.travis.yml) to your repository. Once this is setup, each time you make a change to your dataset, or trigger a build in another way), travis will run a GloBI validation tool to check whether the data can be ingested. The tools spits out warnings and errors to help you detect data errors or other bugs. Travis sends notifications and offers badges like [![Build Status](https://travis-ci.org/globalbioticinteractions/template-dataset.svg)](https://travis-ci.org/globalbioticinteractions/template-dataset) to help you monitor the health of you dataset. 
 
-## searchability
+### searchability
 Once you have added your data to a github repository, GloBI takes a day or so to make your accessible through GloBI. You can use a GloBI badge like [![GloBI](http://api.globalbioticinteractions.org/interaction.svg?accordingTo=globalbioticinteractions/template-dataset)](http://globalbioticinteractions.org/?accordingTo=globalbioticinteractions/template-dataset) as a way to keep track of the searchability of your dataset. 
 
-## citability
+### citability
 While GitHub is suited to manage source code and data, it is not specifically built for publishing citable products or artifacts. However, GitHub and Zenodo collaborate and create a way to publish releases of GitHub repository to Zenodo. See https://guides.github.com/activities/citable-code/ for more information. After publishing your repository to Zenodo you can use their spiffy badges like [![DOI](https://zenodo.org/badge/26293374.svg)](https://zenodo.org/badge/latestdoi/26293374) to let others know about your publication. If you submit your Zenodo publication to [Zenodo's Global Biotic Interactions community](https://zenodo.org/communities/globalbioticinteractions), then GloBI will use your published version instead of your GitHub repository. 
 
-# Conclusion
+## Conclusion
 By reusing existing, openly available, infrastructure (e.g. [GitHub](https://github.com), [Zenodo](https://zenodo.org), [Travis](https://travis-ci.org), [GloBI](http://globalbioticinteractions.org)), you can manage and publish your openly accessible dataset and make it searchable through GloBI without breaking the bank. 
 
 If you are interested to see an example of a GitHub data repository with all the bells and whistles, please have a look at the [template-dataset](https://github.com/globalbioticinteractions/template-dataset) or poke around other existing datasets on the [status page](http://globalbioticinteractions.org/status).
