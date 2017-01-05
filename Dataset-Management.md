@@ -5,7 +5,7 @@ Poke around existing data repositories on the [status page](http://globalbiotici
 
 
 # Overview
-GloBI integrates with GitHub and Zenodo to discover species interaction datasets. GitHub is sort of a Google Docs for software and data. Zenodo is an open data publication platform that archives digital artifacts (e.g. papers, figures, datasets, software) and make them citable.  
+GloBI integrates with GitHub and Zenodo to discover species interaction datasets. GitHub is sort of a Google Docs for software and data. Zenodo is an open data publication platform that archives digital artifacts (e.g. papers, figures, datasets, software) so that they can be cited in (academic) publications. 
 
 Every day or so, GloBI queries GitHub and looks for repositories that mention globalbioticinteractions in their README.md. Then, for each of these repository, it attempts to locale and parse a file ```globi.json```. This file contains instructions for GloBI on how to read the dataset. You'll notice that some repositories do not contains data: for these, the ```globi.json``` file point to resources that are hosted elsewhere, like [figshare](https://figshare.com) or [esapubs](http://esapubs.org). Suggest to have a glance at the [how-to-contribute page](http://globalbioticinteractions.org/contribute) to hit the ground running.
 
