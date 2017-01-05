@@ -16,10 +16,8 @@ Aside from scanning GitHub, GloBI also queries [Zenodo's Global Biotic Interacti
 If you use the GitHub/Zenodo tools as your method to manage and publish your dataset, you'll be able to leverage some tools to help you monitor the integrity of your dataset.
 
 ## readability
-First, you can automatically run a readability test by connecting your repository to travis-ci.org after adding a travis configuration file ```.travis.yml``` to your repository. Once this is setup, each time you make a change to your dataset, travis will run a GloBI validation tool to check whether the data can be ingested. The tools spits out warnings and errors to help you detect data errors or other bugs. Travis sends notifications and offers badges like [![Build Status](https://travis-ci.org/globalbioticinteractions/template-dataset.svg)](https://travis-ci.org/globalbioticinteractions/template-dataset) to help you monitor the health of you dataset. 
+First, you can automatically run a readability test by [connecting your repository to travis-ci.org](https://docs.travis-ci.com/user/getting-started/#To-get-started-with-Travis-CI%3A) after adding a specific GloBI travis configuration file [```.travis.yml```](https://github.com/globalbioticinteractions/template-dataset/blob/master/.travis.yml) to your repository. Once this is setup, each time you make a change to your dataset, or trigger a build in another way), travis will run a GloBI validation tool to check whether the data can be ingested. The tools spits out warnings and errors to help you detect data errors or other bugs. Travis sends notifications and offers badges like [![Build Status](https://travis-ci.org/globalbioticinteractions/template-dataset.svg)](https://travis-ci.org/globalbioticinteractions/template-dataset) to help you monitor the health of you dataset. 
 
-
- 
 ## searchability
 Once you have added your data to a github repository, GloBI takes a day or so to make your accessible through GloBI. You can use a GloBI badge like [![GloBI](http://api.globalbioticinteractions.org/interaction.svg?accordingTo=globalbioticinteractions/template-dataset)](http://globalbioticinteractions.org/?accordingTo=globalbioticinteractions/template-dataset) as a way to keep track of the searchability of your dataset. 
 
@@ -27,7 +25,7 @@ Once you have added your data to a github repository, GloBI takes a day or so to
 While GitHub is suited to manage source code and data, it is not specifically built for publishing citable products or artifacts. However, GitHub and Zenodo collaborate and create a way to publish releases of GitHub repository to Zenodo. See https://guides.github.com/activities/citable-code/ for more information. After publishing your repository to Zenodo you can use their spiffy badges like [![DOI](https://zenodo.org/badge/26293374.svg)](https://zenodo.org/badge/latestdoi/26293374) to let others know about your publication. If you submit your Zenodo publication to [Zenodo's Global Biotic Interactions community](https://zenodo.org/communities/globalbioticinteractions), then GloBI will use your published version instead of your GitHub repository. 
 
 # Conclusion
-By reusing existing, openly available, infrastructure (e.g. [GitHub](https://github.com), [Zenodo](https://zenodo.org), [Travis](https://travis-ci.org), [GloBI](http://globalbioticinteractions.org), you can manage and publish your openly accessible dataset and make it searchable through GloBI. 
+By reusing existing, openly available, infrastructure (e.g. [GitHub](https://github.com), [Zenodo](https://zenodo.org), [Travis](https://travis-ci.org), [GloBI](http://globalbioticinteractions.org)), you can manage and publish your openly accessible dataset and make it searchable through GloBI without breaking the bank. 
 
 If you are interested to see an example of a GitHub data repository with all the bells and whistles, please have a look at the [template-dataset](https://github.com/globalbioticinteractions/template-dataset) or poke around other existing datasets on the [status page](http://globalbioticinteractions.org/status).
 
