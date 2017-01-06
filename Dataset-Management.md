@@ -15,6 +15,8 @@ Aside from scanning GitHub, GloBI also queries [Zenodo's Global Biotic Interacti
 
 If you use the GitHub/Zenodo tools as your method to manage and publish your dataset, you'll be able to leverage some tools to help you monitor the integrity of your dataset.
 
+HINT: Quality control measures have been enabled for https://github.com/globalbioticinteractions/template-dataset. Feel free to copy/paste/imitate from there.
+
 ### readability
 First, you can automatically run a readability test by [connecting your repository to travis-ci.org](https://docs.travis-ci.com/user/getting-started/#To-get-started-with-Travis-CI%3A) after adding a specific GloBI travis configuration file [```.travis.yml```](https://github.com/globalbioticinteractions/template-dataset/blob/master/.travis.yml) to your repository. Once this is setup, each time you make a change to your dataset, or trigger a build in another way, travis will run a GloBI validation tool to check whether the data can be ingested. The tools spits out warnings and errors to help you detect data errors or other bugs. Travis sends notifications and offers badges like [![Build Status](https://travis-ci.org/globalbioticinteractions/template-dataset.svg)](https://travis-ci.org/globalbioticinteractions/template-dataset) to help you monitor the health of you dataset. 
 
