@@ -29,6 +29,9 @@ Once you have added your data to a github repository, GloBI takes a day or so to
 ### citability
 While GitHub is suited to manage source code and data, it is not specifically built for publishing citable products or artifacts. However, GitHub and Zenodo collaborate and create a way to publish releases of GitHub repository to Zenodo. See https://guides.github.com/activities/citable-code/ for more information. After publishing your repository to Zenodo you can use their spiffy badges like [![DOI](https://zenodo.org/badge/26293374.svg)](https://zenodo.org/badge/latestdoi/26293374) to let others know about your publication. If you submit your Zenodo publication to [Zenodo's Global Biotic Interactions community](https://zenodo.org/communities/globalbioticinteractions), then GloBI will use your published version instead of your GitHub repository. 
 
+### stats
+To get a glimpse of the integration datasets, some basic stats are included. These include: the number of interaction records, the number of distinct names of the interacting entities and the percentage of names that did not resolve to an external name source like https://itis.gov . For more information about name matching please see the [[Taxonomy Matching]] page. These stats are included using short-hand notation like ```123.2k / 320 / 98%```, where the numbers represent number of interactions, number of names and name match percentage. 
+
 ## Conclusion
 By reusing existing, openly available, infrastructures (e.g. [GitHub](https://github.com), [Zenodo](https://zenodo.org), [Travis](https://travis-ci.org), [GloBI](http://globalbioticinteractions.org)), you can manage and publish your openly accessible dataset and make it searchable through GloBI without breaking the bank. 
 
