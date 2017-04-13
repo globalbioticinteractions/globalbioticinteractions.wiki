@@ -1,4 +1,4 @@
-This page provides examples on how to represent species interactions as trusty [nanopublications](nanopub.org).
+This page provides examples on how to represent species interactions as trusty [nanopublications](https://nanopub.org).
 
 Adapted from http://nanopub.org/wordpress/?page_id=57 , attempts to describe the species interaction reported by [Chris Rohrer](https://www.inaturalist.org/people/76726) at [iNaturalist observation 4493862](https://www.inaturalist.org/observations/4493862)
 
