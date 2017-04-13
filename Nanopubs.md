@@ -1,7 +1,8 @@
 This page provides examples on how to represent species interactions as trusty [nanopublications](http://nanopub.org).
 
-Adapted from http://nanopub.org/wordpress/?page_id=57 , attempts to describe the species interaction reported by [Chris Rohrer](https://www.inaturalist.org/people/76726) at [iNaturalist observation 4493862](https://www.inaturalist.org/observations/4493862)
+Adapted from http://nanopub.org/wordpress/?page_id=57 , attempts to describe the species interaction reported by [Chris Rohrer](https://www.inaturalist.org/people/76726) at [iNaturalist observation 4493862](https://www.inaturalist.org/observations/4493862).
 
+From [seaOtterEatingMussel.trig](https://github.com/jhpoelen/eol-globi-data/wiki/seaOtterEatingMussel.trig)
 ```rdf/trig
 @prefix nanopub: <http://www.nanopub.org/nschema#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
@@ -50,7 +51,7 @@ Adapted from http://nanopub.org/wordpress/?page_id=57 , attempts to describe the
 	
 ```
 
-Using Tobias Khun's https://github.com/Nanopublication/nanopub-java this produces the following nanopub:
+Using Tobias Khun's https://github.com/Nanopublication/nanopub-java this produces the following nanopub (also at [trusty.seaOtterEatingMussel.trig](https://github.com/jhpoelen/eol-globi-data/wiki/trusty.seaOtterEatingMussel.trig)
 
 ```
 @prefix this: <http://np.globalbioticinteractions.org/RAOP9IDztMxH7nAf1UIgIuu6mQZ1kbvpUgHL3QMMHk0lU> .
