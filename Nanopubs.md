@@ -32,7 +32,7 @@ From [seaOtterEatingMussel.trig](https://github.com/jhpoelen/eol-globi-data/wiki
     obo:RO_0002350 ncbiTaxon:1049777 ;
     obo:RO_0002470 :Organism_2 .
 
-  :Organism_1 a obo:CARO_0010004 ;
+  :Organism_2 a obo:CARO_0010004 ;
     obo:RO_0002350 ncbiTaxon:6549 ;
     obo:RO_0002471 :Organism_1 .
 }
@@ -54,8 +54,9 @@ From [seaOtterEatingMussel.trig](https://github.com/jhpoelen/eol-globi-data/wiki
 Using Tobias Khun's https://github.com/Nanopublication/nanopub-java this produces the following nanopub (also at [trusty.seaOtterEatingMussel.trig](https://github.com/jhpoelen/eol-globi-data/wiki/trusty.seaOtterEatingMussel.trig)):
 
 ```
-@prefix this: <http://np.globalbioticinteractions.org/RAOP9IDztMxH7nAf1UIgIuu6mQZ1kbvpUgHL3QMMHk0lU> .
-@prefix sub: <http://np.globalbioticinteractions.org/RAOP9IDztMxH7nAf1UIgIuu6mQZ1kbvpUgHL3QMMHk0lU#> .
+
+s: <http://np.globalbioticinteractions.org/RAIyiPsnaa-yQ-cFb6bGTS_n-hDQfVxfmCdYxidRsXTSk> .
+@prefix sub: <http://np.globalbioticinteractions.org/RAIyiPsnaa-yQ-cFb6bGTS_n-hDQfVxfmCdYxidRsXTSk#> .
 @prefix nanopub: <http://www.nanopub.org/nschema#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix opm: <http://purl.org/net/opmv/ns#> .
@@ -77,8 +78,11 @@ sub:NanoPub_1_Assertion {
                 a obo:GO_0044419 ;
                 rdfs:comment "Enhydra lutris nereis eating Mytilus californianus"@en .
         
-        sub:Organism_1 obo:RO_0002350 ncbiTaxon:1049777 , ncbiTaxon:6549 ;
+        sub:Organism_1 obo:RO_0002350 ncbiTaxon:1049777 ;
                 obo:RO_0002470 sub:Organism_2 ;
+                a obo:CARO_0010004 .
+        
+        sub:Organism_2 obo:RO_0002350 ncbiTaxon:6549 ;
                 obo:RO_0002471 sub:Organism_1 ;
                 a obo:CARO_0010004 .
 }

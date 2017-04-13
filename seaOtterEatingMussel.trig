@@ -26,7 +26,7 @@
     obo:RO_0002350 ncbiTaxon:1049777 ;
     obo:RO_0002470 :Organism_2 .
 
-  :Organism_1 a obo:CARO_0010004 ;
+  :Organism_2 a obo:CARO_0010004 ;
     obo:RO_0002350 ncbiTaxon:6549 ;
     obo:RO_0002471 :Organism_1 .
 }
