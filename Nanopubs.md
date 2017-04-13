@@ -1,0 +1,57 @@
+This page provides examples on how to represent species interactions as trusty [nanopublications](nanopub.org).
+
+Adapted from http://nanopub.org/wordpress/?page_id=57 , attempts to describe the species interaction reported by [Chris Rohrer](https://www.inaturalist.org/people/76726) at [iNaturalist observation 4493862](https://www.inaturalist.org/observations/4493862)
+
+```
+	
+@prefix nanopub: <http://www.nanopub.org/nschema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix opm: <http://purl.org/net/opmv/ns#> .
+@prefix pav: <http://swan.mindinformatics.org/ontologies/1.2/pav/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sio: <http://semanticscience.org/resource/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix ncbiTaxon: <https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=> .
+ 
+:NanoPub_1_Head {
+  : a nanopub:Nanopublication ;
+    nanopub:hasAssertion :NanoPub_1_Assertion ;
+    nanopub:hasProvenance :NanoPub_1_Provenance ;
+    nanopub:hasPublicationInfo :NanoPub_1_Pubinfo .
+}
+ 
+:NanoPub_1_Assertion {
+  :Interaction_1 a http://purl.obolibrary.org/obo/GO_0044419 ;
+    http://purl.obolibrary.org/obo/RO_0000057 :Organism_1 ;
+    http://purl.obolibrary.org/obo/RO_0000057 :Organism_2 ;
+    rdfs:comment "Enhydra lutris nereis eating Mytilus californianus"@en .
+ 
+  :Organism_1 a obo:CARO_0010004 ;
+    obo:RO_0002350 ncbiTaxon:1049777 ;
+    obo:RO_0002470 :Organism_2 .
+
+  :Organism_1 a obo:CARO_0010004 ;
+    obo:RO_0002350 ncbiTaxon:6549 ;
+    obo:RO_0002471 :Organism_1 .
+}
+ 
+:NanoPub_1_Provenance {
+  :NanoPub_1_Assertion opm:wasDerivedFrom <https://www.inaturalist.org/observations/4493862> ;
+    opm:wasGeneratedBy <http://doi.org/10.5281/zenodo.321714> .
+}
+ 
+:NanoPub_1_Pubinfo {
+  : pav:authoredBy <https://www.inaturalist.org/people/76726> ,
+        <https://www.inaturalist.org/people/262301> .
+  : pav:createdBy <https://www.inaturalist.org/people/76726> ;
+    dcterms:created "2017-04-10T06:40:46-10:00"^^xsd:dateTime .
+}
+```
+
+Using Tobias Khun's https://github.com/Nanopublication/nanopub-java this produces the following nanopub:
+
+```
+
+
+``` 
