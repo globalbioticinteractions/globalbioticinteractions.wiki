@@ -54,8 +54,7 @@ From [seaOtterEatingMussel.trig](https://github.com/jhpoelen/eol-globi-data/wiki
 Using Tobias Khun's https://github.com/Nanopublication/nanopub-java this produces the following nanopub (also at [trusty.seaOtterEatingMussel.trig](https://github.com/jhpoelen/eol-globi-data/wiki/trusty.seaOtterEatingMussel.trig)):
 
 ```
-
-s: <http://np.globalbioticinteractions.org/RAIyiPsnaa-yQ-cFb6bGTS_n-hDQfVxfmCdYxidRsXTSk> .
+@prefix this: <http://np.globalbioticinteractions.org/RAIyiPsnaa-yQ-cFb6bGTS_n-hDQfVxfmCdYxidRsXTSk> .
 @prefix sub: <http://np.globalbioticinteractions.org/RAIyiPsnaa-yQ-cFb6bGTS_n-hDQfVxfmCdYxidRsXTSk#> .
 @prefix nanopub: <http://www.nanopub.org/nschema#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
