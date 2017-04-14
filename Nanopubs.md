@@ -12,7 +12,7 @@ From [seaOtterEatingMussel.trig](https://github.com/jhpoelen/eol-globi-data/wiki
 @prefix sio: <http://semanticscience.org/resource/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix obo: <http://purl.obolibrary.org/obo/> .
-@prefix ncbiTaxon: <http://purl.obolibrary.org/obo/NCBITaxon_> .
+@prefix NCBITaxon: <http://purl.obolibrary.org/obo/NCBITaxon_> .
 @prefix : <http://np.globalbioticinteractions.org/> .
 
 :NanoPub_1_Head {
@@ -28,12 +28,10 @@ From [seaOtterEatingMussel.trig](https://github.com/jhpoelen/eol-globi-data/wiki
     obo:RO_0000057 :Organism_2 ;
     rdfs:comment "Enhydra lutris nereis eating Mytilus californianus"@en .
  
-  :Organism_1 a obo:CARO_0010004 ;
-    a ncbiTaxon:1049777 ;
+  :Organism_1 a NCBITaxon:1049777 ;
     obo:RO_0002470 :Organism_2 .
 
-  :Organism_2 a obo:CARO_0010004 ;
-    a ncbiTaxon:6549 ;
+  :Organism_2 a NCBITaxon:6549 ;
     obo:RO_0002471 :Organism_1 .
 }
  
@@ -47,14 +45,14 @@ From [seaOtterEatingMussel.trig](https://github.com/jhpoelen/eol-globi-data/wiki
         <https://www.inaturalist.org/people/262301> .
   : pav:createdBy <https://www.inaturalist.org/people/76726> ;
     dcterms:created "2017-04-10T06:40:46-10:00"^^xsd:dateTime .
-}	
+}
 ```
 
 Using Tobias Khun's https://github.com/Nanopublication/nanopub-java this produces the following trusty nanopub (also at [trusty.seaOtterEatingMussel.trig](https://github.com/jhpoelen/eol-globi-data/wiki/trusty.seaOtterEatingMussel.trig)):
 
 ```
-@prefix this: <http://np.globalbioticinteractions.org/RA5i-wAnrmZr7M1ihj09O_SmwGxxwlmQol0siChP7d0Bk> .
-@prefix sub: <http://np.globalbioticinteractions.org/RA5i-wAnrmZr7M1ihj09O_SmwGxxwlmQol0siChP7d0Bk#> .
+@prefix this: <http://np.globalbioticinteractions.org/RAzz9zCUbkaAYEGH6rth32p17LOMLScsXcij9uUsQ9c40> .
+@prefix sub: <http://np.globalbioticinteractions.org/RAzz9zCUbkaAYEGH6rth32p17LOMLScsXcij9uUsQ9c40#> .
 @prefix nanopub: <http://www.nanopub.org/nschema#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix opm: <http://purl.org/net/opmv/ns#> .
@@ -62,7 +60,7 @@ Using Tobias Khun's https://github.com/Nanopublication/nanopub-java this produce
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix obo: <http://purl.obolibrary.org/obo/> .
-@prefix ncbiTaxon: <http://purl.obolibrary.org/obo/NCBITaxon_> .
+@prefix NCBITaxon: <http://purl.obolibrary.org/obo/NCBITaxon_> .
 
 sub:NanoPub_1_Head {
 	this: nanopub:hasAssertion sub:NanoPub_1_Assertion ;
@@ -77,10 +75,10 @@ sub:NanoPub_1_Assertion {
 		rdfs:comment "Enhydra lutris nereis eating Mytilus californianus"@en .
 	
 	sub:Organism_1 obo:RO_0002470 sub:Organism_2 ;
-		a obo:CARO_0010004 , ncbiTaxon:1049777 .
+		a NCBITaxon:1049777 .
 	
 	sub:Organism_2 obo:RO_0002471 sub:Organism_1 ;
-		a obo:CARO_0010004 , ncbiTaxon:6549 .
+		a NCBITaxon:6549 .
 }
 
 sub:NanoPub_1_Provenance {
@@ -93,5 +91,4 @@ sub:NanoPub_1_Pubinfo {
 		pav:authoredBy <https://www.inaturalist.org/people/262301> , <https://www.inaturalist.org/people/76726> ;
 		pav:createdBy <https://www.inaturalist.org/people/76726> .
 }
-
 ``` 
