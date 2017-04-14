@@ -31,8 +31,7 @@ From [seaOtterEatingMussel.trig](https://github.com/jhpoelen/eol-globi-data/wiki
   :Organism_1 a NCBITaxon:1049777 ;
     obo:RO_0002470 :Organism_2 .
 
-  :Organism_2 a NCBITaxon:6549 ;
-    obo:RO_0002471 :Organism_1 .
+  :Organism_2 a NCBITaxon:6549 .
 }
  
 :NanoPub_1_Provenance {
@@ -51,8 +50,8 @@ From [seaOtterEatingMussel.trig](https://github.com/jhpoelen/eol-globi-data/wiki
 Using Tobias Kuhn's https://github.com/Nanopublication/nanopub-java this produces the following trusty nanopub (also at [trusty.seaOtterEatingMussel.trig](https://github.com/jhpoelen/eol-globi-data/wiki/trusty.seaOtterEatingMussel.trig)):
 
 ```
-@prefix this: <http://np.globalbioticinteractions.org/RAzz9zCUbkaAYEGH6rth32p17LOMLScsXcij9uUsQ9c40> .
-@prefix sub: <http://np.globalbioticinteractions.org/RAzz9zCUbkaAYEGH6rth32p17LOMLScsXcij9uUsQ9c40#> .
+@prefix this: <http://np.globalbioticinteractions.org/RAR_5aLRSYLEmFFGUSXZTlaCgqOXWeldk2CIGOM-bRTqo> .
+@prefix sub: <http://np.globalbioticinteractions.org/RAR_5aLRSYLEmFFGUSXZTlaCgqOXWeldk2CIGOM-bRTqo#> .
 @prefix nanopub: <http://www.nanopub.org/nschema#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix opm: <http://purl.org/net/opmv/ns#> .
@@ -77,8 +76,7 @@ sub:NanoPub_1_Assertion {
 	sub:Organism_1 obo:RO_0002470 sub:Organism_2 ;
 		a NCBITaxon:1049777 .
 	
-	sub:Organism_2 obo:RO_0002471 sub:Organism_1 ;
-		a NCBITaxon:6549 .
+	sub:Organism_2 a NCBITaxon:6549 .
 }
 
 sub:NanoPub_1_Provenance {

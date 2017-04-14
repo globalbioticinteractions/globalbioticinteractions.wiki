@@ -1,5 +1,5 @@
-@prefix this: <http://np.globalbioticinteractions.org/RAzz9zCUbkaAYEGH6rth32p17LOMLScsXcij9uUsQ9c40> .
-@prefix sub: <http://np.globalbioticinteractions.org/RAzz9zCUbkaAYEGH6rth32p17LOMLScsXcij9uUsQ9c40#> .
+@prefix this: <http://np.globalbioticinteractions.org/RAR_5aLRSYLEmFFGUSXZTlaCgqOXWeldk2CIGOM-bRTqo> .
+@prefix sub: <http://np.globalbioticinteractions.org/RAR_5aLRSYLEmFFGUSXZTlaCgqOXWeldk2CIGOM-bRTqo#> .
 @prefix nanopub: <http://www.nanopub.org/nschema#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix opm: <http://purl.org/net/opmv/ns#> .
@@ -24,8 +24,7 @@ sub:NanoPub_1_Assertion {
 	sub:Organism_1 obo:RO_0002470 sub:Organism_2 ;
 		a NCBITaxon:1049777 .
 	
-	sub:Organism_2 obo:RO_0002471 sub:Organism_1 ;
-		a NCBITaxon:6549 .
+	sub:Organism_2 a NCBITaxon:6549 .
 }
 
 sub:NanoPub_1_Provenance {

@@ -25,8 +25,7 @@
   :Organism_1 a NCBITaxon:1049777 ;
     obo:RO_0002470 :Organism_2 .
 
-  :Organism_2 a NCBITaxon:6549 ;
-    obo:RO_0002471 :Organism_1 .
+  :Organism_2 a NCBITaxon:6549 .
 }
  
 :NanoPub_1_Provenance {
