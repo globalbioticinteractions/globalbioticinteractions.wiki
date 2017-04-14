@@ -6,7 +6,7 @@
 @prefix sio: <http://semanticscience.org/resource/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix obo: <http://purl.obolibrary.org/obo/> .
-@prefix ncbiTaxon: <https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=> .
+@prefix ncbiTaxon: <http://purl.obolibrary.org/obo/NCBITaxon_> .
 @prefix : <http://np.globalbioticinteractions.org/> .
 
 :NanoPub_1_Head {
@@ -23,11 +23,11 @@
     rdfs:comment "Enhydra lutris nereis eating Mytilus californianus"@en .
  
   :Organism_1 a obo:CARO_0010004 ;
-    obo:RO_0002350 ncbiTaxon:1049777 ;
+    a ncbiTaxon:1049777 ;
     obo:RO_0002470 :Organism_2 .
 
   :Organism_2 a obo:CARO_0010004 ;
-    obo:RO_0002350 ncbiTaxon:6549 ;
+    a ncbiTaxon:6549 ;
     obo:RO_0002471 :Organism_1 .
 }
  
