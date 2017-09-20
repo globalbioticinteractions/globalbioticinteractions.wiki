@@ -25,7 +25,7 @@ Problems could originate at the source or happen during GloBI integration
 
 # existing quality control methods
 
-* all taxonomic names are cross references using many external taxonomies / naming services including EOL, Global Names, ITIS, WoRMS, GulfBase and GBIF. Names that did not match any existing names are reported in the [unmatchedTaxa.csv](https://s3.amazonaws.com/globi/snapshot/target/data/unmatchedTaxa.csv) report. 
+* all taxonomic names are cross references using many external taxonomies / naming services including EOL, Global Names, ITIS, WoRMS, GulfBase and GBIF. Names that did not match any existing names are reported in the [unmatchedTaxa.csv](https://depot.globalbioticinteractions.org/snapshot/target/data/unmatchedTaxa.csv) report. 
 * all latitude/longitude locations are validated to be in [-90,90] and [-180, 180] range respectively.
 * various interactive interaction data browser tools are available (e.g. http://globalbioticinteractions.org, http://gomexsi.tamucc.edu, http://eol.org/) to spot possible errors and reporting of suspicious interactions is facilitated using github issues and an easily shareable url syntax (e.g. https://github.com/globalbioticinteractions/globalbioticinteractions.github.io/issues/59).
 * citations and DOIs associated to interaction data are resolved using http://crossref.org making is possible to *detect citations that are potentially invalid or malformed*.
