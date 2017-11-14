@@ -1,9 +1,10 @@
 Dealing with a heterogeneous collection of interaction datasets requires flexible taxonomy matching. When importing interaction datasets, eol-globi-importer applies corrections to known mistakes and outdated taxon names. After scrubbing, the corrected taxon name is matched (strict and fuzzy) against external taxonomies, including, but not limited to, [EOL](http://eol.org/api/docs/search/1.0), [ITIS](https://www.itis.gov/ws_tsnApiDescription.html), and [WoRMS](http://www.marinespecies.org/aphia.php?p=webservice). If a taxon name could not be matched, the name is truncated in an attempt to match higher order taxa. For instance, if ```Homo sapiens``` does not match, ```Homo``` is tried for matching. Finally, an import report is generated along with the normalized and matched taxon names. 
 
-###Submitting Name Corrections
+### Submitting Name Corrections
 If you found an unmatched or incorrect name for target (e.g. prey) or source (e.g. predator), please submit a [new issue](http://github.com/jhpoelen/eol-globi-data/issues/new) in the format of the correction list provided below. Alternatively, if you are a contributor to this project, you can edit the [corrections list](../tree/master/eol-globi-data-tool/src/main/resources/org/eol/globi/service/taxon-name-mapping.csv) directly.  Simply login to github, and click on [corrections list](../tree/master/eol-globi-data-tool/src/main/resources/org/eol/globi/service/taxon-name-mapping.csv) and use github's web editor.
 
-###List of Resources
+### List of Resources
+
  Name | Description | Link
  --- | --- | ---
  scrubber | examples of scrubbed conversions | [TaxonNameCorrectorTest.java](../tree/master/eol-globi-data-tool/src/test/java/org/eol/globi/taxon/TaxonNameCorrectorTest.java) 
@@ -12,5 +13,5 @@ If you found an unmatched or incorrect name for target (e.g. prey) or source (e.
  taxon links | links taxon ids that are believed to represent the same taxon | [taxonMap.tsv.gz](https://s3.amazonaws.com/globi/snapshot/target/data/taxa/taxonMap.tsv.gz)
  unmatched taxa (e.g. predator, prey, parasite names) | list of taxon names that did not match against any of the external taxonomies | [taxonUnmatched.tsv](https://s3.amazonaws.com/globi/snapshot/target/data/taxa/taxonUnmatched.tsv)
 
-###Taxonomy Matching Process 
+### Taxonomy Matching Process 
 [![TaxonomyMatching](http://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgZW9sLWdsb2JpIHRheG9ub215IG1hdGNoaW5nCmltcG9ydGVyLT4AAgg6IHJlYWQgdGF4YSBuYW1lABgLc2NydWJiZXI6IAAFBSByYXcAHQtub3RlIG92ZXIAGAZiZXIKIHJlbW92ZSB3aGl0ZXNwYWNlcywKIHNwLiBzc3AuIHN1ZmZpeGVzIGFuZCBtb3JlIAplbmQgbm90ZQoKAGUILQCBDwxjbGVhbmUAgRMLIACBNwtjb3JyZWN0bwAaDm9uACIHAIEWCgAgCQoAAwhzIG91dGRhdABPDHMsCiB0eXBvcwCBCgwAWwkAgQkOAHQGZWQsAGcTAIJZCwCCeQdpZXM6IHN0cmljdACDBAYAgREMABoKCiBpbmNsdWRlIGJ1dCBub3QgbGltaQCBHwVvOgogRU9MLCBJVElTAII6BVdvUk1TAII1CgBgCgCCMw1leHRlcm5hbElkIG9yIG5vOgCEBAUKYWx0IGlmAAYKAIEcFnRyeSBoaWdoZXIgb3JkAIElBmEAgSMXIGZvciBpbnN0YW5jZSwgaWYgIkhvbW8gc2FwaWVzIiAKZG9lcwCBTwUAhQYFLABYBQAeBSIAg3oLAIEvFwCEIQVhbHQAhSkVY3JlYXRlIACFUwYgcmVwb3J0AIURCwCFaQgKABQOADAHcyBhIGxpc3QKIG9mAIQfCGlvbiwAhisGZXMsIAphAIUdBQAJCACBYwVyZXZpZXcAhTMK&s=modern-blue)](http://www.websequencediagrams.com/?lz=dGl0bGUgZW9sLWdsb2JpIHRheG9ub215IG1hdGNoaW5nCmltcG9ydGVyLT4AAgg6IHJlYWQgdGF4YSBuYW1lABgLc2NydWJiZXI6IAAFBSByYXcAHQtub3RlIG92ZXIAGAZiZXIKIHJlbW92ZSB3aGl0ZXNwYWNlcywKIHNwLiBzc3AuIHN1ZmZpeGVzIGFuZCBtb3JlIAplbmQgbm90ZQoKAGUILQCBDwxjbGVhbmUAgRMLIACBNwtjb3JyZWN0bwAaDm9uACIHAIEWCgAgCQoAAwhzIG91dGRhdABPDHMsCiB0eXBvcwCBCgwAWwkAgQkOAHQGZWQsAGcTAIJZCwCCeQdpZXM6IHN0cmljdACDBAYAgREMABoKCiBpbmNsdWRlIGJ1dCBub3QgbGltaQCBHwVvOgogRU9MLCBJVElTAII6BVdvUk1TAII1CgBgCgCCMw1leHRlcm5hbElkIG9yIG5vOgCEBAUKYWx0IGlmAAYKAIEcFnRyeSBoaWdoZXIgb3JkAIElBmEAgSMXIGZvciBpbnN0YW5jZSwgaWYgIkhvbW8gc2FwaWVzIiAKZG9lcwCBTwUAhQYFLABYBQAeBSIAg3oLAIEvFwCEIQVhbHQAhSkVY3JlYXRlIACFUwYgcmVwb3J0AIURCwCFaQgKABQOADAHcyBhIGxpc3QKIG9mAIQfCGlvbiwAhisGZXMsIAphAIUdBQAJCACBYwVyZXZpZXcAhTMK&s=modern-blue)
