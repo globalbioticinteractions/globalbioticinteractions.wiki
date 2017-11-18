@@ -1,1 +1,1 @@
-This page moved to http://globalbioticinteractions.org/contribute .
+This page moved to https://globalbioticinteractions.org/contribute .
