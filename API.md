@@ -94,6 +94,10 @@ On inspecting API results, you'll often find things like ```EOL:1``` or ```NCBI:
 
 ID prefixes used within GloBI can be found at https://api.globalbioticinteractions.org/prefixes .
 
+##### Selecting specific taxonomies
+
+GloBI attempts to link taxonomic names with many kinds of taxonomies to enable linkages between systems (see [Ecology of Data](https://www.globalbioticinteractions.org/2016/02/08/ecology-of-data/) and check for naming consistencies. By default, the api returns the first taxonomic term associated with interacting taxa. If you'd like favor one taxonomy, you can specify ```taxonIdPrefix=[some prefix]``` as part of your api request ([related feature request](https://github.com/jhpoelen/eol-globi-data/issues/258)). For example, if you'd like to retrieve a tab separated values file of sea otter parasites expressed in the [Open Tree of Life](https://opentreeoflife.org), you'd request https://api.globalbioticinteractions.org/interaction?sourceTaxon=Enhydra%20lutris&interactionType=hasParasite&taxonIdPrefix=OTT&type=tsv . For a list of available taxon id prefixes, see https://api.globalbioticinteractions.org/prefixes .
+
 ##### Excluding child taxa
 
 By default, returned taxonomic (interaction) queries return the results related to the specified taxa (e.g. ray-finned fishes (```Actinopterygii```), birds (```Aves```)) and their child taxa (e.g. Atlantic Bluefin Tuna (_Thunnus thynnus_), ducks (Anas) resp.). To exclude child taxa results, the query parameter ```excludeChildTaxa=true``` can be specified. So, a question like "what do birds eat?" can be answered using https://api.globalbioticinteractions.org/interaction?sourceTaxon=Aves&interactionType=eats . If you'd like to disable this taxonomic inference (e.g. a duck is a kind of bird, to duck interaction are included), query would look something like: https://api.globalbioticinteractions.org/interaction?sourceTaxon=Aves&interactionType=eats&excludeChildTaxa=true . Now only interactions that explicitly state an interaction between specified taxa are included. In this example, ducks (Anas) will no longer appear in the result when this parameter is set.
