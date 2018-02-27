@@ -1,4 +1,4 @@
-This wiki gives information about the [Global Biotic Interactions](https://globalbioticinteractions.org) API. The goal of this API is to provide access to interaction data for the purpose of integrating the data into wikis, custom webpages or other interaction exploration tools.  [GoMexSI](http://gomexsi.tamucc.edu) is an example of a website that is using this API. A [javascript](https://www.npmjs.org/package/globi-data) and [R](https://github.com/ropensci/rglobi) library are using this API to facilitate access to interactions data. 
+This wiki gives information about the [Global Biotic Interactions](https://globalbioticinteractions.org) API. The goal of this API is to provide access to interaction data for the purpose of integrating the data into wikis, custom webpages or other interaction exploration tools.  [GoMexSI](http://gomexsi.tamucc.edu) is an example of a website that is using this API. A [javascript](https://www.npmjs.org/package/globi-data) and [R](https://github.com/ropensci/rglobi) library use this API to facilitate access to interactions data. 
 
 #### Table of Contents
 
