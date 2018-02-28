@@ -56,6 +56,10 @@ To access normalized species interaction data you can download data in bulk, use
 
 As part of this Maven build, the eol-globi-data tool is executed in module ```eol-globi-datasets``` and imports, normalizes, integrates, and exports the biotic interaction datasets. 
 
+### Running services
+
+To explore the resulting normalized datasets, various methods are used. At time of writing (2018), this includes a REST-y api, a triple store and a neo4j graph database. To get some ideas on how to run these services, please have a look at https://github.com/jhpoelen/globi-server-scripts or [open an issue](https://github.com/jhpoelen/eol-globi-data/issues/new) in case you get stuck.
+
 The datasets below are (re-)created daily.  A list of interaction dataset contributors can be found [here](http://globalbioticinteractions.org/references.html).
 
 ### Normalization Process
