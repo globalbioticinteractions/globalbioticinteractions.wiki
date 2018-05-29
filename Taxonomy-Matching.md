@@ -7,8 +7,8 @@ If you found an unmatched or incorrect name for target (e.g. prey) or source (e.
 
  Name | Description | Link
  --- | --- | ---
- scrubber | examples of scrubbed conversions | [TaxonNameCorrectorTest.java](../tree/master/eol-globi-data-tool/src/test/java/org/eol/globi/taxon/TaxonNameCorrectorTest.java) 
- corrections | list of most recent corrections | [taxon-name-mapping.csv](../tree/master/eol-globi-data-tool/src/main/resources/org/eol/globi/service/taxon-name-mapping.csv)
+ scrubber | examples of scrubbed conversions | [TaxonNameCorrectorTest.java](https://github.com/globalbioticinteractions/nomer/blob/master/nomer-name-correct/src/test/java/org/eol/globi/taxon/TaxonNameCorrectorTest.java) 
+ corrections | list of most recent corrections | [taxon-name-mapping.csv](https://github.com/globalbioticinteractions/nomer/blob/master/nomer-name-correct/src/main/resources/org/eol/globi/service/taxon-name-mapping.csv)
  all taxa | list of taxon names that occurred (or derived from) interaction datasets | [taxonCache.tsv.gz](https://depot.globalbioticinteractions.org/snapshot/target/data/taxa/taxonCache.tsv.gz)
  taxon links | links taxon ids that are believed to represent the same taxon | [taxonMap.tsv.gz](https://depot.globalbioticinteractions.org/snapshot/target/data/taxa/taxonMap.tsv.gz)
  unmatched taxa (e.g. predator, prey, parasite names) | list of taxon names that did not match against any of the external taxonomies | [taxonUnmatched.tsv](https://depot.globalbioticinteractions.org/snapshot/target/data/taxa/taxonUnmatched.tsv)
