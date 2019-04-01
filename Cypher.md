@@ -15,7 +15,7 @@ Look up first 10 distinct prey taxons for predator specimens that were classifie
 
 **Execute query using cURL**
 
-    curl -X POST -H Accept:application/json -H Content-Type:application/json -d '{"query": "CYPHER 1.9 START taxon = node:taxons(name=\"Syacium papillosum\") MATCH taxon<-[x:CLASSIFIED_AS]-predatorSpecimen-[:ATE]->preySpecimen-[:CLASSIFIED_AS]->preyTaxon where has(preyTaxon.externalId) and has(taxon.externalId) RETURN distinct preyTaxon.externalId as preyTaxonId, taxon.externalId as predatorTaxonId LIMIT 10"}' -v https://neo4j.globalbioticinteractions/db/data/ext/CypherPlugin/graphdb/execute_query
+    curl -X POST -H Accept:application/json -H Content-Type:application/json -d '{"query": "CYPHER 1.9 START taxon = node:taxons(name=\"Syacium papillosum\") MATCH taxon<-[x:CLASSIFIED_AS]-predatorSpecimen-[:ATE]->preySpecimen-[:CLASSIFIED_AS]->preyTaxon where has(preyTaxon.externalId) and has(taxon.externalId) RETURN distinct preyTaxon.externalId as preyTaxonId, taxon.externalId as predatorTaxonId LIMIT 10"}' -v https://neo4j.globalbioticinteractions.org/db/data/cypher
 
 **Example JSON response**
 
@@ -45,19 +45,19 @@ Copy and paste the Cypher query into http://tinyurl.com/whatthingsdohumanseat to
 
 **Total number of specimens collected across all studies**
 
-    curl -X POST -H Accept:application/json -H Content-Type:application/json -d '{"query": "CYPHER 1.9 START study = node:studies(\"*:*\") MATCH study-[:COLLECTED]->specimen RETURN count(specimen)"}' -v https://neo4j.globalbioticinteractions.org/db/data/ext/CypherPlugin/graphdb/execute_query
+    curl -X POST -H Accept:application/json -H Content-Type:application/json -d '{"query": "CYPHER 1.9 START study = node:studies(\"*:*\") MATCH study-[:COLLECTED]->specimen RETURN count(specimen)"}' -v https://neo4j.globalbioticinteractions.org/db/data/cypher
 
 **Total number of classifications made across all studies**
 
-    curl -X POST -H Accept:application/json -H Content-Type:application/json -d '{"query": "CYPHER 1.9 START study = node:studies(\"*:*\") MATCH study-[:COLLECTED]->specimen-[predatorClassifications:CLASSIFIED_AS]->taxon RETURN count(predatorClassifications)"}' -v https://neo4j.globalbioticinteractions.org/db/data/ext/CypherPlugin/graphdb/execute_query
+    curl -X POST -H Accept:application/json -H Content-Type:application/json -d '{"query": "CYPHER 1.9 START study = node:studies(\"*:*\") MATCH study-[:COLLECTED]->specimen-[predatorClassifications:CLASSIFIED_AS]->taxon RETURN count(predatorClassifications)"}' -v https://neo4j.globalbioticinteractions.org/db/data/cypher
 
 **Total number of predator specimens that were classified as taxon matched against external taxonomy**
 
-    curl -X POST -H Accept:application/json -H Content-Type:application/json -d '{"query": "CYPHER 1.9 START study = node:studies(\"*:*\") MATCH study-[:COLLECTED]->specimen-[:CLASSIFIED_AS]->taxon WHERE has(taxon.externalId) RETURN count(specimen)"}' -v https://neo4j.globalbioticinteractions.org/db/data/ext/CypherPlugin/graphdb/execute_query
+    curl -X POST -H Accept:application/json -H Content-Type:application/json -d '{"query": "CYPHER 1.9 START study = node:studies(\"*:*\") MATCH study-[:COLLECTED]->specimen-[:CLASSIFIED_AS]->taxon WHERE has(taxon.externalId) RETURN count(specimen)"}' -v https://neo4j.globalbioticinteractions.org/db/data/cypher
 
 **List of predator taxon names that did not match against an external taxonomy (with source-study reference)**
 
-    curl -X POST -H Accept:application/json -H Content-Type:application/json -d '{"query": "CYPHER 1.9 START study = node:studies(\"*:*\") MATCH study-[:COLLECTED]->specimen-[:CLASSIFIED_AS]->taxon WHERE taxon.externalId = \"no:match\" RETURN distinct taxon.name, study.title"}' -v https://neo4j.globalbioticinteractions.org/db/data/ext/CypherPlugin/graphdb/execute_query
+    curl -X POST -H Accept:application/json -H Content-Type:application/json -d '{"query": "CYPHER 1.9 START study = node:studies(\"*:*\") MATCH study-[:COLLECTED]->specimen-[:CLASSIFIED_AS]->taxon WHERE taxon.externalId = \"no:match\" RETURN distinct taxon.name, study.title"}' -v https://neo4j.globalbioticinteractions.org/db/data/cypher
 
 **List of distinct predator names from a specific list of studies**
 
