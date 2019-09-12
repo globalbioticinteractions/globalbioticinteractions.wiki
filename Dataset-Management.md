@@ -37,4 +37,4 @@ By reusing existing, openly available, infrastructures (e.g. [GitHub](https://gi
 
 If you are interested to see an example of a GitHub data repository with all the bells and whistles, please have a look at the [template-dataset](https://github.com/globalbioticinteractions/template-dataset) or poke around other existing datasets on the [status page](http://globalbioticinteractions.org/status).
 
-Please do holler if you have any questions about this, see contact info at [doi:10.1016/j.ecoinf.2014.08.005](http://dx.doi.org/10.1016/j.ecoinf.2014.08.005) or [open an issue](https://github.com/jhpoelen/eol-globi-data/issues/new).
+Please do holler if you have any questions about this, see contact info at [doi:10.1016/j.ecoinf.2014.08.005](http://dx.doi.org/10.1016/j.ecoinf.2014.08.005) or [open an issue](https://github.com/globalbioticinteractions/globalbioticinteractions/issues/new).

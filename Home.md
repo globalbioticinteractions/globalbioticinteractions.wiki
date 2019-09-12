@@ -1,7 +1,7 @@
 Welcome to the Global Biotic Interactions (GloBI) wiki!
 ==================================
 
-[![Build Status](https://travis-ci.org/jhpoelen/eol-globi-data.png?branch=master)](https://travis-ci.org/jhpoelen/eol-globi-data)
+[![Build Status](https://travis-ci.org/globalbioticinteractions/globalbioticinteractions.png?branch=master)](https://travis-ci.org/globalbioticinteractions/globalbioticinteractions)
 
 ### Mission
 The mission of this project is to find efficient ways to normalize and integrate species-interaction data. By making this data readily available, GloBI will enable researchers and enthusiasts to answer questions about localized, one-to-one species interactions and big-picture changes in species interactions over time. For example, GloBI can answer which species an Angel Shark _(Squatina_ _squatina)_ eats in the Gulf of Mexico, or return the results of a query for the number of Angel Sharks feeding in the Gulf of Mexico between 2005 and 2010.
@@ -19,7 +19,7 @@ See [[Taxonomy-Matching#submitting-name-corrections]].
 See [[How to Contribute Data to Global Biotic Interactions?]] for a list of options on how to contribute data.
 
 ##### ... suggest a correction to an existing dataset? 
-Submit [an issue](http://github.com/jhpoelen/eol-globi-data/wiki) and describe what it is you think should be changed (see [this issue](https://github.com/jhpoelen/eol-globi-data/issues/60) for an example).
+Submit [an issue](http://github.com/globalbioticinteractions/globalbioticinteractions/wiki) and describe what it is you think should be changed (see [this issue](https://github.com/globalbioticinteractions/globalbioticinteractions/issues/60) for an example).
 
 ### Support and Community
 This project is funded by EOL's [Rubenstein Fellowship Program 2013](http://eol.org/info/485) and would not be possible without the hard work and dedication of academic, government, and citizen scientists around the world that have gathered species interaction data and shared their datasets. For more news about our efforts, please visit [our blog](http://blog.globalbioticinteractions.org).
@@ -58,7 +58,7 @@ As part of this Maven build, the eol-globi-data tool is executed in module ```eo
 
 ### Running services
 
-To explore the resulting normalized datasets, various methods are used. At time of writing (2018), this includes a REST-y api, a triple store and a neo4j graph database. To get some ideas on how to run these services, please have a look at https://github.com/jhpoelen/globi-server-scripts or [open an issue](https://github.com/jhpoelen/eol-globi-data/issues/new) in case you get stuck.
+To explore the resulting normalized datasets, various methods are used. At time of writing (2018), this includes a REST-y api, a triple store and a neo4j graph database. To get some ideas on how to run these services, please have a look at https://github.com/jhpoelen/globi-server-scripts or [open an issue](https://github.com/globalbioticinteractions/globalbioticinteractions/issues/new) in case you get stuck.
 
 The datasets below are (re-)created daily.  A list of interaction dataset contributors can be found [here](http://globalbioticinteractions.org/references.html).
 

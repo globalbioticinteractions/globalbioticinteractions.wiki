@@ -10,8 +10,8 @@ Some examples of term mapping resources:
 
  term types | mapping file | examples
  --- | --- | ---
- body parts | [body-part-mapping.csv](https://github.com/jhpoelen/eol-globi-data/blob/master/eol-globi-taxon-resolver/src/main/resources/org/eol/globi/taxon/body-part-mapping.csv) | http://tinyurl.com/globiBodyParts 
- life history stage | [life-stage-mapping.csv](https://github.com/jhpoelen/eol-globi-data/blob/master/eol-globi-taxon-resolver/src/main/resources/org/eol/globi/taxon/life-stage-mapping.csv) | http://tinyurl.com/globiLifeStage
- taxa | [taxon-name-mapping.csv](https://github.com/jhpoelen/eol-globi-data/blob/master/eol-globi-data-tool/src/main/resources/org/eol/globi/service/taxon-name-mapping.csv) | see [[Taxonomy Matching]]
- interaction types | [InteractType.java](https://github.com/jhpoelen/eol-globi-data/blob/master/eol-globi-lib/src/main/java/org/eol/globi/domain/InteractType.java) | 
+ body parts | [body-part-mapping.csv](https://github.com/globalbioticinteractions/globalbioticinteractions/blob/master/eol-globi-taxon-resolver/src/main/resources/org/eol/globi/taxon/body-part-mapping.csv) | http://tinyurl.com/globiBodyParts 
+ life history stage | [life-stage-mapping.csv](https://github.com/globalbioticinteractions/globalbioticinteractions/blob/master/eol-globi-taxon-resolver/src/main/resources/org/eol/globi/taxon/life-stage-mapping.csv) | http://tinyurl.com/globiLifeStage
+ taxa | [taxon-name-mapping.csv](https://github.com/globalbioticinteractions/globalbioticinteractions/blob/master/eol-globi-data-tool/src/main/resources/org/eol/globi/service/taxon-name-mapping.csv) | see [[Taxonomy Matching]]
+ interaction types | [InteractType.java](https://github.com/globalbioticinteractions/globalbioticinteractions/blob/master/eol-globi-lib/src/main/java/org/eol/globi/domain/InteractType.java) | 
  basis of record | :warning: needs an ontology
