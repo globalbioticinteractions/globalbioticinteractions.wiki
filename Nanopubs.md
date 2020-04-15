@@ -1,6 +1,8 @@
 This page provides examples on how to represent species interactions as trusty [nanopublications](http://nanopub.org) (see [Kuhn et al. 2016](https://doi.org/10.7717/peerj-cs.78)). 
 
-You can generate millions of nanopubs describing species interactions using [Elton](https://github.com/globalbioticinteractions/elton), GloBI's command-line tool.
+Your feedback and improvement suggestions are welcome via the [Elton issue tracker](https://github.com/globalbioticinteractions/elton/issues).
+
+You can generate nanopubs describing species interactions using [Elton](https://github.com/globalbioticinteractions/elton), a GloBI command-line tool. 
 
 For instance, to generate nanopubs related to [Soleto-Casas RC and Simões N (2020). Parasitic and commensal invertebrates of echinoderms from American Tropical And Subtropical Atlantic manually extracted from literature. http://doi.org/10.5281/zenodo.3742346](https://doi.org/10.5281/zenodo.3742346), you can run:
 
