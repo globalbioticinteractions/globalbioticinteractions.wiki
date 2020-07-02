@@ -1,5 +1,6 @@
 This wiki gives information about the [Global Biotic Interactions](https://globalbioticinteractions.org) API. The goal of this API is to provide access to interaction data for the purpose of integrating the data into wikis, custom webpages or other interaction exploration tools.  [GoMexSI](http://gomexsi.tamucc.edu) is an example of a website that is using this API. A [javascript](https://www.npmjs.org/package/globi-data) and [R](https://github.com/ropensci/rglobi) library use this API to facilitate access to interactions data. 
 
+
 #### Table of Contents
 
  * Finding [Interactions](#interactions)
@@ -35,7 +36,7 @@ This wiki gives information about the [Global Biotic Interactions](https://globa
  --- | ---
  find close matches for available GloBI taxa by name | Find taxa that closely or loosely match _(Homo SALIents)_: https://api.globalbioticinteractions.org/findCloseMatchesForTaxon/Homo%20SALIents. Or, find taxa that closely or loosely match _(Mammelia)_, a misspelling of _(Mammalia)_, a scientific term for describing mammals. https://api.globalbioticinteractions.org/findCloseMatchesForTaxon/Mammelia . Or even by common name: find taxa that closely match __Mencsh__, a misspelling of the __(Mensch)__ the german common name for human or man. https://api.globalbioticinteractions.org/findCloseMatchesForTaxon/Mencsh
  Find images for taxon id (e.g. eol page id) | https://api.globalbioticinteractions.org/images/EOL:327955
- Find urls images of taxa | https://api.globalbioticinteractions.org/imagesForName/Homo%20sapiens
+ Find images of taxa | https://api.globalbioticinteractions.org/imagesForName/Homo%20sapiens
  Find an url for taxon page for taxon | Find url to information about Brown Shrimp _(Farfantepenaeus aztecus)_: https://api.globalbioticinteractions.org/findExternalUrlForTaxon/Farfantepenaeus%20aztecus
 
 #### References to datasets 
