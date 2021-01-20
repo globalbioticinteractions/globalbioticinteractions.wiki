@@ -34,7 +34,7 @@ This wiki gives information about the [Global Biotic Interactions](https://globa
  description | examples
  --- | ---
  find close matches for available GloBI taxa by name | Find taxa that closely or loosely match _(Homo SALIents)_: https://api.globalbioticinteractions.org/findCloseMatchesForTaxon/Homo%20SALIents. Or, find taxa that closely or loosely match _(Mammelia)_, a misspelling of _(Mammalia)_, a scientific term for describing mammals. https://api.globalbioticinteractions.org/findCloseMatchesForTaxon/Mammelia . Or even by common name: find taxa that closely match __Mencsh__, a misspelling of the __(Mensch)__ the german common name for human or man. https://api.globalbioticinteractions.org/findCloseMatchesForTaxon/Mencsh
- Find images for taxon id (e.g. eol page id) | https://api.globalbioticinteractions.org/images/EOL:327955
+ Find images for taxon id (e.g. eol page id) | https://api.globalbioticinteractions.org/images/NCBI:9606
  Find urls images of taxa | https://api.globalbioticinteractions.org/imagesForName/Homo%20sapiens
  Find an url for taxon page for taxon | Find url to information about Brown Shrimp _(Farfantepenaeus aztecus)_: https://api.globalbioticinteractions.org/findExternalUrlForTaxon/Farfantepenaeus%20aztecus
 
@@ -159,17 +159,17 @@ or even:
 https://api.globalbioticinteractions.org/taxon/Ariopsis%20felis/preysOn?includeObservations=true&bbox=-67.87,12.79,-57.08,23.32&type=csv
 
 #### Taxon Information (images, overview pages, taxon name lookup)
-Find urls that point to images on eol for taxon with external id **EOL:276287**: 
-https://api.globalbioticinteractions.org/images/EOL:276287
+Find urls that point to images for taxon with external id **ITIS:173833**: 
+https://api.globalbioticinteractions.org/images/ITIS:173833 
 
-Find urls that point to images on eol for taxon with name: 
+Find urls that point to images for taxon with name: 
 https://api.globalbioticinteractions.org/imagesForName/Homo%20sapiens
 
 Find an url that points to an overview page of brown shrimp _(Farfantepenaeus aztecus)_: 
 https://api.globalbioticinteractions.org/findExternalUrlForTaxon/Farfantepenaeus%20aztecus
 
-Find an url that points to an overview page of taxon with external id **EOL:344212**: 
-https://api.globalbioticinteractions.org/findExternalUrlForExternalId/EOL:344212
+Find an url that points to an overview page of taxon with external id **ITIS:173833**: 
+https://api.globalbioticinteractions.org/findExternalUrlForExternalId/ITIS:173833
 
 Retrieve a list containing information about the contributors to GloBI:
 https://api.globalbioticinteractions.org/contributors
