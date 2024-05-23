@@ -19,20 +19,78 @@ Look up first 10 distinct prey taxons for predator specimens that were classifie
 
 **Execute query using cURL**
 
-    curl -X POST -H Accept:application/json -H Content-Type:application/json -d '{"query": "CYPHER 1.9 START taxon = node:taxons(name=\"Syacium papillosum\") MATCH taxon<-[x:CLASSIFIED_AS]-predatorSpecimen-[:ATE]->preySpecimen-[:CLASSIFIED_AS]->preyTaxon where has(preyTaxon.externalId) and has(taxon.externalId) RETURN distinct preyTaxon.externalId as preyTaxonId, taxon.externalId as predatorTaxonId LIMIT 10"}' -v https://[your neo4j instance]/db/data/cypher
+```bash
+curl\
+ -X POST\
+ -H Accept:application/json\
+ -H Content-Type:application/json\
+ -d '{"query": "CYPHER 1.9 START taxon = node:taxons(name=\"Syacium papillosum\") MATCH taxon<-[x:CLASSIFIED_AS]-predatorSpecimen-[:ATE]->preySpecimen-[:CLASSIFIED_AS]->preyTaxon where has(preyTaxon.externalId) and has(taxon.externalId) RETURN distinct preyTaxon.externalId as preyTaxonId, taxon.externalId as predatorTaxonId LIMIT 10"}'\
+ -v https://[your neo4j instance]/db/data/cypher
+```
 
 **Example JSON response**
 
-    { "data" : [ [ "NCBITaxon:292503", "NCBITaxon:195649" ], [ "NCBITaxon:6805", "NCBITaxon:195649" ], [ "NCBITaxon:150701", "NCBITaxon:195649" ], [ "urn:lsid:marinespecies.org:taxname:101467", "NCBITaxon:195649" ], [ "NCBITaxon:111522", "NCBITaxon:195649" ], [ "NCBITaxon:338195", "NCBITaxon:195649" ], [ "urn:lsid:marinespecies.org:taxname:158021", "NCBITaxon:195649" ], [ "urn:lsid:marinespecies.org:taxname:118287", "NCBITaxon:195649" ], [ "urn:lsid:marinespecies.org:taxname:158368", "NCBITaxon:195649" ], [ "NCBITaxon:6810", "NCBITaxon:195649" ] ], "columns" : [ "preyTaxonId", "predatorTaxonId" ] }
-
+```json
+{
+  "data": [
+    [
+      "NCBITaxon:292503",
+      "NCBITaxon:195649"
+    ],
+    [
+      "NCBITaxon:6805",
+      "NCBITaxon:195649"
+    ],
+    [
+      "NCBITaxon:150701",
+      "NCBITaxon:195649"
+    ],
+    [
+      "urn:lsid:marinespecies.org:taxname:101467",
+      "NCBITaxon:195649"
+    ],
+    [
+      "NCBITaxon:111522",
+      "NCBITaxon:195649"
+    ],
+    [
+      "NCBITaxon:338195",
+      "NCBITaxon:195649"
+    ],
+    [
+      "urn:lsid:marinespecies.org:taxname:158021",
+      "NCBITaxon:195649"
+    ],
+    [
+      "urn:lsid:marinespecies.org:taxname:118287",
+      "NCBITaxon:195649"
+    ],
+    [
+      "urn:lsid:marinespecies.org:taxname:158368",
+      "NCBITaxon:195649"
+    ],
+    [
+      "NCBITaxon:6810",
+      "NCBITaxon:195649"
+    ]
+  ],
+  "columns": [
+    "preyTaxonId",
+    "predatorTaxonId"
+  ]
+}
+```
 ### List instigator taxon, interaction type, and target taxon for _Adalia bipunctata_
 
 **Example Cypher query**
 
-    CYPHER 1.9 START study = node:studies('*:*') MATCH study-[:COLLECTED]->source-[:CLASSIFIED_AS]->sourceTaxon, source-[rel:ATE|PREYS_UPON|PARASITE_OF|HAS_HOST|INTERACTS_WITH]->target-[:CLASSIFIED_AS]->targetTaxon WHERE sourceTaxon.name = "Adalia bipunctata" RETURN  id(source) as sourceOccurrenceId, sourceTaxon.externalId, sourceTaxon.name, id(rel) as occurrenceInteractionId, type(rel) as occurrenceInteractionType, id(target) as targetOccurrenceId, targetTaxon.externalId, targetTaxon.name
+```cypher
+CYPHER 1.9 START study = node:studies('*:*') MATCH study-[:COLLECTED]->source-[:CLASSIFIED_AS]->sourceTaxon, source-[rel:ATE|PREYS_UPON|PARASITE_OF|HAS_HOST|INTERACTS_WITH]->target-[:CLASSIFIED_AS]->targetTaxon WHERE sourceTaxon.name = "Adalia bipunctata" RETURN  id(source) as sourceOccurrenceId, sourceTaxon.externalId, sourceTaxon.name, id(rel) as occurrenceInteractionId, type(rel) as occurrenceInteractionType, id(target) as targetOccurrenceId, targetTaxon.externalId, targetTaxon.name
+```
 
 **Example result**
 
+```
     ==> | sourceOccurrenceId | sourceTaxon.externalId | sourceTaxon.name    | occurrenceInteractionId | occurrenceInteractionType | targetOccurrenceId | targetTaxon.externalId                | targetTaxon.name               |
     ==> +-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
     ==> | 881982             | "EOL:1174823"          | "Adalia bipunctata" | 220187                  | "PARASITE_OF"             | 881983             | "urn:lsid:bioinfo.org.uk:taxa:157663" | "Podapolipus"                  |
@@ -43,24 +101,53 @@ Look up first 10 distinct prey taxons for predator specimens that were classifie
     ==> | 881877             | "EOL:1174823"          | "Adalia bipunctata" | 219942                  | "INTERACTS_WITH"          | 881879             | "urn:lsid:bioinfo.org.uk:taxa:102934" | "Phalacrotophora berolinensis" |
     ==> | 881859             | "EOL:1174823"          | "Adalia bipunctata" | 219902                  | "INTERACTS_WITH"          | 881860             | "urn:lsid:bioinfo.org.uk:taxa:91775"  | "Phalacrotophora fasciata"     |
     ==> +-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+```
 
 ### Even more examples 
 
 **Total number of specimens collected across all studies**
 
-    curl -X POST -H Accept:application/json -H Content-Type:application/json -d '{"query": "CYPHER 1.9 START study = node:studies(\"*:*\") MATCH study-[:COLLECTED]->specimen RETURN count(specimen)"}' -v https://[your neo4j instance]/db/data/cypher
+```bash
+curl\
+ -X POST\
+ -H Accept:application/json\
+ -H Content-Type:application/json\
+ -d '{"query": "CYPHER 1.9 START study = node:studies(\"*:*\") MATCH study-[:COLLECTED]->specimen RETURN count(specimen)"}'\
+ -v https://[your neo4j instance]/db/data/cypher
+```
 
 **Total number of classifications made across all studies**
 
-    curl -X POST -H Accept:application/json -H Content-Type:application/json -d '{"query": "CYPHER 1.9 START study = node:studies(\"*:*\") MATCH study-[:COLLECTED]->specimen-[predatorClassifications:CLASSIFIED_AS]->taxon RETURN count(predatorClassifications)"}' -v https://[your neo4j instance]/db/data/cypher
+```bash
+curl\
+ -X POST\
+ -H Accept:application/json\
+ -H Content-Type:application/json\
+ -d '{"query": "CYPHER 1.9 START study = node:studies(\"*:*\") MATCH study-[:COLLECTED]->specimen-[predatorClassifications:CLASSIFIED_AS]->taxon RETURN count(predatorClassifications)"}'\
+ -v https://[your neo4j instance]/db/data/cypher
+```
 
 **Total number of predator specimens that were classified as taxon matched against external taxonomy**
 
-    curl -X POST -H Accept:application/json -H Content-Type:application/json -d '{"query": "CYPHER 1.9 START study = node:studies(\"*:*\") MATCH study-[:COLLECTED]->specimen-[:CLASSIFIED_AS]->taxon WHERE has(taxon.externalId) RETURN count(specimen)"}' -v https://[your neo4j instance]/db/data/cypher
+```
+curl\
+ -X POST\
+ -H Accept:application/json\
+ -H Content-Type:application/json\
+ -d '{"query": "CYPHER 1.9 START study = node:studies(\"*:*\") MATCH study-[:COLLECTED]->specimen-[:CLASSIFIED_AS]->taxon WHERE has(taxon.externalId) RETURN count(specimen)"}'\
+ -v https://[your neo4j instance]/db/data/cypher
+```
 
 **List of predator taxon names that did not match against an external taxonomy (with source-study reference)**
 
-    curl -X POST -H Accept:application/json -H Content-Type:application/json -d '{"query": "CYPHER 1.9 START study = node:studies(\"*:*\") MATCH study-[:COLLECTED]->specimen-[:CLASSIFIED_AS]->taxon WHERE taxon.externalId = \"no:match\" RETURN distinct taxon.name, study.title"}' -v https://[your neo4j instance]/db/data/cypher
+```bash
+curl\
+ -X POST\
+ -H Accept:application/json\
+ -H Content-Type:application/json\
+ -d '{"query": "CYPHER 1.9 START study = node:studies(\"*:*\") MATCH study-[:COLLECTED]->specimen-[:CLASSIFIED_AS]->taxon WHERE taxon.externalId = \"no:match\" RETURN distinct taxon.name, study.title"}'\
+ -v https://[your neo4j instance]/db/data/cypher
+```
 
 **List of distinct predator names from a specific list of studies**
 
