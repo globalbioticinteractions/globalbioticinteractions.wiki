@@ -1,9 +1,13 @@
-This page provides some examples on how to access [GloBI](../) using [neo4j](https://neo4j.org/)'s cypher query services. GloBI hosts a neo4j server instance that is publicly accessible, so you have a flexible way to query species interaction data.  Here's some examples of such queries using the GloBI neo4j instance: http://tinyurl.com/whatthingsdohumanseat or http://tinyurl.com/whatthingsdotunaeat.  Alternatives to accessing the GloBI species interaction data can be found [[here|Home#accessing-species-interaction-data]].  If you have any questions about using the GloBI cypher query interface, please open [an issue](https://github.com/globalbioticinteractions/globalbioticinteractions/issues/new).
+At time of writing (2024-05-23), GloBI uses neo4j to help index species interaction data to enable the interactive search through the html search pages (https://globalbioticinteractions.org) and GloBI's Web API. 
+
+This page provides some Cypher query examples specific to the way that GloBI populates their neo4j graph/schema. In order to run these examples, you'd have to download a publicly available neo4j data archive at (https://globalbioticinteractions.org/data) and load it into a support neo4j version (3.5.x - yes, ancient!). 
+If you have any suggestions on running Cypher queries or have ideas on how to write better queries, or improve the GloBI graph/schema design? Please open [an issue](https://github.com/globalbioticinteractions/globalbioticinteractions/issues/new) and share your thoughts. 
 
 ## Cypher / REST query examples
 
 ### Find mammals eaten by _Homo sapiens_ in coastal areas.
-Copy / paste cypher query below in [Cypher Data Explorer](https://neo4j.globalbioticinteractions.org/webadmin/#/data/search). See [issue #19](../issues/19) for more information. 
+Copy / paste cypher query below in your Cypher Data Explorer. 
+
 ```
 CYPHER 1.9 START predatorTaxon = node:taxons(name='Homo sapiens'), preyTaxon = node:taxonPaths('path:Mammalia'),envo = node:environments('*:*') MATCH predatorTaxon<-[:CLASSIFIED_AS]-predator-[:ATE]->prey-[:CLASSIFIED_AS]->preyTaxon<-[:CLASSIFIED_AS]-pred2-[:ATE]->prey2-[:CLASSIFIED_AS]->preyOfPreyTaxon, predator-[:COLLECTED_AT]->location-[:HAS_ENVIRONMENT]->envo
 WHERE envo.name = 'coast' RETURN envo.externalId, envo.name, preyTaxon.commonNames?, preyTaxon.path?, predatorTaxon.name as predatorName, preyTaxon.name as preyName, count(distinct preyOfPreyTaxon.name) as preyOfPreyCount
@@ -15,14 +19,13 @@ Look up first 10 distinct prey taxons for predator specimens that were classifie
 
 **Execute query using cURL**
 
-    curl -X POST -H Accept:application/json -H Content-Type:application/json -d '{"query": "CYPHER 1.9 START taxon = node:taxons(name=\"Syacium papillosum\") MATCH taxon<-[x:CLASSIFIED_AS]-predatorSpecimen-[:ATE]->preySpecimen-[:CLASSIFIED_AS]->preyTaxon where has(preyTaxon.externalId) and has(taxon.externalId) RETURN distinct preyTaxon.externalId as preyTaxonId, taxon.externalId as predatorTaxonId LIMIT 10"}' -v https://neo4j.globalbioticinteractions.org/db/data/cypher
+    curl -X POST -H Accept:application/json -H Content-Type:application/json -d '{"query": "CYPHER 1.9 START taxon = node:taxons(name=\"Syacium papillosum\") MATCH taxon<-[x:CLASSIFIED_AS]-predatorSpecimen-[:ATE]->preySpecimen-[:CLASSIFIED_AS]->preyTaxon where has(preyTaxon.externalId) and has(taxon.externalId) RETURN distinct preyTaxon.externalId as preyTaxonId, taxon.externalId as predatorTaxonId LIMIT 10"}' -v https://[your neo4j instance]/db/data/cypher
 
 **Example JSON response**
 
     { "data" : [ [ "NCBITaxon:292503", "NCBITaxon:195649" ], [ "NCBITaxon:6805", "NCBITaxon:195649" ], [ "NCBITaxon:150701", "NCBITaxon:195649" ], [ "urn:lsid:marinespecies.org:taxname:101467", "NCBITaxon:195649" ], [ "NCBITaxon:111522", "NCBITaxon:195649" ], [ "NCBITaxon:338195", "NCBITaxon:195649" ], [ "urn:lsid:marinespecies.org:taxname:158021", "NCBITaxon:195649" ], [ "urn:lsid:marinespecies.org:taxname:118287", "NCBITaxon:195649" ], [ "urn:lsid:marinespecies.org:taxname:158368", "NCBITaxon:195649" ], [ "NCBITaxon:6810", "NCBITaxon:195649" ] ], "columns" : [ "preyTaxonId", "predatorTaxonId" ] }
 
 ### List instigator taxon, interaction type, and target taxon for _Adalia bipunctata_
-Copy and paste the Cypher query into http://tinyurl.com/whatthingsdohumanseat to reproduce results.
 
 **Example Cypher query**
 
@@ -45,19 +48,19 @@ Copy and paste the Cypher query into http://tinyurl.com/whatthingsdohumanseat to
 
 **Total number of specimens collected across all studies**
 
-    curl -X POST -H Accept:application/json -H Content-Type:application/json -d '{"query": "CYPHER 1.9 START study = node:studies(\"*:*\") MATCH study-[:COLLECTED]->specimen RETURN count(specimen)"}' -v https://neo4j.globalbioticinteractions.org/db/data/cypher
+    curl -X POST -H Accept:application/json -H Content-Type:application/json -d '{"query": "CYPHER 1.9 START study = node:studies(\"*:*\") MATCH study-[:COLLECTED]->specimen RETURN count(specimen)"}' -v https://[your neo4j instance]/db/data/cypher
 
 **Total number of classifications made across all studies**
 
-    curl -X POST -H Accept:application/json -H Content-Type:application/json -d '{"query": "CYPHER 1.9 START study = node:studies(\"*:*\") MATCH study-[:COLLECTED]->specimen-[predatorClassifications:CLASSIFIED_AS]->taxon RETURN count(predatorClassifications)"}' -v https://neo4j.globalbioticinteractions.org/db/data/cypher
+    curl -X POST -H Accept:application/json -H Content-Type:application/json -d '{"query": "CYPHER 1.9 START study = node:studies(\"*:*\") MATCH study-[:COLLECTED]->specimen-[predatorClassifications:CLASSIFIED_AS]->taxon RETURN count(predatorClassifications)"}' -v https://[your neo4j instance]/db/data/cypher
 
 **Total number of predator specimens that were classified as taxon matched against external taxonomy**
 
-    curl -X POST -H Accept:application/json -H Content-Type:application/json -d '{"query": "CYPHER 1.9 START study = node:studies(\"*:*\") MATCH study-[:COLLECTED]->specimen-[:CLASSIFIED_AS]->taxon WHERE has(taxon.externalId) RETURN count(specimen)"}' -v https://neo4j.globalbioticinteractions.org/db/data/cypher
+    curl -X POST -H Accept:application/json -H Content-Type:application/json -d '{"query": "CYPHER 1.9 START study = node:studies(\"*:*\") MATCH study-[:COLLECTED]->specimen-[:CLASSIFIED_AS]->taxon WHERE has(taxon.externalId) RETURN count(specimen)"}' -v https://[your neo4j instance]/db/data/cypher
 
 **List of predator taxon names that did not match against an external taxonomy (with source-study reference)**
 
-    curl -X POST -H Accept:application/json -H Content-Type:application/json -d '{"query": "CYPHER 1.9 START study = node:studies(\"*:*\") MATCH study-[:COLLECTED]->specimen-[:CLASSIFIED_AS]->taxon WHERE taxon.externalId = \"no:match\" RETURN distinct taxon.name, study.title"}' -v https://neo4j.globalbioticinteractions.org/db/data/cypher
+    curl -X POST -H Accept:application/json -H Content-Type:application/json -d '{"query": "CYPHER 1.9 START study = node:studies(\"*:*\") MATCH study-[:COLLECTED]->specimen-[:CLASSIFIED_AS]->taxon WHERE taxon.externalId = \"no:match\" RETURN distinct taxon.name, study.title"}' -v https://[your neo4j instance]/db/data/cypher
 
 **List of distinct predator names from a specific list of studies**
 
